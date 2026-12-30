@@ -20,3 +20,8 @@
 - Server-side UTC scheduler (`ctf_jangan` `:00–:10`, `sook_ctf` `:30–:40`, `survival_colosseum` `:00–:08`/`:30–:38` UTC) and exact `APK v9` wire contract fixes (`state: "registration"`, `event.queue` `id`/`state`, `event.match` `teams`/`players` arrays, `zone.transfer`/`zone.init` with `ctf_arena` + self entity) are now **LIVE** (`PID 155919`).
 - **Zero APK rebuild required** (`v0.9.0+9`, `37494f04...`). Event NPCs confirmed `0` (Events UI window only).
 - **Physical `SM-A165F` test:** `NOT TESTED` (no ADB device attached).
+
+## Master Audit P0/P1 & Job Engine Sync (2026-12-30)
+- Server-side clean-room **`sistem_job.js`** (`job.register`/`activate`/`cancel`/`leave`/`info`, `caravan.state`/`deposit`, `24h` CD, `isJobHostile`, `WebCharJob` SQL table), `maxPayload=256KiB` + `ws.on('error')`, `sistem_pvp.js` fail-closed, `sistem_ticaret.js` dup-slot/neg-gold/save hook, `guildboss.join` honest refusal, and honest `503` SMTP auth routes are **LIVE** (`PID 213345`, `13/13` `ALL_AUTOMATED_PASS`).
+- **Zero APK rebuild required** (`v0.9.0+9`, `37494f04...`, `10` live `e.gz` packs, `manifest.json` `5a2a6e7f...`).
+- Client gaps for future `APK v10`: Arabic localization (`0` strings), Magic Pop (`0` files). Physical `SM-A165F` test: **`NOT TESTED`**.
