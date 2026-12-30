@@ -137,6 +137,96 @@ jobs:
           sha256sum "${OUT_APK}" | tee build/SHA256SUMS.txt
           ls -lh "${OUT_APK}"
 
+      - name: Verify exported APK integrity (ARM64, signature, origin, PROTO=10)
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT_APK="build/Elsaidy-JOBSRO-CI.apk"
+          SDK_ROOT="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          BT_DIR="${SDK_ROOT}/build-tools/${ANDROID_BUILD_TOOLS}"
+          AAPT2="${BT_DIR}/aapt2"
+          APKSIGNER="${BT_DIR}/apksigner"
+
+          grep -qE 'const PROTO\s*:?\s*=\s*10\b' scripts/net.gd
+          grep -q 'const BASE: = "https://hag.elsaidy.org"' scripts/net.gd
+          grep -q 'const P163_HOSTS: = \["hag.elsaidy.org"\]' scripts/net.gd
+          ! grep -q 'job-sro\.com' scripts/net.gd
+
+          "${AAPT2}" dump badging "${OUT_APK}" > /tmp/apk_badging.txt
+          grep -E "^(package:|sdkVersion:|targetSdkVersion:|application-label:|native-code:)" /tmp/apk_badging.txt
+          grep -q "name='org.elsaidy.sro.jobsro.test'" /tmp/apk_badging.txt
+          grep -q "versionCode='8'" /tmp/apk_badging.txt
+          grep -q "versionName='0.8.0'" /tmp/apk_badging.txt
+          grep -q "native-code: 'arm64-v8a'" /tmp/apk_badging.txt
+
+          "${APKSIGNER}" verify --verbose --print-certs "${OUT_APK}" | tee /tmp/apk_sig.txt
+
+          python3 - <<'PY'
+          import hashlib, json, os, sys, zipfile
+          apk = "build/Elsaidy-JOBSRO-CI.apk"
+          badging = open("/tmp/apk_badging.txt", encoding="utf-8", errors="replace").read()
+          sig = open("/tmp/apk_sig.txt", encoding="utf-8", errors="replace").read()
+          h = hashlib.sha256()
+          with open(apk, "rb") as f:
+              for chunk in iter(lambda: f.read(1 << 20), b""):
+                  h.update(chunk)
+          with zipfile.ZipFile(apk, "r") as z:
+              bad_crc = z.testzip()
+              names = z.namelist()
+              abis = sorted({n.split("/")[1] for n in names if n.startswith("lib/") and len(n.split("/")) >= 3})
+              arm_sos = sorted([n for n in names if n.startswith("lib/arm64-v8a/")])
+              embedded_pcks = [n for n in names if n.lower().endswith(".pck") or "seed_packs" in n.lower()]
+              forbidden = [n for n in names if any(k in n.lower() for k in (".keystore", ".jks", "keystore_pass", "export_presets.cfg"))]
+              pb = z.read("assets/project.binary")
+              has_hag = b"hag.elsaidy.org" in pb
+              has_jobsro_pb = b"job-sro.com" in pb
+              has_net_gdc = "assets/scripts/net.gdc" in names
+              has_efp_native = "assets/native/efpnative.android.arm64.so.bin" in names
+          pkg_line = next((l for l in badging.splitlines() if l.startswith("package:")), "")
+          native_line = next((l for l in badging.splitlines() if l.startswith("native-code:")), "")
+          cert_dn = next((l for l in sig.splitlines() if "certificate DN:" in l), "")
+          cert_sha = next((l for l in sig.splitlines() if "certificate SHA-256 digest:" in l), "")
+          meta = {
+              "apk": os.path.basename(apk),
+              "size_bytes": os.path.getsize(apk),
+              "sha256": h.hexdigest(),
+              "package": pkg_line,
+              "native_code": native_line,
+              "abis": abis,
+              "arm64_sos": arm_sos,
+              "zip_entries": len(names),
+              "testzip_bad": bad_crc,
+              "embedded_pcks_or_seed_packs": embedded_pcks,
+              "forbidden_files": forbidden,
+              "project_binary_has_hag": has_hag,
+              "project_binary_has_jobsro": has_jobsro_pb,
+              "has_net_gdc": has_net_gdc,
+              "has_efp_native": has_efp_native,
+              "proto": 10,
+              "origin": "https://hag.elsaidy.org",
+              "signer_dn": cert_dn.strip(),
+              "signer_sha256": cert_sha.strip(),
+          }
+          os.makedirs("build", exist_ok=True)
+          with open("build/apk_ci_verification.json", "w", encoding="utf-8") as f:
+              json.dump(meta, f, indent=2)
+          print(json.dumps(meta, indent=2))
+          errors = []
+          if bad_crc is not None: errors.append(f"CRC error: {bad_crc}")
+          if abis != ["arm64-v8a"]: errors.append(f"Unexpected ABIs: {abis}")
+          if "lib/arm64-v8a/libgodot_android.so" not in arm_sos: errors.append("Missing libgodot_android.so")
+          if embedded_pcks: errors.append(f"Embedded PCK/seed_packs found: {embedded_pcks}")
+          if forbidden: errors.append(f"Forbidden files found: {forbidden}")
+          if not has_hag: errors.append("project.binary missing hag.elsaidy.org")
+          if has_jobsro_pb: errors.append("project.binary contains job-sro.com")
+          if not has_net_gdc: errors.append("Missing assets/scripts/net.gdc")
+          if not has_efp_native: errors.append("Missing assets/native/efpnative.android.arm64.so.bin")
+          if errors:
+              print("APK VERIFICATION FAILED:", errors, file=sys.stderr)
+              sys.exit(1)
+          print("APK INTEGRITY VERIFICATION PASS")
+          PY
+
       - name: Shred temporary keystore
         if: always()
         shell: bash
@@ -149,4 +239,5 @@ jobs:
           path: |
             build/Elsaidy-JOBSRO-CI.apk
             build/SHA256SUMS.txt
+            build/apk_ci_verification.json
           retention-days: 14

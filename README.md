@@ -8,7 +8,7 @@ Home for the Godot Android client source, GDScript, scenes, UI, protocol definit
 - Existing test APK v7/v8 are historical release artifacts, not substitutes for editable source.
 
 ## Import status
-This repository currently contains bootstrap documentation only. The extracted Godot scripts/project files and original project structure have not yet been imported from the VPS/build workspace.
+Full editable Godot `4.7.2` project imported at repository root (see **Source Import Baseline** below). Historical test APKs and PCKs are NOT committed to Git.
 
 ## Build policy
 - Build from committed Godot project source.
