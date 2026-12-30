@@ -15,3 +15,8 @@
 - **Live CDN now `10` packs (`727.16 MiB` `e.gz`, `manifest.json` `5a2a6e7f...`)** — Batch D (`1,430` `@2x` HD icons, `574` exact `res://` refs) deployed LIVE (zero APK rebuild).
 - **Three-Arena Server Engine LIVE** (`ctf_jangan`, `survival_colosseum`, `sook_ctf`) matching existing `scripts/event_ctf.gd` contract.
 - **Physical `SM-A165F` test:** still `NOT TESTED` (no ADB device attached).
+
+## Arena / CTF Scheduler & Wire Contract Sync (2026-12-30)
+- Server-side UTC scheduler (`ctf_jangan` `:00–:10`, `sook_ctf` `:30–:40`, `survival_colosseum` `:00–:08`/`:30–:38` UTC) and exact `APK v9` wire contract fixes (`state: "registration"`, `event.queue` `id`/`state`, `event.match` `teams`/`players` arrays, `zone.transfer`/`zone.init` with `ctf_arena` + self entity) are now **LIVE** (`PID 155919`).
+- **Zero APK rebuild required** (`v0.9.0+9`, `37494f04...`). Event NPCs confirmed `0` (Events UI window only).
+- **Physical `SM-A165F` test:** `NOT TESTED` (no ADB device attached).
