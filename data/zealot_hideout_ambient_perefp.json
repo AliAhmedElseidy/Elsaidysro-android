@@ -1,0 +1,34 @@
+{
+ "perEfp": {
+  "effects/dun/yellow_flame.json": {
+   "liveParticlesEach": 10
+  },
+  "effects/dun/red_orange_flame_glow_2small.json": {
+   "liveParticlesEach": 1
+  },
+  "effects/dun/yellow_green_flame.json": {
+   "liveParticlesEach": 10
+  },
+  "effects/dun/red_orange_flame_glow_3small.json": {
+   "liveParticlesEach": 1
+  },
+  "effects/dun/red_orange_flame_sb_s.json": {
+   "liveParticlesEach": 18
+  },
+  "effects/map/frame2.json": {
+   "liveParticlesEach": 3
+  },
+  "effects/dun/red_orange_flame.json": {
+   "liveParticlesEach": 10
+  },
+  "effects/dun/dragon_head_flame_glow.json": {
+   "liveParticlesEach": 1
+  },
+  "effects/dun/small_ship_skylight_04.json": {
+   "liveParticlesEach": 29
+  },
+  "effects/dun/small_ship_skylight_05.json": {
+   "liveParticlesEach": 29
+  }
+ }
+}

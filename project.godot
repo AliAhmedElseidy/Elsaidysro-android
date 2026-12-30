@@ -1,0 +1,72 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+_custom_features="lite"
+
+[application]
+
+config/name="JOB SRO NATIVE TRIAL"
+run/main_scene="res://scenes/boot.tscn"
+run/main_loop_type="JobsroTree"
+config/quit_on_go_back=false
+config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/bg_color=Color(0.043, 0.055, 0.075, 1)
+boot_splash/image="res://rc_assets/boot_splash.png"
+config/icon="res://rc_assets/app_256.png"
+
+[autoload]
+
+Net="*res://scripts/net.gd"
+Bench="*res://scripts/bench.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/sro_overlay/plugin.cfg", "res://addons/sro_display/plugin.cfg")
+
+[importer_defaults]
+
+texture={
+"compress/mode": 2,
+"mipmaps/generate": true
+}
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[jobsro]
+
+server/origin="https://hag.elsaidy.org"
+server/origin.staging="https://hag.elsaidy.org"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=2
+rendering_device/fallback_to_opengl3=false
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
+scaling_3d/scale=0.5
+limits/global_shader_variables/buffer_size=262144
+environment/defaults/default_clear_color=Color(0.55, 0.68, 0.82, 1)
+rendering_device/fallback_to_opengl3.cloud=true

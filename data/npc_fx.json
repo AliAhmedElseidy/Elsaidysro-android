@@ -1,0 +1,42 @@
+{
+ "$source": "VSRO FILE NEW NPC_FIX (clean 1.188 .bsr ModPalette records): effects an NPC fires inside one of its motions; rotation in radians (record)",
+ "chinasystem_shaman": [
+  {
+   "motion": "122",
+   "bone": "Bone09",
+   "atMs": 3206,
+   "rot": [
+    1.5707963705062866,
+    0,
+    0
+   ],
+   "fx": "res://assets/fx/effects/npc/npc_chinasystem_shaman_pipesmoke.json"
+  }
+ ],
+ "chinaetc_kisaeng2": [
+  {
+   "motion": "122",
+   "bone": "Bone01",
+   "atMs": 2240,
+   "rot": [
+    1.5707963705062866,
+    0,
+    0
+   ],
+   "fx": "res://assets/fx/effects/npc/npc_chinasystem_shaman_pipesmoke.json"
+  }
+ ],
+ "chinaetc_kisaeng6": [
+  {
+   "motion": "122",
+   "bone": "Bone01",
+   "atMs": 2732,
+   "rot": [
+    1.5707963705062866,
+    0,
+    0
+   ],
+   "fx": "res://assets/fx/effects/npc/npc_chinasystem_shaman_pipesmoke.json"
+  }
+ ]
+}

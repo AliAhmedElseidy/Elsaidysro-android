@@ -1,0 +1,790 @@
+{
+ "version": 2,
+ "zone": "kalia_hideout",
+ "frame": "kalia_hideout statics.json coordinates (u): dungeon space x 0.15, no z flip; y absolute; rotY = PI - yaw (same as the zone package; Godot applies it like statics.gd)",
+ "blocks": [
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "model": "bagh_mong_boss",
+   "posU": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#3f2d50",
+   "ambientColor": "#1e1e1e",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.00086,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 20,
+   "objects": 0
+  }
+ ],
+ "lights": [
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point",
+   "posU": [
+    0.0,
+    16.581,
+    0.165
+   ],
+   "posRaw": [
+    0.0,
+    110.54,
+    1.1
+   ],
+   "diffuse": [
+    0.8471,
+    0.6118,
+    0.3137
+   ],
+   "ambient": [
+    0.4196,
+    0.3412,
+    0.1922
+   ],
+   "specular": [
+    0.8941,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#d89c50",
+   "ambientHex": "#6b5731",
+   "specularHex": "#e4d5bd",
+   "att0": 0.8,
+   "att1": 0.007,
+   "att2": 0.0001,
+   "horizontalDistanceFromBlockOriginU": 0.17,
+   "heightAboveBlockOriginU": 16.58
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_1",
+   "posU": [
+    -25.519,
+    8.68,
+    78.024
+   ],
+   "posRaw": [
+    -170.13,
+    57.87,
+    520.16
+   ],
+   "diffuse": [
+    0.8078,
+    0.651,
+    0.2157
+   ],
+   "ambient": [
+    0.3333,
+    0.1922,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cea637",
+   "ambientHex": "#553118",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 82.09,
+   "heightAboveBlockOriginU": 8.68
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_2",
+   "posU": [
+    53.058,
+    18.528,
+    48.433
+   ],
+   "posRaw": [
+    353.72,
+    123.52,
+    322.89
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.84,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_3",
+   "posU": [
+    25.498,
+    8.68,
+    78.004
+   ],
+   "posRaw": [
+    169.99,
+    57.87,
+    520.03
+   ],
+   "diffuse": [
+    0.8078,
+    0.651,
+    0.2157
+   ],
+   "ambient": [
+    0.3333,
+    0.1922,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cea637",
+   "ambientHex": "#553118",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 82.07,
+   "heightAboveBlockOriginU": 8.68
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_4",
+   "posU": [
+    -0.037,
+    21.529,
+    62.563
+   ],
+   "posRaw": [
+    -0.25,
+    143.53,
+    417.09
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 62.56,
+   "heightAboveBlockOriginU": 21.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_6",
+   "posU": [
+    -51.858,
+    18.528,
+    47.833
+   ],
+   "posRaw": [
+    -345.72,
+    123.52,
+    318.89
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 70.55,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_7",
+   "posU": [
+    -67.068,
+    18.528,
+    22.278
+   ],
+   "posRaw": [
+    -447.12,
+    123.52,
+    148.52
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 70.67,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_8",
+   "posU": [
+    -68.268,
+    18.528,
+    -21.378
+   ],
+   "posRaw": [
+    -455.12,
+    123.52,
+    -142.52
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.54,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_9",
+   "posU": [
+    -52.908,
+    18.528,
+    -47.383
+   ],
+   "posRaw": [
+    -352.72,
+    123.52,
+    -315.89
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.02,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_10",
+   "posU": [
+    -15.36,
+    18.528,
+    -69.642
+   ],
+   "posRaw": [
+    -102.4,
+    123.52,
+    -464.28
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.32,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_11",
+   "posU": [
+    15.36,
+    18.528,
+    -69.342
+   ],
+   "posRaw": [
+    102.4,
+    123.52,
+    -462.28
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.02,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_12",
+   "posU": [
+    51.858,
+    18.528,
+    -47.383
+   ],
+   "posRaw": [
+    345.72,
+    123.52,
+    -315.89
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 70.25,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_13",
+   "posU": [
+    67.968,
+    18.528,
+    -21.528
+   ],
+   "posRaw": [
+    453.12,
+    123.52,
+    -143.52
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.3,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_14",
+   "posU": [
+    68.118,
+    18.528,
+    21.678
+   ],
+   "posRaw": [
+    454.12,
+    123.52,
+    144.52
+   ],
+   "diffuse": [
+    0.8118,
+    0.498,
+    0.2157
+   ],
+   "ambient": [
+    0.3373,
+    0.2627,
+    0.0941
+   ],
+   "specular": [
+    0.9686,
+    0.8431,
+    0.7176
+   ],
+   "diffuseHex": "#cf7f37",
+   "ambientHex": "#564318",
+   "specularHex": "#f7d7b7",
+   "att0": 0.8,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 71.48,
+   "heightAboveBlockOriginU": 18.53
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_15",
+   "posU": [
+    -41.701,
+    13.428,
+    71.526
+   ],
+   "posRaw": [
+    -278.01,
+    89.52,
+    476.84
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 82.79,
+   "heightAboveBlockOriginU": 13.43
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_16",
+   "posU": [
+    41.829,
+    13.428,
+    71.976
+   ],
+   "posRaw": [
+    278.86,
+    89.52,
+    479.84
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 83.25,
+   "heightAboveBlockOriginU": 13.43
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_17",
+   "posU": [
+    82.483,
+    13.428,
+    0.247
+   ],
+   "posRaw": [
+    549.89,
+    89.52,
+    1.65
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 82.48,
+   "heightAboveBlockOriginU": 13.43
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_18",
+   "posU": [
+    -82.794,
+    13.428,
+    0.397
+   ],
+   "posRaw": [
+    -551.96,
+    89.52,
+    2.65
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 82.79,
+   "heightAboveBlockOriginU": 13.43
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_19",
+   "posU": [
+    -42.002,
+    13.428,
+    -72.162
+   ],
+   "posRaw": [
+    -280.01,
+    89.52,
+    -481.08
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 83.5,
+   "heightAboveBlockOriginU": 13.43
+  },
+  {
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "name": "point_20",
+   "posU": [
+    42.279,
+    13.428,
+    -72.462
+   ],
+   "posRaw": [
+    281.86,
+    89.52,
+    -483.08
+   ],
+   "diffuse": [
+    0.549,
+    0.4667,
+    0.8196
+   ],
+   "ambient": [
+    0.2235,
+    0.2706,
+    0.1373
+   ],
+   "specular": [
+    0.749,
+    0.7098,
+    0.8824
+   ],
+   "diffuseHex": "#8c77d1",
+   "ambientHex": "#394523",
+   "specularHex": "#bfb5e1",
+   "att0": 0.7,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 83.89,
+   "heightAboveBlockOriginU": 13.43
+  }
+ ],
+ "$p411": "GODOT 2026-10-22: version set to 2 = the corrected labels (VSRO LIGHTING_CHECK.md: fogColor #3f2d50 = the real fog / clear colour, ambientColor #1e1e1e = the block ambient); the package said 1"
+}

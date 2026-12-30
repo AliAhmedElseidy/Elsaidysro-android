@@ -1,0 +1,11 @@
+{
+ "day_only": false,
+ "rate_day_per_s": 0.0005,
+ "day_length_s": 2000,
+ "$status": "NOT ORIGINAL - TO BE REPLACED: the vSRO day length is not in the client data; 2,000 s is the web reference value our server already sends (env.clock rate 0.0005).",
+ "nightRule": {
+  "$status": "NOT PROVEN (exe not traced)",
+  "proposal": "nocturne attachments visible while the profile star opacity s6 > 0 (s6 = +1 at midnight, -1 at noon in every profile), i.e. the same test the sky uses for stars"
+ },
+ "curveTime": "0 = midnight, 0.25 dawn, 0.5 noon, 0.75 dusk (environment.ifo key times; values at 0 and 1 are equal)"
+}

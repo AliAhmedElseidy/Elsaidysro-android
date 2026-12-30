@@ -1,0 +1,137 @@
+{
+ "_meta": {
+  "source": "vSRO 1.188 map/126/215.o2 (air_garden8 obj at native (959.017, 43.289, 954.458), yaw 0) + its collision navmesh prim/mesh/dun/war/land_war/air_garden8_cenbridge.bms (443 verts, 788 cells, 96 outline, 1134 inline edges); start pads = mesh air_garden8_censtart; nests = ETERNITY_SHARD Tab_RefNest NPC_CATACLYSM in region 32471. Units: game u.",
+  "rules": "doors: NS-19 (ORIGINAL_RULES_MASTER, PROVEN code FUN_009B5380): inline edge flag bit 0x01 blocks the move when standing in the edge's dstCell. Team colours of the two bases: NOT in any data (Eternity event DB) - pick freely."
+ },
+ "floor": {
+  "yMin": 32.223,
+  "yMax": 32.79,
+  "note": "the walk floor is the object navmesh (surface in nav.bin); heights.bin -7.5 is the real terrain far below the floating arena, not the floor"
+ },
+ "centre": {
+  "x": 23183.853,
+  "z": 9935.169,
+  "y": 32.597
+ },
+ "bases": {
+  "south": {
+   "walkArea": {
+    "minX": 23169.3,
+    "maxX": 23199.0,
+    "minZ": 9820.8,
+    "maxZ": 9854.1
+   },
+   "startPad": {
+    "minX": 23168.9,
+    "maxX": 23199.5,
+    "minZ": 9820.3,
+    "maxZ": 9851.0,
+    "y": 32.3
+   },
+   "padCentre": [
+    23184.2,
+    9835.65
+   ],
+   "npcNest": {
+    "code": "NPC_CATACLYSM",
+    "x": 23196.0,
+    "z": 9824.0,
+    "y": 32.347
+   },
+   "door": {
+    "from": [
+     23180.842,
+     9854.139
+    ],
+    "to": [
+     23187.647,
+     9854.139
+    ],
+    "widthU": 6.805,
+    "y": 32.346,
+    "open": "base -> arena (moving north)",
+    "blocked": "arena -> base (moving south)",
+    "navEdge": "inline flag 5, srcCell 170 (base side), dstCell 171 (arena side)"
+   },
+   "team": "red",
+   "warp": [
+    23184.0,
+    33.15,
+    9827.25
+   ]
+  },
+  "north": {
+   "walkArea": {
+    "minX": 23169.4,
+    "maxX": 23199.0,
+    "minZ": 10016.3,
+    "maxZ": 10049.4
+   },
+   "startPad": {
+    "minX": 23168.9,
+    "maxX": 23199.5,
+    "minZ": 10019.0,
+    "maxZ": 10050.0,
+    "y": 32.3
+   },
+   "padCentre": [
+    23184.2,
+    10034.5
+   ],
+   "npcNest": {
+    "code": "NPC_CATACLYSM",
+    "x": 23170.5,
+    "z": 10044.0,
+    "y": 32.347
+   },
+   "door": {
+    "from": [
+     23180.735,
+     10016.34
+    ],
+    "to": [
+     23187.54,
+     10016.34
+    ],
+    "widthU": 6.805,
+    "y": 32.39,
+    "open": "base -> arena (moving south)",
+    "blocked": "arena -> base (moving north)",
+    "navEdge": "inline flag 5, srcCell 560 (base side), dstCell 779 (arena side)"
+   },
+   "team": "blue",
+   "warp": [
+    23184.0,
+    33.15,
+    10042.95
+   ]
+  }
+ },
+ "onlyEntrance": "with both door edges cut, each base is its own closed part (14 / 12 cells); the arena keeps 762 cells -> the door is the only way in or out",
+ "walkCheck": "one connected navmesh (788 / 788 cells) with the doors open; south base -> door -> centre -> north door -> north base all on it; no outline edge without wall bits = no exit off the platform",
+ "towers": {
+  "red": {
+   "model": "tdefend_tower_red",
+   "code": "MOB_TDEFEND_TOWER_RED",
+   "x": 23184.45,
+   "y": 32.55,
+   "z": 9881.4,
+   "note": "arena, 27.3 u north of the red (south) door"
+  },
+  "blue": {
+   "model": "tdefend_tower",
+   "code": "MOB_TDEFEND_TOWER_BLUE",
+   "x": 23184.0,
+   "y": 32.7,
+   "z": 9985.8,
+   "note": "arena, 30.5 u south of the blue (north) door"
+  },
+  "source": "D:/Temp/handoff/DEFEND_TOWER_RULES_ETERNITY.md s3 (Eternity _TowerDefend, PROVEN); owner OK 2026-10-17: RED = south, BLUE = north"
+ },
+ "match": {
+  "sec": 600,
+  "end": "draw at time-out; any tower kill ends it (killer's team wins)",
+  "graceSec": 20,
+  "doors": "exit-only for everyone, no door object; server enforces"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "$source": "JOB_TRADE_KIT (vSRO 1.188); owner economy: 1,000,000 gold per good, max 4 per trip",
+ "maxGoods": 5,
+ "goods": [
+  {
+   "id": "trade_ch_01",
+   "code": "ITEM_ETC_TRADE_CH_01",
+   "name": "White Silk",
+   "town": "jangan",
+   "icon": "trade_ch_01@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_ch_02",
+   "code": "ITEM_ETC_TRADE_CH_02",
+   "name": "Red Silk",
+   "town": "jangan",
+   "icon": "trade_ch_02@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_ch_03",
+   "code": "ITEM_ETC_TRADE_CH_03",
+   "name": "Blue Celadon Vase",
+   "town": "jangan",
+   "icon": "trade_ch_03@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_ch_04",
+   "code": "ITEM_ETC_TRADE_CH_04",
+   "name": "Wolju Celadon Vase",
+   "town": "jangan",
+   "icon": "trade_ch_04@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_kt_01",
+   "code": "ITEM_ETC_TRADE_KT_01",
+   "name": "Nephrite",
+   "town": "hotan",
+   "icon": "trade_kt_01@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_kt_02",
+   "code": "ITEM_ETC_TRADE_KT_02",
+   "name": "Agate",
+   "town": "hotan",
+   "icon": "trade_kt_02@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_kt_03",
+   "code": "ITEM_ETC_TRADE_KT_03",
+   "name": "Crystal",
+   "town": "hotan",
+   "icon": "trade_kt_03@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_kt_04",
+   "code": "ITEM_ETC_TRADE_KT_04",
+   "name": "Jade",
+   "town": "hotan",
+   "icon": "trade_kt_04@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_wc_01",
+   "code": "ITEM_ETC_TRADE_WC_01",
+   "name": "Leather",
+   "town": "donwhang",
+   "icon": "trade_wc_01@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_wc_02",
+   "code": "ITEM_ETC_TRADE_WC_02",
+   "name": "Footstall",
+   "town": "donwhang",
+   "icon": "trade_wc_02@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_wc_03",
+   "code": "ITEM_ETC_TRADE_WC_03",
+   "name": "Saddle",
+   "town": "donwhang",
+   "icon": "trade_wc_03@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  },
+  {
+   "id": "trade_wc_04",
+   "code": "ITEM_ETC_TRADE_WC_04",
+   "name": "Horseshoe",
+   "town": "donwhang",
+   "icon": "trade_wc_04@2x.png",
+   "price": 1000000,
+   "origPrice": 383
+  }
+ ],
+ "transports": [
+  {
+   "code": "COS_T_WHITEELEPHANT_20",
+   "name": "White Elephant",
+   "icon": "cos_t_whiteelephant@2x.png",
+   "price": 0,
+   "cargo": 5
+  },
+  {
+   "code": "COS_T_DHORSE1",
+   "name": "Trade Horse",
+   "speed": [
+    24,
+    48
+   ],
+   "cargo": 74,
+   "free": true,
+   "icon": "cos_t_dhorse1@2x.png"
+  },
+  {
+   "code": "COS_T_DONKEY",
+   "name": "Donkey",
+   "speed": [
+    19,
+    36
+   ],
+   "cargo": 32,
+   "free": true,
+   "icon": "cos_t_donkey@2x.png"
+  },
+  {
+   "code": "COS_T_HORSE1",
+   "name": "Horse",
+   "speed": [
+    24,
+    48
+   ],
+   "cargo": 33,
+   "free": false,
+   "icon": "cos_t_horse1@2x.png"
+  }
+ ],
+ "npcs": {
+  "jangan_special": {
+   "name": "Specialty Trader Jodaesan",
+   "x": 9768.05,
+   "z": 1512.03
+  },
+  "hotan_special": {
+   "name": "Specialty Trader Sanmok",
+   "x": 227.33,
+   "z": 135.68
+  },
+  "jangan_stable": {
+   "name": "Stable-keeper Machun",
+   "x": 9553.38,
+   "z": 1507.59
+  },
+  "hotan_stable": {
+   "name": "Stable-Keeper Salihap",
+   "x": 231.13,
+   "z": -7.04
+  },
+  "thief_buy": {
+   "name": "Stolen Goods Dealer",
+   "x": 13679.01,
+   "z": 1336.14,
+   "zone": "Thief Village"
+  },
+  "npc_td_thief_buy": {
+   "name": "Stolen Goods Dealer",
+   "zone": "Thief Village"
+  },
+  "npc_td_thief_sell": {
+   "name": "Thief Associate",
+   "zone": "Thief Village"
+  },
+  "npc_ch_special": {
+   "name": "Specialty Trader Jodaesan",
+   "zone": "Jangan"
+  },
+  "npc_kt_special": {
+   "name": "Specialty Trader Sanmok",
+   "zone": "Hotan"
+  },
+  "donwhang_special": {
+   "name": "Specialty Shop Elder Leegak",
+   "x": 5242.959,
+   "z": 3114.047
+  },
+  "npc_wc_special": {
+   "name": "Specialty Shop Elder Leegak",
+   "zone": "Donwhang"
+  }
+ },
+ "routes": {
+  "jangan_hotan": {
+   "fromName": "Jangan",
+   "toName": "Hotan"
+  },
+  "hotan_jangan": {
+   "fromName": "Hotan",
+   "toName": "Jangan"
+  },
+  "donwhang_hotan": {
+   "fromName": "Donwhang",
+   "toName": "Hotan"
+  },
+  "hotan_donwhang": {
+   "fromName": "Hotan",
+   "toName": "Donwhang"
+  }
+ },
+ "quote": {
+  "$doc": "sell price = price x quote (Master DEV: 2,000,000 per good = 2.0; the original base quote was 3.02)",
+  "jangan_goods_at_hotan": 2.0,
+  "hotan_goods_at_jangan": 2.0,
+  "donwhang_goods_at_hotan": 2.0
+ },
+ "thiefRate": 0.75,
+ "suits": {
+  "$doc": "trade-v1: the ONE trader suit per race + sex (owner 2026-11-06: the same tier as the hunter = the avatar job suit, Lv 20). Model in data/job_suits.json trader.",
+  "chinaman": {
+   "code": "ITEM_CH_M_TRADE_TRADER_04_01",
+   "name": "Simple Merchant Clothes",
+   "level": 20,
+   "model": "avatar_trader_01",
+   "icon": "res://assets/icons/trade/suit_trader_chinaman.png"
+  },
+  "chinawoman": {
+   "code": "ITEM_CH_W_TRADE_TRADER_04_01",
+   "name": "Simple Merchant Clothes",
+   "level": 20,
+   "model": "avatar_trader_01",
+   "icon": "res://assets/icons/trade/suit_trader_chinawoman.png"
+  },
+  "europeman": {
+   "code": "ITEM_EU_M_TRADE_TRADER_01_01",
+   "name": "Trade Suit of Strength",
+   "level": 20,
+   "model": "avatar_trader_eu_01",
+   "icon": "res://assets/icons/trade/suit_trader_europeman.png"
+  },
+  "europewoman": {
+   "code": "ITEM_EU_F_TRADE_TRADER_01_01",
+   "name": "Trade Suit of Strength",
+   "level": 20,
+   "model": "avatar_trader_eu_01",
+   "icon": "res://assets/icons/trade/suit_trader_europewoman.png"
+  }
+ },
+ "aliases": {
+  "$doc": "Master DEV ids -> our names / icons (his ids are not the original codes)",
+  "trade_ch_silk": {
+   "id": "trade_ch_silk",
+   "name": "Jangan Silk",
+   "town": "jangan",
+   "icon": "trade_ch_01@2x.png",
+   "price": 1000000
+  }
+ },
+ "items": {
+  "td_return_scroll": {
+   "name": "Thief Den Return Scroll",
+   "icon": "res://assets/icons/beta_scroll_return_01.png",
+   "$note": "icon = our return scroll (stand-in: no original Thief Den icon in the kit)"
+  }
+ }
+}

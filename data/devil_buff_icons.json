@@ -1,0 +1,137 @@
+{
+ "$source": "SRO_VT_SHARD _RefSkill.UI_IconFile / UI_SkillName / UI_SkillToolTip_Desc + 1.188 textdata; HD = the files already in the client (assets/ui/hd/hd/icons/skill/etc)",
+ "buffs": [
+  {
+   "skillId": 31141,
+   "code": "SKILL_EVENT_NASRUN_ECCENTRICDEMON_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_eccentricdemon@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_eccentricdemon.ddj",
+   "name": "Malicious Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 5/5, hst3 5 (B grade)"
+  },
+  {
+   "skillId": 31142,
+   "code": "SKILL_MALL_NASRUN_ECCENTRICDEMON_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_eccentricdemon@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_eccentricdemon.ddj",
+   "name": "Malicious Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 20/20, hst3 10 (+0..2)"
+  },
+  {
+   "skillId": 31143,
+   "code": "SKILL_MALL_NASRUN_THEDEVILCONFUSION_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_thedevilconfusion@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_thedevilconfusion.ddj",
+   "name": "Wicked Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 25/25, hst3 15 (+3..5)"
+  },
+  {
+   "skillId": 31144,
+   "code": "SKILL_MALL_NASRUN_DESTROYTHEDEVIL_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_destroythedevil@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_destroythedevil.ddj",
+   "name": "Vallainous Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 30/30, hst3 20 (+6..10)"
+  },
+  {
+   "skillId": 31145,
+   "code": "SKILL_MALL_NASRUN_ECCENTRICDEMON_YELLOW_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_eccentricdemon@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_eccentricdemon.ddj",
+   "name": "Malicious Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 20/20, hst3 10 (+0..2)"
+  },
+  {
+   "skillId": 31146,
+   "code": "SKILL_MALL_NASRUN_THEDEVILCONFUSION_YELLOW_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_thedevilconfusion@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_thedevilconfusion.ddj",
+   "name": "Wicked Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 25/25, hst3 15 (+3..5)"
+  },
+  {
+   "skillId": 31147,
+   "code": "SKILL_MALL_NASRUN_DESTROYTHEDEVIL_YELLOW_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_destroythedevil@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_destroythedevil.ddj",
+   "name": "Vallainous Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 30/30, hst3 20 (+6..10)"
+  },
+  {
+   "skillId": 31148,
+   "code": "SKILL_MALL_NASRUN_ECCENTRICDEMON_BLUE_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_eccentricdemon@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_eccentricdemon.ddj",
+   "name": "Malicious Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 20/20, hst3 10 (+0..2)"
+  },
+  {
+   "skillId": 31149,
+   "code": "SKILL_MALL_NASRUN_THEDEVILCONFUSION_BLUE_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_thedevilconfusion@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_thedevilconfusion.ddj",
+   "name": "Wicked Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 25/25, hst3 15 (+3..5)"
+  },
+  {
+   "skillId": 31150,
+   "code": "SKILL_MALL_NASRUN_DESTROYTHEDEVIL_BLUE_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_destroythedevil@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_destroythedevil.ddj",
+   "name": "Vallainous Devil Skill",
+   "desc": "Able to use Devil's power for limited time.",
+   "durationMs": 600000,
+   "reuseMs": 1800000,
+   "tags": "dru 30/30, hst3 20 (+6..10)"
+  },
+  {
+   "skillId": 31151,
+   "code": "SKILL_MALL_NASRUN_MOBDEFENCEIGNORE_01",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_mobdeffenceignore01@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_mobdeffenceignore01.ddj",
+   "name": "Ignore Monster's defense",
+   "desc": "able to ignore monster's defense",
+   "durationMs": 300000,
+   "reuseMs": 1200000,
+   "tags": "msid 1 (+3..5)"
+  },
+  {
+   "skillId": 31152,
+   "code": "SKILL_MALL_NASRUN_MOBDEFENCEIGNORE_02",
+   "icon": "res://assets/ui/hd/hd/icons/skill/etc/mall_nasrun_mobdeffenceignore02@2x.png",
+   "iconOriginal": "skill\\etc\\mall_nasrun_mobdeffenceignore02.ddj",
+   "name": "Ignore Monster's defense",
+   "desc": "able to ignore monster's defense",
+   "durationMs": 300000,
+   "reuseMs": 1200000,
+   "tags": "msid 2 (+6..10)"
+  }
+ ]
+}

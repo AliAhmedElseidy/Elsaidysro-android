@@ -1,0 +1,9159 @@
+{
+"version": 1,
+"$source": "clean vSRO 1.188: map/*.o2 + object.ifo + the .bsr ModPalette particle records (JANGAN_WORLD_FX 2026-10-05)",
+"zone": "jangan",
+"frame": "statics.json coordinates (u): Godot position = (x, y, -z), basis = Basis(UP, PI - rotY) like statics.gd; y is absolute (not terrain + offset)",
+"attachments": [
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5790.108,
+114.263,
+2371.396
+],
+"rotY": -2.9029,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+100
+],
+"uid": 8193,
+"static": 5857,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 48.553
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5790.108,
+114.263,
+2371.396
+],
+"rotY": -2.9029,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+100
+],
+"uid": 8193,
+"static": 5857,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 48.553
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+6069.606,
+190.97,
+2434.761
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+100
+],
+"uid": 16386,
+"static": 5861,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 25.087
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+6069.606,
+190.97,
+2434.761
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+100
+],
+"uid": 16386,
+"static": 5861,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 25.087
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+6245.464,
+124.79,
+2419.806
+],
+"rotY": -0.4712,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+100
+],
+"uid": 20482,
+"static": 5866,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 106.105
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+6245.464,
+124.79,
+2419.806
+],
+"rotY": -0.4712,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+100
+],
+"uid": 20482,
+"static": 5866,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 106.105
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10772.693,
+11.453,
+2307.696
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 2049,
+"static": 6353,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10820.213,
+11.401,
+2306.262
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 3073,
+"static": 5834,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.858
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10771.61,
+11.383,
+2400.61
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 18434,
+"static": 6355,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10817.618,
+11.27,
+2400.193
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 19457,
+"static": 6356,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.85
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10771.265,
+11.327,
+2496.548
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 34818,
+"static": 6359,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.859
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10816.969,
+11.285,
+2496.357
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 35842,
+"static": 6360,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10772.644,
+11.395,
+2591.977
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 43009,
+"static": 6363,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10817.786,
+11.234,
+2591.764
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+100
+],
+"uid": 44033,
+"static": 6364,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.853
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10667.839,
+-51.386,
+2824.705
+],
+"rotY": -2.2981,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -59.096
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10679.23,
+-51.384,
+2834.879
+],
+"rotY": -2.2981,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -47.244
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10644.494,
+68.571,
+2868.16
+],
+"rotY": -2.2981,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 60.46
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10636.871,
+68.571,
+2861.42
+],
+"rotY": -2.2981,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 54.529
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10675.287,
+-41.321,
+2849.829
+],
+"rotY": -3.0143,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -37.634
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10677.201,
+-41.319,
+2864.982
+],
+"rotY": -3.0143,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -38.284
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10629.149,
+78.636,
+2867.281
+],
+"rotY": -3.0143,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -21.174
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10627.824,
+78.636,
+2857.192
+],
+"rotY": -3.0143,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -15.679
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10693.754,
+-83.489,
+2873.173
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46085,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -79.351
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10686.931,
+-83.487,
+2886.837
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46085,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -83.897
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10645.693,
+36.468,
+2862.063
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46085,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 33.148
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10650.194,
+36.468,
+2852.937
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+171,
+101
+],
+"uid": 46085,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 35.124
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10771.259,
+11.345,
+2688.192
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 18433,
+"static": 6492,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10817.992,
+11.371,
+2688.048
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 19457,
+"static": 6493,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.851
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10770.548,
+11.422,
+2760.084
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 26627,
+"static": 6498,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.852
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10818.167,
+11.455,
+2760.055
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 27651,
+"static": 6500,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10787.654,
+11.476,
+2809.186
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 34819,
+"static": 6502,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.859
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+10808.465,
+11.501,
+2808.981
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/cj_fir_small.bsr",
+"part": null,
+"region": [
+172,
+101
+],
+"uid": 35842,
+"static": 6503,
+"modelKey": "bld_cj_fir_small",
+"heightAboveGround": 3.851
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10910.488,
+-9.698,
+2835.717
+],
+"rotY": -1.0027,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46082,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -24.669
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10923.376,
+-9.696,
+2827.521
+],
+"rotY": -1.0027,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46082,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -30.266
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10945.957,
+110.259,
+2869.999
+],
+"rotY": -1.0027,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46082,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 89.793
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10937.398,
+110.259,
+2875.502
+],
+"rotY": -1.0027,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46082,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 99.688
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10896.775,
+-19.517,
+2873.732
+],
+"rotY": 0.1592,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -15.087
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10894.379,
+-19.515,
+2858.647
+],
+"rotY": 0.1592,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -15.085
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10942.333,
+100.44,
+2854.816
+],
+"rotY": 0.1592,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 85.905
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10943.979,
+100.44,
+2864.858
+],
+"rotY": 0.1592,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+172,
+101
+],
+"uid": 46081,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 80.805
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10901.309,
+-10.269,
+2868.329
+],
+"rotY": 0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+173,
+101
+],
+"uid": 40965,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -5.839
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+10901.334,
+-10.267,
+2853.056
+],
+"rotY": 0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+173,
+101
+],
+"uid": 40965,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -5.837
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10949.289,
+109.687,
+2856.875
+],
+"rotY": 0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+173,
+101
+],
+"uid": 40965,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 70.174
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+10949.323,
+109.688,
+2867.051
+],
+"rotY": 0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+173,
+101
+],
+"uid": 40965,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 77.133
+},
+{
+"efp": "system/system_dungeonpotal.efp",
+"fx": "effects/system/system_dungeonpotal.json",
+"pos": [
+10800.361,
+22.593,
+3156.631
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/enter/cj_jin_entdoor01_01.bsr",
+"part": null,
+"region": [
+172,
+102
+],
+"uid": 44033,
+"static": 6627,
+"modelKey": "bld_cj_jin_entdoor01_01",
+"heightAboveGround": 1.098
+},
+{
+"efp": "map/frame3.efp",
+"fx": "effects/map/frame3.json",
+"pos": [
+10804.707,
+28.408,
+3161.974
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/enter/cj_jin_entdoor01_01.bsr",
+"part": null,
+"region": [
+172,
+102
+],
+"uid": 44033,
+"static": 6627,
+"modelKey": "bld_cj_jin_entdoor01_01",
+"heightAboveGround": 6.355
+},
+{
+"efp": "map/frame3.efp",
+"fx": "effects/map/frame3.json",
+"pos": [
+10796.023,
+28.384,
+3161.974
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jin_imperial/enter/cj_jin_entdoor01_01.bsr",
+"part": null,
+"region": [
+172,
+102
+],
+"uid": 44033,
+"static": 6627,
+"modelKey": "bld_cj_jin_entdoor01_01",
+"heightAboveGround": 6.498
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7291.005,
+250.205,
+-374.874
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 42.375
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7238.542,
+255.564,
+-377.741
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 47.734
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7188.013,
+250.929,
+-377.69
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 41.716
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7102.832,
+250.857,
+-381.853
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 41.671
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7050.912,
+250.226,
+-374.851
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 40.164
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6998.058,
+250.634,
+-374.924
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 41.314
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7394.671,
+250.309,
+-376.485
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 41.529
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7446.537,
+255.19,
+-383.664
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 45.218
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7497.305,
+250.873,
+-379.639
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 41.599
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7582.474,
+250.889,
+-383.753
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 40.988
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7634.271,
+250.269,
+-376.861
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+90
+],
+"uid": 34817,
+"static": 18,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 40.698
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6944.774,
+229.183,
+-33.58
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 23.576
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6944.705,
+232.336,
+-25.421
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 26.703
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6944.793,
+232.307,
+-41.396
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 26.683
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6934.161,
+210.106,
+-52.676
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 4.504
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6934.032,
+210.223,
+-14.506
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 4.667
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.186,
+247.554,
+-86.831
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.794
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6954.458,
+249.182,
+-138.607
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 43.422
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6950.356,
+248.164,
+-189.583
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 42.404
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6954.475,
+248.098,
+-274.584
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 40.461
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.579,
+247.567,
+-326.503
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 39.698
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.708,
+247.918,
+-379.45
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 38.824
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.569,
+247.592,
+19.904
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.802
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6954.337,
+249.844,
+72.141
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 44.044
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6950.357,
+248.092,
+123.039
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 42.262
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6954.603,
+248.108,
+208.075
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.145
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.463,
+247.659,
+260.124
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 40.379
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+6947.712,
+247.859,
+312.71
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+159,
+91
+],
+"uid": 40961,
+"static": 21,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 40.56
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7690.977,
+230.354,
+-32.942
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 23.084
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7691.046,
+233.508,
+-41.101
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 26.238
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7690.958,
+233.478,
+-25.126
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 26.208
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7701.59,
+211.277,
+-13.846
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 3.816
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7701.718,
+211.394,
+-52.016
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 4.015
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.565,
+248.726,
+20.309
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.456
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7681.293,
+250.354,
+72.085
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 43.084
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7685.395,
+249.336,
+123.061
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 42.126
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7681.278,
+249.269,
+208.062
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 42.044
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.173,
+248.738,
+259.981
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.516
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.045,
+249.089,
+312.928
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 42.398
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.181,
+248.763,
+-86.426
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.445
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7681.413,
+251.016,
+-138.663
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 43.586
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7685.392,
+249.263,
+-189.561
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.833
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7681.145,
+249.28,
+-274.597
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.94
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.285,
+248.831,
+-326.646
+],
+"rotY": 0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.471
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7688.036,
+249.03,
+-379.232
+],
+"rotY": 0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_front_01.bsr",
+"part": null,
+"region": [
+161,
+91
+],
+"uid": 2281746434,
+"static": 53,
+"modelKey": "bld_cj_thiefvill_front_01",
+"heightAboveGround": 41.019
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7270.436,
+270.512,
+8.434
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_01_01.bsr",
+"part": null,
+"region": [
+160,
+91
+],
+"uid": 43010,
+"static": 132,
+"modelKey": "bld_cj_thiefvill_01_01",
+"heightAboveGround": 60.09
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7270.418,
+270.496,
+-66.319
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_01_01.bsr",
+"part": null,
+"region": [
+160,
+91
+],
+"uid": 43010,
+"static": 132,
+"modelKey": "bld_cj_thiefvill_01_01",
+"heightAboveGround": 60.491
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7363.742,
+270.585,
+-66.342
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_01_01.bsr",
+"part": null,
+"region": [
+160,
+91
+],
+"uid": 43010,
+"static": 132,
+"modelKey": "bld_cj_thiefvill_01_01",
+"heightAboveGround": 112.254
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7363.839,
+270.54,
+8.435
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_01_01.bsr",
+"part": null,
+"region": [
+160,
+91
+],
+"uid": 43010,
+"static": 132,
+"modelKey": "bld_cj_thiefvill_01_01",
+"heightAboveGround": 66.592
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+8149.603,
+197.975,
+-19.33
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+163,
+91
+],
+"uid": 41986,
+"static": 220,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 5.722
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+8149.548,
+188.108,
+-19.313
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+163,
+91
+],
+"uid": 41986,
+"static": 220,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -4.145
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8768.726,
+9.93,
+-135.24
+],
+"rotY": 2.559,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 17410,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.818
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8760.302,
+9.932,
+-122.501
+],
+"rotY": 2.559,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 17410,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 4.622
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8722.359,
+129.886,
+-152.074
+],
+"rotY": 2.559,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 17410,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -6.846
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8727.929,
+129.886,
+-160.59
+],
+"rotY": 2.559,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 17410,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -6.706
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8842.086,
+-112.151,
+-141.138
+],
+"rotY": 2.6704,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 19457,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -102.457
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8835.13,
+-112.149,
+-127.541
+],
+"rotY": 2.6704,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 19457,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -101.025
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8794.135,
+7.806,
+-152.713
+],
+"rotY": 2.6704,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 19457,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -16.051
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8798.724,
+7.806,
+-161.795
+],
+"rotY": 2.6704,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 19457,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -23.403
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8748.782,
+2.317,
+-40.996
+],
+"rotY": 2.8814,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 41985,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -8.049
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8744.829,
+2.319,
+-26.243
+],
+"rotY": 2.8814,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 41985,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -3.201
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8699.47,
+122.274,
+-42.271
+],
+"rotY": 2.8814,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 41985,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 12.282
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8702.056,
+122.274,
+-52.113
+],
+"rotY": 2.8814,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+91
+],
+"uid": 41985,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 14.464
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+8093.307,
+190.113,
+171.899
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+163,
+92
+],
+"uid": 24578,
+"static": 427,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 5.279
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+8093.252,
+180.247,
+171.916
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+163,
+92
+],
+"uid": 24578,
+"static": 427,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -4.588
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+9238.084,
+28.061,
+80.742
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+167,
+92
+],
+"uid": 73729,
+"static": 496,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.261
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+9238.067,
+18.194,
+80.686
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+167,
+92
+],
+"uid": 73729,
+"static": 496,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.606
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+9521.725,
+31.89,
+75.541
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+168,
+92
+],
+"uid": 8193,
+"static": 521,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.259
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+9521.708,
+22.024,
+75.486
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+168,
+92
+],
+"uid": 8193,
+"static": 521,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.61
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+9913.264,
+7.862,
+78.592
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+169,
+92
+],
+"uid": 10241,
+"static": 532,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.201
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+9913.247,
+-2.005,
+78.537
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+169,
+92
+],
+"uid": 10241,
+"static": 532,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.665
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7343.517,
+249.362,
+308.312
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 34.34
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7395.98,
+254.721,
+311.18
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 36.799
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7446.509,
+250.086,
+311.128
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 37.855
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7531.69,
+250.014,
+315.293
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 43.882
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7583.61,
+249.383,
+308.291
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 44.355
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7636.464,
+249.791,
+308.364
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 44.545
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7239.851,
+249.466,
+309.922
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 42.186
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7187.985,
+254.347,
+317.101
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 47.309
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7137.217,
+250.03,
+313.075
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 43.004
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7052.048,
+250.046,
+317.189
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 42.856
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+7000.251,
+249.426,
+310.296
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/cj_thiefvill/cj_thiefvill_right_01.bsr",
+"part": null,
+"region": [
+160,
+93
+],
+"uid": 2050,
+"static": 760,
+"modelKey": "bld_cj_thiefvill_right_01",
+"heightAboveGround": 42.136
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10462.433,
+11.482,
+664.573
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+171,
+94
+],
+"uid": 10241,
+"static": 1925,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 0.546
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10463.721,
+12.819,
+667.343
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+171,
+94
+],
+"uid": 10241,
+"static": 1925,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 2.099
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10588.064,
+25.78,
+786.848
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+171,
+94
+],
+"uid": 36866,
+"static": 1949,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 0.73
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10589.352,
+27.117,
+789.619
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+171,
+94
+],
+"uid": 36866,
+"static": 1949,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 2.067
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10945.311,
+33.574,
+825.335
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+173,
+94
+],
+"uid": 40962,
+"static": 2057,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 1.113
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+10946.6,
+34.911,
+828.106
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+173,
+94
+],
+"uid": 40962,
+"static": 2057,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 1.968
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+11131.68,
+45.805,
+819.458
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+173,
+94
+],
+"uid": 44034,
+"static": 2058,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 0.311
+},
+{
+"efp": "map/w_cd_shri.efp",
+"fx": "effects/map/w_cd_shri.json",
+"pos": [
+11132.969,
+47.142,
+822.229
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_brazier_etc01.bsr",
+"part": null,
+"region": [
+173,
+94
+],
+"uid": 44034,
+"static": 2058,
+"modelKey": "bld_cj_brazier_etc01",
+"heightAboveGround": 1.565
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8667.056,
+5.245,
+1319.992
+],
+"rotY": -2.5845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37889,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -23.93
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8675.11,
+5.247,
+1332.97
+],
+"rotY": -2.5845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37889,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 4.669
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8632.387,
+125.202,
+1355.082
+],
+"rotY": -2.5845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37889,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.691
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8626.978,
+125.202,
+1346.463
+],
+"rotY": -2.5845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37889,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -4.219
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8677.924,
+2.631,
+1342.082
+],
+"rotY": -3.0302,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37891,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.589
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8679.596,
+2.633,
+1357.264
+],
+"rotY": -3.0302,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37891,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -41.456
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8631.514,
+122.587,
+1358.799
+],
+"rotY": -3.0302,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37891,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -5.102
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8630.349,
+122.587,
+1348.69
+],
+"rotY": -3.0302,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 37891,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -2.065
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8670.136,
+6.202,
+1387.484
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 111618,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -0.006
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8670.111,
+6.204,
+1402.758
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 111618,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 3.442
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8622.156,
+126.159,
+1398.938
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 111618,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -5.454
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8622.122,
+126.159,
+1388.763
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 111618,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.539
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8672.916,
+-1.262,
+1406.304
+],
+"rotY": 2.887,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46083,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -8.052
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8669.046,
+-1.26,
+1421.079
+],
+"rotY": 2.887,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46083,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -34.652
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8623.598,
+118.695,
+1405.305
+],
+"rotY": 2.887,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46083,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -9.822
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8626.128,
+118.695,
+1395.449
+],
+"rotY": 2.887,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46083,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -10.332
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8669.537,
+-8.097,
+1446.206
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -13.468
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8662.714,
+-8.095,
+1459.87
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -20.048
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8621.476,
+111.859,
+1435.097
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -8.836
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8625.977,
+111.859,
+1425.971
+],
+"rotY": 2.6801,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+164,
+96
+],
+"uid": 46084,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -8.844
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8681.582,
+7.738,
+1323.295
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 24578,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 15.974
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+8656.603,
+65.942,
+1323.349
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 24578,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.152
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8676.69,
+4.125,
+1339.296
+],
+"rotY": -2.7596,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 24579,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.886
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+8653.531,
+62.329,
+1348.658
+],
+"rotY": -2.7596,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 24579,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -0.549
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8670.12,
+2.829,
+1438.634
+],
+"rotY": 2.6164,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 40961,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.669
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+8648.48,
+61.033,
+1426.157
+],
+"rotY": 2.6164,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+96
+],
+"uid": 40961,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -25.981
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5910.448,
+46.61,
+1667.254
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+97
+],
+"uid": 101378,
+"static": 3553,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 28.255
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5910.448,
+46.61,
+1667.254
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+97
+],
+"uid": 101378,
+"static": 3553,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 28.255
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9282.009,
+7.5,
+1522.856
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light02.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 9220,
+"static": 3749,
+"modelKey": "bld_cj_pub01_light02",
+"heightAboveGround": 5.124
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9307.647,
+15.012,
+1512.492
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 9221,
+"static": 3750,
+"modelKey": "bld_cj_pub01_light01",
+"heightAboveGround": 12.659
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9302.609,
+15.048,
+1496.25
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 9222,
+"static": 3751,
+"modelKey": "bld_cj_pub01_light01",
+"heightAboveGround": 12.658
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9342.364,
+16.605,
+1527.994
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light03.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10243,
+"static": 3754,
+"modelKey": "bld_cj_pub01_light03",
+"heightAboveGround": 14.105
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9342.364,
+10.676,
+1527.994
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light03.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10243,
+"static": 3754,
+"modelKey": "bld_cj_pub01_light03",
+"heightAboveGround": 8.176
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9357.168,
+16.612,
+1527.496
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light03.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10244,
+"static": 3755,
+"modelKey": "bld_cj_pub01_light03",
+"heightAboveGround": 14.112
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9357.168,
+10.684,
+1527.496
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light03.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10244,
+"static": 3755,
+"modelKey": "bld_cj_pub01_light03",
+"heightAboveGround": 8.184
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9319.755,
+15.006,
+1520.016
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10245,
+"static": 3756,
+"modelKey": "bld_cj_pub01_light01",
+"heightAboveGround": 12.666
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9328.131,
+7.508,
+1523.036
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light02.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 10246,
+"static": 3757,
+"modelKey": "bld_cj_pub01_light02",
+"heightAboveGround": 5.138
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+9398.592,
+15.341,
+1492.864
+],
+"rotY": -0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_resta01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 11268,
+"static": 3758,
+"modelKey": "bld_cj_resta01",
+"heightAboveGround": 12.951
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9379.539,
+15.113,
+1520.577
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 11272,
+"static": 3761,
+"modelKey": "bld_cj_pub01_light01",
+"heightAboveGround": 12.653
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9371.931,
+7.631,
+1522.924
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub01_light02.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 11273,
+"static": 3762,
+"modelKey": "bld_cj_pub01_light02",
+"heightAboveGround": 5.131
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9460.241,
+6.597,
+1529.276
+],
+"rotY": -0.6283,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 13313,
+"static": 3766,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 4.415
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9455.55,
+8.168,
+1522.631
+],
+"rotY": -0.6283,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 13313,
+"static": 3766,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 5.727
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9279.537,
+4.01,
+1579.266
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 17410,
+"static": 3777,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 4.01
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9427.875,
+6.986,
+1579.038
+],
+"rotY": -0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adult04_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 20483,
+"static": 3787,
+"modelKey": "bld_cj_adult04_light01",
+"heightAboveGround": 6.986
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9440.506,
+6.986,
+1579.389
+],
+"rotY": -0.0,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adult04_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 20484,
+"static": 3788,
+"modelKey": "bld_cj_adult04_light01",
+"heightAboveGround": 6.986
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9440.454,
+6.986,
+1568.968
+],
+"rotY": -2.9845,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adult04_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 20485,
+"static": 3789,
+"modelKey": "bld_cj_adult04_light01",
+"heightAboveGround": 6.986
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9427.994,
+6.986,
+1569.301
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adult04_light01.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 20486,
+"static": 3790,
+"modelKey": "bld_cj_adult04_light01",
+"heightAboveGround": 6.986
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9279.55,
+3.923,
+1593.683
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 25606,
+"static": 3796,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 3.923
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9279.664,
+4.056,
+1607.105
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 25607,
+"static": 3797,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 4.056
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9279.559,
+3.995,
+1622.006
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 25608,
+"static": 3798,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 3.995
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9359.397,
+4.489,
+1599.928
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_resta01_light_n.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 26651,
+"static": 3826,
+"modelKey": "bld_cj_resta01_light_n",
+"heightAboveGround": 4.483
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9359.397,
+4.512,
+1598.075
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_resta01_light_n.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 26651,
+"static": 3826,
+"modelKey": "bld_cj_resta01_light_n",
+"heightAboveGround": 4.51
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9316.258,
+3.986,
+1608.888
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 26652,
+"static": 3827,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 3.986
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9316.06,
+4.034,
+1592.405
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_pub03_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 26653,
+"static": 3828,
+"modelKey": "bld_cj_pub03_light",
+"heightAboveGround": 4.034
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9427.666,
+16.89,
+1629.337
+],
+"rotY": -2.3562,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_luxu_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 28678,
+"static": 3839,
+"modelKey": "bld_cj_luxu_light",
+"heightAboveGround": 16.696
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9441.264,
+16.725,
+1631.316
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_luxu_light.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 28679,
+"static": 3840,
+"modelKey": "bld_cj_luxu_light",
+"heightAboveGround": 16.725
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9325.867,
+11.434,
+1677.231
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adultenter.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 34819,
+"static": 3885,
+"modelKey": "bld_cj_adultenter",
+"heightAboveGround": 11.434
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9335.624,
+11.384,
+1677.231
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adultenter.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 34819,
+"static": 3885,
+"modelKey": "bld_cj_adultenter",
+"heightAboveGround": 11.384
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9368.126,
+4.17,
+1690.568
+],
+"rotY": -0.6283,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 44034,
+"static": 3891,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 4.555
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9363.435,
+5.741,
+1683.923
+],
+"rotY": -0.6283,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 44034,
+"static": 3891,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 5.688
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9430.465,
+11.515,
+1678.743
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adultenter.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 36865,
+"static": 3960,
+"modelKey": "bld_cj_adultenter",
+"heightAboveGround": 11.454
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9440.222,
+11.465,
+1678.743
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan02/cj_adultenter.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 36865,
+"static": 3960,
+"modelKey": "bld_cj_adultenter",
+"heightAboveGround": 11.377
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+9267.829,
+2.618,
+1712.956
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+167,
+97
+],
+"uid": 41985,
+"static": 4013,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.638
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9555.72,
+6.128,
+1520.276
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_stab.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 8193,
+"static": 4065,
+"modelKey": "bld_cj_stab",
+"heightAboveGround": 6.128
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9555.691,
+6.141,
+1534.357
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_stab.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 8193,
+"static": 4065,
+"modelKey": "bld_cj_stab",
+"heightAboveGround": 6.141
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+9640.888,
+2.591,
+1446.281
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 2049,
+"static": 4068,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.648
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+9663.637,
+2.555,
+1446.922
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 3075,
+"static": 4070,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.625
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9603.776,
+11.848,
+1523.961
+],
+"rotY": 2.3562,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_jang_gaobj01.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 10246,
+"static": 4086,
+"modelKey": "bld_cj_jang_gaobj01",
+"heightAboveGround": 16.818
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9696.471,
+11.9,
+1522.345
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_jang_gaobj01.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 12307,
+"static": 4116,
+"modelKey": "bld_cj_jang_gaobj01",
+"heightAboveGround": 16.85
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9543.779,
+6.259,
+1614.788
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_armo.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 24580,
+"static": 4136,
+"modelKey": "bld_cj_armo",
+"heightAboveGround": 6.259
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+9539.904,
+3.624,
+1607.829
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_armo.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 24580,
+"static": 4136,
+"modelKey": "bld_cj_armo",
+"heightAboveGround": 3.624
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+9540.076,
+3.817,
+1613.155
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_armo.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 24580,
+"static": 4136,
+"modelKey": "bld_cj_armo",
+"heightAboveGround": 3.817
+},
+{
+"efp": "map/multigi.efp",
+"fx": "effects/map/multigi.json",
+"pos": [
+9649.757,
+4.491,
+1561.123
+],
+"rotY": -0.0062,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_wf_dr.cpd",
+"part": "res/nature/particle/cj_wf_dr_01.bsr",
+"region": [
+168,
+97
+],
+"uid": 1655655431,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 12.651
+},
+{
+"efp": "map/multigi.efp",
+"fx": "effects/map/multigi.json",
+"pos": [
+9651.156,
+-4.629,
+1557.537
+],
+"rotY": -0.0062,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_wf_dr.cpd",
+"part": "res/nature/particle/cj_wf_dr_03.bsr",
+"region": [
+168,
+97
+],
+"uid": 1655655431,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 3.531
+},
+{
+"efp": "map/multigi.efp",
+"fx": "effects/map/multigi.json",
+"pos": [
+9648.756,
+-4.805,
+1557.719
+],
+"rotY": -0.0062,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_wf_dr.cpd",
+"part": "res/nature/particle/cj_wf_dr_04.bsr",
+"region": [
+168,
+97
+],
+"uid": 1655655431,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 3.355
+},
+{
+"efp": "map/multigi.efp",
+"fx": "effects/map/multigi.json",
+"pos": [
+9647.331,
+-4.754,
+1558.162
+],
+"rotY": -0.0062,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_wf_dr.cpd",
+"part": "res/nature/particle/cj_wf_dr_05.bsr",
+"region": [
+168,
+97
+],
+"uid": 1655655431,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 3.406
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9752.338,
+5.692,
+1613.771
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_acce.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 29698,
+"static": 4148,
+"modelKey": "bld_cj_acce",
+"heightAboveGround": 5.692
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9752.344,
+5.667,
+1624.724
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_acce.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 29698,
+"static": 4148,
+"modelKey": "bld_cj_acce",
+"heightAboveGround": 5.667
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9605.229,
+11.848,
+1613.015
+],
+"rotY": -2.3562,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_jang_gaobj01.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 26629,
+"static": 4159,
+"modelKey": "bld_cj_jang_gaobj01",
+"heightAboveGround": 16.818
+},
+{
+"efp": "map/cj_pal_lamp_red.efp",
+"fx": "effects/map/cj_pal_lamp_red.json",
+"pos": [
+9693.514,
+11.848,
+1614.316
+],
+"rotY": -0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_jang_gaobj01.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 27656,
+"static": 4206,
+"modelKey": "bld_cj_jang_gaobj01",
+"heightAboveGround": 16.798
+},
+{
+"efp": "map/oas_hot_etc_b.efp",
+"fx": "effects/map/oas_hot_etc_b.json",
+"pos": [
+9532.708,
+14.383,
+1673.971
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weapon.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32770,
+"static": 4251,
+"modelKey": "bld_cj_weapon",
+"heightAboveGround": 14.383
+},
+{
+"efp": "map/oas_hot_etc_b.efp",
+"fx": "effects/map/oas_hot_etc_b.json",
+"pos": [
+9541.452,
+13.586,
+1674.128
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weapon.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32770,
+"static": 4251,
+"modelKey": "bld_cj_weapon",
+"heightAboveGround": 13.586
+},
+{
+"efp": "map/cj_pal_lamp_red_b.efp",
+"fx": "effects/map/cj_pal_lamp_red_b.json",
+"pos": [
+9526.857,
+5.77,
+1657.727
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weapon.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32770,
+"static": 4251,
+"modelKey": "bld_cj_weapon",
+"heightAboveGround": 5.77
+},
+{
+"efp": "map/oas_hot_etc_b.efp",
+"fx": "effects/map/oas_hot_etc_b.json",
+"pos": [
+9550.771,
+11.868,
+1674.635
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weapon.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32770,
+"static": 4251,
+"modelKey": "bld_cj_weapon",
+"heightAboveGround": 11.868
+},
+{
+"efp": "map/oas_hot_etc_b.efp",
+"fx": "effects/map/oas_hot_etc_b.json",
+"pos": [
+9530.77,
+8.478,
+1657.742
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weap_chimn.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32769,
+"static": 4252,
+"modelKey": "bld_cj_weap_chimn",
+"heightAboveGround": 8.478
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+9536.518,
+1.211,
+1657.804
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weap_chimn.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32769,
+"static": 4252,
+"modelKey": "bld_cj_weap_chimn",
+"heightAboveGround": 1.211
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+9530.08,
+8.159,
+1657.707
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_weap_chimn.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 32769,
+"static": 4252,
+"modelKey": "bld_cj_weap_chimn",
+"heightAboveGround": 8.159
+},
+{
+"efp": "map/cj_pal_potal_blue.efp",
+"fx": "effects/map/cj_pal_potal_blue.json",
+"pos": [
+9692.859,
+-0.919,
+1646.683
+],
+"rotY": -2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_portal_stone.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 35859,
+"static": 4300,
+"modelKey": "bld_cj_portal_stone",
+"heightAboveGround": 4.051
+},
+{
+"efp": "map/w_cd_potal_blue_g.efp",
+"fx": "effects/map/w_cd_potal_blue_g.json",
+"pos": [
+9692.862,
+-1.672,
+1646.688
+],
+"rotY": -2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_portal_stone.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 35859,
+"static": 4300,
+"modelKey": "bld_cj_portal_stone",
+"heightAboveGround": 3.298
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+9745.16,
+5.405,
+1659.957
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_etc.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 37891,
+"static": 4302,
+"modelKey": "bld_cj_etc",
+"heightAboveGround": 5.405
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+9745.165,
+5.39,
+1642.237
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_etc.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 37891,
+"static": 4302,
+"modelKey": "bld_cj_etc",
+"heightAboveGround": 5.39
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9541.117,
+2.153,
+1722.756
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 40962,
+"static": 4314,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9579.046,
+2.818,
+1722.783
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 41985,
+"static": 4318,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.592
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9622.69,
+2.059,
+1723.332
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 43009,
+"static": 4322,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.587
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9694.388,
+1.99,
+1722.527
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 44033,
+"static": 4329,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 1.925
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9767.437,
+1.99,
+1722.744
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+168,
+97
+],
+"uid": 46081,
+"static": 4334,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 1.896
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+9824.753,
+10.029,
+1653.889
+],
+"rotY": -1.5611,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/monsterstadium/cj_monstad_door01.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 25603,
+"static": 4375,
+"modelKey": "bld_cj_monstad_door01",
+"heightAboveGround": 17.461
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+9863.275,
+10.029,
+1653.342
+],
+"rotY": -1.5611,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/monsterstadium/cj_monstad_door01.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 25603,
+"static": 4375,
+"modelKey": "bld_cj_monstad_door01",
+"heightAboveGround": 17.749
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+9824.265,
+10.029,
+1603.513
+],
+"rotY": -1.5611,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/monsterstadium/cj_monstad_door01.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 25603,
+"static": 4375,
+"modelKey": "bld_cj_monstad_door01",
+"heightAboveGround": 13.732
+},
+{
+"efp": "map/frame.efp",
+"fx": "effects/map/frame.json",
+"pos": [
+9862.789,
+10.029,
+1603.139
+],
+"rotY": -1.5611,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/monsterstadium/cj_monstad_door01.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 25603,
+"static": 4375,
+"modelKey": "bld_cj_monstad_door01",
+"heightAboveGround": 11.975
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9904.187,
+2.392,
+1689.84
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 43017,
+"static": 4472,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.589
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9931.861,
+2.426,
+1689.833
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 43018,
+"static": 4473,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.593
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9982.819,
+3.489,
+1695.094
+],
+"rotY": 0.4712,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 44035,
+"static": 4474,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 3.822
+},
+{
+"efp": "map/light.efp",
+"fx": "effects/map/light.json",
+"pos": [
+9974.769,
+5.06,
+1696.256
+],
+"rotY": 0.4712,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan01/cj_streetstall.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 44035,
+"static": 4474,
+"modelKey": "bld_cj_streetstall",
+"heightAboveGround": 5.464
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9954.94,
+2.422,
+1689.854
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 44033,
+"static": 4476,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.567
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+10000.308,
+2.612,
+1698.315
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 45057,
+"static": 4477,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.612
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+10000.012,
+2.684,
+1726.203
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+169,
+97
+],
+"uid": 45060,
+"static": 4478,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.684
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5889.561,
+50.187,
+1760.398
+],
+"rotY": -1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+98
+],
+"uid": 2049,
+"static": 4581,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 36.511
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5889.561,
+50.187,
+1760.398
+],
+"rotY": -1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+98
+],
+"uid": 2049,
+"static": 4581,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 36.511
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5944.123,
+110.759,
+1987.984
+],
+"rotY": -0.4712,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+98
+],
+"uid": 100707330,
+"static": 4589,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 72.41
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5944.123,
+110.759,
+1987.984
+],
+"rotY": -0.4712,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+98
+],
+"uid": 100707330,
+"static": 4589,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 72.41
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9294.518,
+2.59,
+1770.858
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 1028,
+"static": 4874,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9293.846,
+2.59,
+1749.183
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 1029,
+"static": 4875,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+9268.587,
+2.466,
+1737.418
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/jangan_enter/cj_enter_fire.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 1025,
+"static": 4877,
+"modelKey": "bld_cj_enter_fire",
+"heightAboveGround": 2.466
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9315.914,
+2.59,
+1771.041
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 2054,
+"static": 4887,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9360.136,
+2.59,
+1769.916
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 3077,
+"static": 4889,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9377.818,
+2.59,
+1770.227
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 3078,
+"static": 4895,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9440.975,
+2.59,
+1774.458
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 4104,
+"static": 4907,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9440.965,
+2.59,
+1739.15
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 4105,
+"static": 4908,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.593
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9467.045,
+2.59,
+1774.124
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 5129,
+"static": 4922,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9360.043,
+2.59,
+1805.819
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 11267,
+"static": 4936,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9360.032,
+2.59,
+1787.994
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 11268,
+"static": 4937,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9378.205,
+2.59,
+1787.985
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 11269,
+"static": 4943,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9378.092,
+2.59,
+1806.006
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 11270,
+"static": 4944,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9359.162,
+8.59,
+1913.907
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 26634,
+"static": 5042,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9395.995,
+8.59,
+1913.466
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 27651,
+"static": 5046,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9306.056,
+8.59,
+1920.798
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 33794,
+"static": 5060,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9306.082,
+8.59,
+1932.981
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 33795,
+"static": 5061,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9305.893,
+8.59,
+1949.69
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 33796,
+"static": 5062,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9318.043,
+8.59,
+1950.116
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 34818,
+"static": 5066,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9318.215,
+8.59,
+1933.575
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 34820,
+"static": 5067,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9318.196,
+8.59,
+1920.807
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 34821,
+"static": 5068,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9360.101,
+8.59,
+1930.595
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 35844,
+"static": 5070,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9396.203,
+8.59,
+1931.417
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 35841,
+"static": 5076,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9432.607,
+8.59,
+1956.657
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36865,
+"static": 5078,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9432.646,
+8.59,
+1938.858
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36868,
+"static": 5079,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9432.748,
+8.59,
+1920.744
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36869,
+"static": 5080,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9447.712,
+8.59,
+1956.99
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36870,
+"static": 5081,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9447.626,
+8.59,
+1938.873
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36871,
+"static": 5082,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+9447.742,
+8.59,
+1920.722
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_pal_lamp.bsr",
+"part": null,
+"region": [
+167,
+98
+],
+"uid": 36872,
+"static": 5083,
+"modelKey": "prop_cj_pal_lamp",
+"heightAboveGround": 2.59
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9635.335,
+2.448,
+1759.875
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 2061,
+"static": 5151,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9635.349,
+2.448,
+1742.754
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 2062,
+"static": 5152,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9635.338,
+5.448,
+1776.375
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 10245,
+"static": 5166,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9660.495,
+2.448,
+1760.648
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 3087,
+"static": 5186,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9660.467,
+2.448,
+1743.537
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 3088,
+"static": 5187,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9660.54,
+5.448,
+1776.377
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 11270,
+"static": 5203,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9635.292,
+5.448,
+1799.858
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 10256,
+"static": 5258,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9660.51,
+5.448,
+1799.865
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 11271,
+"static": 5275,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.448
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9532.438,
+18.987,
+1948.478
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 32769,
+"static": 5343,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.452
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9550.54,
+18.993,
+1948.404
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 32770,
+"static": 5344,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.449
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9568.776,
+18.993,
+1948.119
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 33797,
+"static": 5350,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.453
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9586.809,
+18.993,
+1948.232
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 33798,
+"static": 5351,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.453
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9604.659,
+18.915,
+1948.325
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 34822,
+"static": 5355,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9622.76,
+18.915,
+1948.317
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 34823,
+"static": 5356,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9686.223,
+19.095,
+1948.526
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 35845,
+"static": 5362,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.595
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9704.2,
+18.915,
+1948.395
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 36871,
+"static": 5368,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9721.368,
+18.915,
+1948.515
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 36873,
+"static": 5369,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9739.561,
+18.915,
+1948.368
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 36874,
+"static": 5370,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9757.832,
+18.915,
+1948.268
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 37889,
+"static": 5372,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/cj_pal_lamp_orange_s.efp",
+"fx": "effects/map/cj_pal_lamp_orange_s.json",
+"pos": [
+9766.309,
+18.915,
+1948.535
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/china/jangan/cj_lamp01.bsr",
+"part": null,
+"region": [
+168,
+98
+],
+"uid": 37890,
+"static": 5373,
+"modelKey": "prop_cj_lamp01",
+"heightAboveGround": 2.445
+},
+{
+"efp": "map/pajang.efp",
+"fx": "effects/map/pajang.json",
+"pos": [
+9895.916,
+-3.811,
+1762.886
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle01.cpd",
+"part": "res/nature/particle/waterfall-turtle01-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 2059,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.476
+},
+{
+"efp": "map/pokpopapyun.efp",
+"fx": "effects/map/pokpopapyun.json",
+"pos": [
+9895.907,
+-3.786,
+1762.911
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle01.cpd",
+"part": "res/nature/particle/waterfall-turtle01-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 2059,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.506
+},
+{
+"efp": "map/pajang.efp",
+"fx": "effects/map/pajang.json",
+"pos": [
+9863.35,
+-4.601,
+1787.237
+],
+"rotY": -0.0775,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle02.cpd",
+"part": "res/nature/particle/waterfall-turtle02-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 9228,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.5
+},
+{
+"efp": "map/pokpopapyun.efp",
+"fx": "effects/map/pokpopapyun.json",
+"pos": [
+9863.35,
+-4.577,
+1787.245
+],
+"rotY": -0.0775,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle02.cpd",
+"part": "res/nature/particle/waterfall-turtle02-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 9228,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.525
+},
+{
+"efp": "map/pajang.efp",
+"fx": "effects/map/pajang.json",
+"pos": [
+9910.123,
+-4.91,
+1782.194
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle01.cpd",
+"part": "res/nature/particle/waterfall-turtle01-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 10252,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -0.35
+},
+{
+"efp": "map/pokpopapyun.efp",
+"fx": "effects/map/pokpopapyun.json",
+"pos": [
+9910.098,
+-4.885,
+1782.185
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle01.cpd",
+"part": "res/nature/particle/waterfall-turtle01-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 10252,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -0.295
+},
+{
+"efp": "map/pajang.efp",
+"fx": "effects/map/pajang.json",
+"pos": [
+9929.631,
+-4.241,
+1787.315
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle02.cpd",
+"part": "res/nature/particle/waterfall-turtle02-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 10253,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.451
+},
+{
+"efp": "map/pokpopapyun.efp",
+"fx": "effects/map/pokpopapyun.json",
+"pos": [
+9929.63,
+-4.216,
+1787.306
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/waterfall-turtle02.cpd",
+"part": "res/nature/particle/waterfall-turtle02-1.bsr",
+"region": [
+169,
+98
+],
+"uid": 10253,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.475
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5814.956,
+95.118,
+2125.924
+],
+"rotY": 2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 17409,
+"static": 5588,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 14.616
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5814.956,
+95.118,
+2125.924
+],
+"rotY": 2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 17409,
+"static": 5588,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 14.616
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5936.988,
+101.714,
+2156.448
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 15559682,
+"static": 5589,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 59.866
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5936.988,
+101.714,
+2156.448
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 15559682,
+"static": 5589,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 59.866
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5924.684,
+77.474,
+2230.533
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 3048049665,
+"static": 5592,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 56.037
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5924.684,
+77.474,
+2230.533
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 3048049665,
+"static": 5592,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 56.037
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+5954.244,
+56.457,
+2182.056
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 27649,
+"static": 5594,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 32.401
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+5954.244,
+56.457,
+2182.056
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+155,
+99
+],
+"uid": 27649,
+"static": 5594,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 32.401
+},
+{
+"efp": "dun/red_orange_flame.efp",
+"fx": "effects/dun/red_orange_flame.json",
+"pos": [
+6077.202,
+46.721,
+2231.558
+],
+"rotY": -0.3301,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+99
+],
+"uid": 32771,
+"static": 5604,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 28.364
+},
+{
+"efp": "dun/red_orange_flame_glow_3small.efp",
+"fx": "effects/dun/red_orange_flame_glow_3small.json",
+"pos": [
+6077.202,
+46.721,
+2231.558
+],
+"rotY": -0.3301,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/china/dunhuang/ravine/w_cd_ravi_house_01.bsr",
+"part": null,
+"region": [
+156,
+99
+],
+"uid": 32771,
+"static": 5604,
+"modelKey": "bld_w_cd_ravi_house_01",
+"heightAboveGround": 28.364
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8786.693,
+-30.033,
+2133.601
+],
+"rotY": 2.6109,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 18434,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -42.694
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8778.941,
+-30.031,
+2146.761
+],
+"rotY": 2.6109,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 18434,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -35.243
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8739.515,
+89.923,
+2119.195
+],
+"rotY": 2.6109,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 18434,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -4.553
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8744.636,
+89.924,
+2110.402
+],
+"rotY": 2.6109,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 18434,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -5.933
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8818.452,
+4.213,
+2098.585
+],
+"rotY": 2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+99
+],
+"uid": 11265,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 5.181
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+8794.679,
+62.417,
+2090.917
+],
+"rotY": 2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+165,
+99
+],
+"uid": 11265,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.676
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8738.04,
+5.944,
+2197.583
+],
+"rotY": 2.4752,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 25601,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 4.206
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+8728.579,
+5.946,
+2209.573
+],
+"rotY": 2.4752,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 25601,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 2.817
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8693.244,
+125.901,
+2176.927
+],
+"rotY": 2.4752,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 25601,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -7.843
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+8699.508,
+125.901,
+2168.907
+],
+"rotY": 2.4752,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+165,
+99
+],
+"uid": 25601,
+"static": null,
+"modelKey": null,
+"heightAboveGround": -7.743
+}
+],
+"statics_add": [
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10644.601,
+"z": 2862.294,
+"rotY": -2.298,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 65.24
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10633.082,
+"z": 2862.927,
+"rotY": -3.014,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 27.656
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10651.382,
+"z": 2860.626,
+"rotY": 2.68,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 34.098
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10940.342,
+"z": 2868.3,
+"rotY": -1.003,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 92.045
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10938.541,
+"z": 2859.294,
+"rotY": 0.159,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 87.095
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 10944.836,
+"z": 2860.695,
+"rotY": 0.0,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 83.206
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8728.179,
+"z": -152.814,
+"rotY": 2.559,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -6.447
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8799.837,
+"z": -154.095,
+"rotY": 2.67,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -13.135
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8704.756,
+"z": -44.817,
+"rotY": 2.881,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 32.236
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8634.147,
+"z": 1349.486,
+"rotY": -2.585,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 15.536
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8635.515,
+"z": 1354.507,
+"rotY": -3.03,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 13.379
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8626.61,
+"z": 1395.119,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -2.238
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8628.87,
+"z": 1402.73,
+"rotY": 2.887,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -2.172
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8627.164,
+"z": 1433.659,
+"rotY": 2.68,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -7.867
+},
+{
+"modelKey": "prop_cj_waterfall01",
+"x": 8669.833,
+"z": 1323.194,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 50.849
+},
+{
+"modelKey": "prop_cj_waterfall01",
+"x": 8665.751,
+"z": 1343.581,
+"rotY": -2.76,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 39.862
+},
+{
+"modelKey": "prop_cj_waterfall01",
+"x": 8660.005,
+"z": 1432.656,
+"rotY": 2.616,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 40.389
+},
+{
+"modelKey": "prop_cj_wf_dr",
+"x": 9649.794,
+"z": 1560.685,
+"rotY": -0.006,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 18.522
+},
+{
+"modelKey": "prop_waterfall_turtle01",
+"x": 9895.916,
+"z": 1765.154,
+"rotY": -1.571,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 2.581
+},
+{
+"modelKey": "prop_waterfall_turtle02",
+"x": 9864.693,
+"z": 1787.353,
+"rotY": -0.078,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 1.035
+},
+{
+"modelKey": "prop_waterfall_turtle01",
+"x": 9907.855,
+"z": 1782.194,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 0.048
+},
+{
+"modelKey": "prop_waterfall_turtle02",
+"x": 9928.282,
+"z": 1787.303,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 2.152
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8745.289,
+"z": 2118.155,
+"rotY": 2.611,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 0.233
+},
+{
+"modelKey": "prop_cj_waterfall01",
+"x": 8807.31,
+"z": 2094.858,
+"rotY": 2.827,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 29.707
+},
+{
+"modelKey": "prop_cj_waterfall02",
+"x": 8699.106,
+"z": 2176.677,
+"rotY": 2.475,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -3.378
+}
+],
+"uv_scroll": {
+"prop_cj_waterfall01": [
+{
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"mesh": "oa_ho_waterfall01_01-1",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.909999966621399,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.909999966621399,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_01"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_02.bsr",
+"mesh": "oa_ho_waterfall01_02",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_02"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_03.bsr",
+"mesh": "oa_ho_waterfall01_03",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_03"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_04.bsr",
+"mesh": "oa_ho_waterfall01_04",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.1100000143051147,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.1100000143051147,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_04"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_05.bsr",
+"mesh": "oa_ho_waterfall01_05",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_05"
+}
+],
+"prop_cj_waterfall02": [
+{
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"mesh": "cj_waterfall02_01",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.909999966621399,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.909999966621399,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_01"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_02.bsr",
+"mesh": "cj_waterfall02_02",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_02"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_03.bsr",
+"mesh": "cj_waterfall02_03",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_03"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_04.bsr",
+"mesh": "cj_waterfall02_04",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.1100000143051147,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.1100000143051147,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_04"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_05.bsr",
+"mesh": "cj_waterfall02_05",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -1.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_05"
+}
+],
+"prop_waterfall_turtle01": [
+{
+"part": "res/nature/particle/waterfall-turtle01-1.bsr",
+"mesh": "waterfall-turtle01-1",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.8199999928474426,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.8199999928474426,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall01"
+},
+{
+"part": "res/nature/particle/waterfall-turtle01-2.bsr",
+"mesh": "waterfall-turtle01-2",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.18000000715255737,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.18000000715255737,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall02"
+},
+{
+"part": "res/nature/particle/waterfall-turtle01-2-2.bsr",
+"mesh": "waterfall-turtle01-2-2",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.800000011920929,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.800000011920929,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "waterfall02-2"
+},
+{
+"part": "res/nature/particle/waterfall-turtle01-3.bsr",
+"mesh": "waterfall-turtle01-3",
+"record0x10000": [
+1.401298464324817e-45,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.17000000178813934,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": 0.17000000178813934,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall03"
+}
+],
+"prop_waterfall_turtle02": [
+{
+"part": "res/nature/particle/waterfall-turtle02-1.bsr",
+"mesh": "waterfall-turtle02-1",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.8199999928474426,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.8199999928474426,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall01-1"
+},
+{
+"part": "res/nature/particle/waterfall-turtle02-2.bsr",
+"mesh": "waterfall-turtle02-2",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.18000000715255737,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.18000000715255737,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall02-1"
+},
+{
+"part": "res/nature/particle/waterfall-turtle02-2-2.bsr",
+"mesh": "waterfall-turtle02-2-2",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-0.800000011920929,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -0.800000011920929,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "waterfall02-2-1"
+},
+{
+"part": "res/nature/particle/waterfall-turtle02-3.bsr",
+"mesh": "waterfall-turtle02-3",
+"record0x10000": [
+1.401298464324817e-45,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.17000000178813934,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": 0.17000000178813934,
+"diffuseKeys": [
+[
+0.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+[
+1.401298464324817e-42,
+1.0,
+1.0,
+1.0,
+1.0
+]
+],
+"glbMesh": "waterfall04-1"
+}
+],
+"prop_cj_wf_dr": [
+{
+"part": "res/nature/particle/cj_wf_dr_01.bsr",
+"mesh": "cj_wf_dr_01",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-2.7799999713897705,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -2.7799999713897705,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_wf_dr_01"
+},
+{
+"part": "res/nature/particle/cj_wf_dr_02.bsr",
+"mesh": "cj_wf_dr_02",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-2.299999952316284,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -2.299999952316284,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_wf_dr_02"
+},
+{
+"part": "res/nature/particle/cj_wf_dr_03.bsr",
+"mesh": "cj_wf_dr_03",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-2.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -2.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_wf_dr_03"
+},
+{
+"part": "res/nature/particle/cj_wf_dr_04.bsr",
+"mesh": "cj_wf_dr_04",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-2.2899999618530273,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -2.2899999618530273,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_wf_dr_04"
+},
+{
+"part": "res/nature/particle/cj_wf_dr_05.bsr",
+"mesh": "cj_wf_dr_05",
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-2.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"vPerSecond": -2.0,
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_wf_dr_05"
+}
+]
+},
+"uv_scroll_$status": "ModPalette record type 0x10000 (84 bytes = 21 f32): exactly one non-zero value, float 14, read as the V scroll speed. Unit (UV per second) and sign convention are NOT proven (exe not traced); apply as UV.y += vPerSecond * t on TEXCOORD_0 (UVs are stored as in the .bms, no flip).",
+"night_$status": "night = the .bsr particle record nocturne byte (1 = shown only at night). When the client switches it is NOT proven; see C_daynight/client/data/day_night.json nightRule."
+}

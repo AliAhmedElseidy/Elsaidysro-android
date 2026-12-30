@@ -1,0 +1,151 @@
+{
+ "$source": "VSRO FILE NEW JOB_SUITS.zip (Aries, tier-1 avatar models; hidden slots PROVEN-DATA from the .bsr). Avatar dress / hat / attach are also hidden while the suit is on (our choice: no clipping).",
+ "hides": {
+  "hunter": [
+   "boots",
+   "chest",
+   "gloves",
+   "head",
+   "pants",
+   "shoulder",
+   "avatarDress",
+   "avatarHat",
+   "avatarAttach"
+  ],
+  "thief": [
+   "boots",
+   "chest",
+   "gloves",
+   "head",
+   "pants",
+   "shoulder",
+   "avatarDress",
+   "avatarHat",
+   "avatarAttach"
+  ],
+  "trader": [
+   "boots",
+   "chest",
+   "gloves",
+   "head",
+   "pants",
+   "shoulder",
+   "avatarDress",
+   "avatarHat",
+   "avatarAttach"
+  ]
+ },
+ "bodyHides": {
+  "$doc": "p206: the base body parts the suit replaces (the parts each covered armour slot hides: chest = torso_upper / torso_lower / arm_upper, gloves = arm_lower / arm_fore, pants = pelvis / thigh, boots = calf, head = hair) - without this the naked body showed through the original 1.188 suits",
+  "hunter": [
+   "torso_upper",
+   "torso_lower",
+   "arm_upper",
+   "arm_lower",
+   "arm_fore",
+   "pelvis",
+   "thigh",
+   "calf"
+  ],
+  "thief": [
+   "torso_upper",
+   "torso_lower",
+   "arm_upper",
+   "arm_lower",
+   "arm_fore",
+   "pelvis",
+   "thigh",
+   "calf",
+   "hair"
+  ],
+  "trader": [
+   "torso_upper",
+   "torso_lower",
+   "arm_upper",
+   "arm_lower",
+   "arm_fore",
+   "pelvis",
+   "thigh",
+   "calf",
+   "hair"
+  ]
+ },
+ "hunter": {
+  "chinaman": [
+   [
+    "job_suit",
+    "items/job/hunter_chinaman.glb"
+   ]
+  ],
+  "chinawoman": [
+   [
+    "job_suit",
+    "items/job/hunter_chinawoman.glb"
+   ]
+  ],
+  "europeman": [
+   [
+    "job_suit",
+    "items/job/hunter_europeman.glb"
+   ]
+  ],
+  "europewoman": [
+   [
+    "job_suit",
+    "items/job/hunter_europewoman.glb"
+   ]
+  ]
+ },
+ "thief": {
+  "chinaman": [
+   [
+    "job_suit",
+    "items/job/thief_chinaman.glb"
+   ]
+  ],
+  "chinawoman": [
+   [
+    "job_suit",
+    "items/job/thief_chinawoman.glb"
+   ]
+  ],
+  "europeman": [
+   [
+    "job_suit",
+    "items/job/thief_europeman.glb"
+   ]
+  ],
+  "europewoman": [
+   [
+    "job_suit",
+    "items/job/thief_europewoman.glb"
+   ]
+  ]
+ },
+ "trader": {
+  "chinaman": [
+   [
+    "job_suit",
+    "items/job/trader_chinaman.glb"
+   ]
+  ],
+  "chinawoman": [
+   [
+    "job_suit",
+    "items/job/trader_chinawoman.glb"
+   ]
+  ],
+  "europeman": [
+   [
+    "job_suit",
+    "items/job/trader_europeman.glb"
+   ]
+  ],
+  "europewoman": [
+   [
+    "job_suit",
+    "items/job/trader_europewoman.glb"
+   ]
+  ]
+ }
+}

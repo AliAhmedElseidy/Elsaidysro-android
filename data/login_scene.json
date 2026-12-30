@@ -1,0 +1,360 @@
+{
+ "$source": "clean 1.188: media/config/option.txt (StartProcess CPSVersionCheck; IntroName script/intro/roc.txt; IntroBGM roc_bgm_total.ogg) + media/script/intro/roc.txt",
+ "scene": "Roc Mountain, region (189,101) and (189,102); zone export login_roc = regions 188-190 x 100-102 (our zone format)",
+ "music": "music/roc_bgm_total.ogg",
+ "worldTime": 22,
+ "worldTimeNote": "S_SetWorldTime 22 at t=0: the login scene is at NIGHT (22:00) with the region env (env id 25 in env.bin)",
+ "camera": {
+  "format": "S_CameraInsert <t s> <rx> <rz> <x> <y> <z> <pitch> <yaw> <roll> <distance>; same key layout as the select camera (position = look-at target, last value = eye distance; PARTLY for this script)",
+  "lengthSeconds": 43.0,
+  "keys": [
+   {
+    "t": 0.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     998.9,
+     2007.49,
+     1169.56
+    ],
+    "pitch": -0.469,
+    "yaw": 3.11,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15701.83,
+     301.123,
+     2767.43
+    ],
+    "eyeGame": [
+     15701.79,
+     300.446,
+     2768.77
+    ]
+   },
+   {
+    "t": 6.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     1026.8,
+     1149.08,
+     857.95
+    ],
+    "pitch": -0.049,
+    "yaw": 3.14,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15706.02,
+     172.362,
+     2720.69
+    ],
+    "eyeGame": [
+     15706.02,
+     172.289,
+     2722.19
+    ]
+   },
+   {
+    "t": 14.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     985.72,
+     155.89,
+     1066.94
+    ],
+    "pitch": -0.189,
+    "yaw": 3.075,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15699.86,
+     23.383,
+     2752.04
+    ],
+    "eyeGame": [
+     15699.76,
+     23.102,
+     2753.51
+    ]
+   },
+   {
+    "t": 23.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     1085.19,
+     26.81,
+     1512.98
+    ],
+    "pitch": -0.349,
+    "yaw": 1.115,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15714.78,
+     4.021,
+     2818.95
+    ],
+    "eyeGame": [
+     15713.51,
+     3.509,
+     2818.33
+    ]
+   },
+   {
+    "t": 31.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     1025.46,
+     52.94,
+     1760.64
+    ],
+    "pitch": -0.299,
+    "yaw": -0.015,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15705.82,
+     7.941,
+     2856.1
+    ],
+    "eyeGame": [
+     15705.84,
+     7.499,
+     2854.66
+    ]
+   },
+   {
+    "t": 36.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     1035.3,
+     228.78,
+     2128.6
+    ],
+    "pitch": -0.239,
+    "yaw": -0.075,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15707.29,
+     34.317,
+     2911.29
+    ],
+    "eyeGame": [
+     15707.4,
+     33.962,
+     2909.84
+    ]
+   },
+   {
+    "t": 43.0,
+    "region": [
+     189,
+     101
+    ],
+    "target": [
+     917.95,
+     497.13,
+     2382.61
+    ],
+    "pitch": 0.341,
+    "yaw": 0.175,
+    "roll": 0.0,
+    "distance": 10.0,
+    "targetGame": [
+     15689.69,
+     74.569,
+     2949.39
+    ],
+    "eyeGame": [
+     15689.45,
+     75.071,
+     2948.0
+    ]
+   }
+  ],
+  "afterLastKey": "hold or loop: UNKNOWN"
+ },
+ "effects": [
+  {
+   "atSecond": 1.0,
+   "name": "smoke01",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    101
+   ],
+   "local": [
+    1470.0,
+    -14.8,
+    757.0
+   ],
+   "game": [
+    15772.5,
+    -2.22,
+    2705.55
+   ],
+   "yawDeg": 270.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 3.0,
+   "name": "smoke20",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    101
+   ],
+   "local": [
+    1738.0,
+    20.8,
+    1592.0
+   ],
+   "game": [
+    15812.7,
+    3.12,
+    2830.8
+   ],
+   "yawDeg": 270.0,
+   "scaleRaw": 13.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 5.0,
+   "name": "smoke21",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    101
+   ],
+   "local": [
+    1516.0,
+    -18.8,
+    1043.0
+   ],
+   "game": [
+    15779.4,
+    -2.82,
+    2748.45
+   ],
+   "yawDeg": 270.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 7.0,
+   "name": "smoke31",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    101
+   ],
+   "local": [
+    1481.0,
+    -9.7,
+    1410.0
+   ],
+   "game": [
+    15774.15,
+    -1.455,
+    2803.5
+   ],
+   "yawDeg": 270.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 9.0,
+   "name": "smoke33",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    101
+   ],
+   "local": [
+    1481.0,
+    -9.7,
+    1210.0
+   ],
+   "game": [
+    15774.15,
+    -1.455,
+    2773.5
+   ],
+   "yawDeg": 200.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 11.0,
+   "name": "smoke41",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    102
+   ],
+   "local": [
+    1453.0,
+    14.0,
+    102.0
+   ],
+   "game": [
+    15769.95,
+    2.1,
+    2895.3
+   ],
+   "yawDeg": 290.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  },
+  {
+   "atSecond": 13.0,
+   "name": "smoke42",
+   "efp": "system/roc_smoke.efp",
+   "fx": "effects/system/roc_smoke.json",
+   "region": [
+    189,
+    102
+   ],
+   "local": [
+    1011.0,
+    20.8,
+    139.0
+   ],
+   "game": [
+    15703.65,
+    3.12,
+    2900.85
+   ],
+   "yawDeg": 320.0,
+   "scaleRaw": 10.0,
+   "flag": "1"
+  }
+ ],
+ "otherIntros": "constantinople.txt / china_wharf.txt / egypt.txt exist but are commented out in option.txt (with maintheme_cut.ogg / egypt_town_alexandria1.ogg)"
+}

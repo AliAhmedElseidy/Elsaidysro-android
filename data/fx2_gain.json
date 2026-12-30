@@ -1,0 +1,444 @@
+{
+ "_doc": "FX2 per-effect overlap calibration vs SroPk2Studio (linear gain on additive layers). Measured: effect energy above background at the peak frames, B vs ours at gains 1 / 2 / 4, interpolated to B. Key = efp path under particles/ (lower case). \"skill\": per skill (group id) gain for every effect of that skill (or {efp: gain}), fitted per skill from B (effect energy at the peak frames, frame - effects-off frame).",
+ "gain": {
+  "skill/europe/skill_cast_foot_fire_a.efp": 2.5,
+  "skill/europe/skill_cast_firebolt_motion_shoot.efp": 4.5,
+  "skill/europe/wizard_fire_bolt_a.efp": 5.0,
+  "hiteffect/hit_4_fire_hit_a.efp": 5.0,
+  "skill/china/spear_pierce_shoot_a.efp": 4.5,
+  "hiteffect/hit_3_critical.efp": 3.5
+ },
+ "skill": {
+  "spear_pierce_a": {
+   "skill/china/spear_pierce_shoot_a.efp": 2.759,
+   "hiteffect/hit_3_critical.efp": 2.312,
+   "hiteffect/hit_2_redblood.efp": 2.312,
+   "*": 2.659
+  },
+  "spear_pierce_b": {
+   "skill/china/spear_pierce_shoot_a.efp": 2.851,
+   "hiteffect/hit_3_critical.efp": 2.489,
+   "hiteffect/hit_2_redblood.efp": 2.489,
+   "*": 2.81
+  },
+  "spear_pierce_c": {
+   "skill/china/spear_pierce_shoot_b.efp": 3.31,
+   "hiteffect/hit_3_critical.efp": 2.55,
+   "hiteffect/hit_2_redblood.efp": 2.55,
+   "*": 3.19
+  },
+  "spear_pierce_d": {
+   "skill/china/spear_pierce_shoot_a.efp": 3.528,
+   "skill/china/spear_pierce_shoot_b.efp": 3.528,
+   "hiteffect/hit_3_critical.efp": 3.041,
+   "hiteffect/hit_2_redblood.efp": 3.041,
+   "*": 3.605
+  },
+  "spear_spin_a": {
+   "skill/china/spear_shield_motion_a.efp": 2.344,
+   "skill/china/spear_shield_keep_a.efp": 2.344,
+   "hiteffect/hit_2_redblood.efp": 2.27,
+   "*": 2.637
+  },
+  "spear_spin_b": {
+   "skill/china/spear_shield_motion_a.efp": 2.344,
+   "skill/china/spear_shield_keep_a.efp": 2.344,
+   "hiteffect/hit_2_redblood.efp": 2.27,
+   "*": 2.637
+  },
+  "spear_spin_c": {
+   "skill/china/spear_shield_motion_a.efp": 2.344,
+   "skill/china/spear_shield_keep_a.efp": 2.344,
+   "hiteffect/hit_2_redblood.efp": 2.27,
+   "*": 2.637
+  },
+  "spear_spin_d": {
+   "skill/china/spear_shield_motion_a.efp": 2.344,
+   "skill/china/spear_shield_keep_a.efp": 2.344,
+   "hiteffect/hit_2_redblood.efp": 2.27,
+   "*": 2.637
+  },
+  "spear_frontarea_a": {
+   "hiteffect/hit_1_cut_split.efp": 3.17,
+   "hiteffect/hit_1_cut_critical.efp": 1.395,
+   "hiteffect/hit_3_normal.efp": 1.395,
+   "hiteffect/hit_2_redblood.efp": 1.395,
+   "*": 2.035
+  },
+  "spear_frontarea_b": {
+   "hiteffect/hit_1_cut_split.efp": 3.507,
+   "hiteffect/hit_1_cut_critical.efp": 1.053,
+   "hiteffect/hit_3_normal.efp": 1.053,
+   "hiteffect/hit_2_redblood.efp": 1.053,
+   "*": 2.58
+  },
+  "spear_frontarea_c": {
+   "hiteffect/hit_1_cut_split.efp": 3.753,
+   "hiteffect/hit_1_cut_critical.efp": 2.196,
+   "hiteffect/hit_3_normal.efp": 2.196,
+   "hiteffect/hit_2_redblood.efp": 2.196,
+   "*": 3.189
+  },
+  "spear_frontarea_d": {
+   "hiteffect/hit_1_cut_split.efp": 3.742,
+   "hiteffect/hit_1_cut_critical.efp": 2.265,
+   "hiteffect/hit_3_normal.efp": 2.265,
+   "hiteffect/hit_2_redblood.efp": 2.265,
+   "*": 3.147
+  },
+  "spear_stun_a": {
+   "hiteffect/hit_1_cut_critical.efp": 2.047,
+   "hiteffect/hit_3_critical.efp": 2.047,
+   "hiteffect/hit_2_redblood.efp": 2.047,
+   "*": 2.424
+  },
+  "spear_stun_b": {
+   "hiteffect/hit_1_cut_critical.efp": 1.465,
+   "hiteffect/hit_3_critical.efp": 1.465,
+   "hiteffect/hit_2_redblood.efp": 1.465,
+   "*": 1.53
+  },
+  "spear_stun_c": {
+   "hiteffect/hit_1_cut_critical.efp": 2.356,
+   "hiteffect/hit_3_critical.efp": 2.356,
+   "hiteffect/hit_2_redblood.efp": 2.356,
+   "*": 2.617
+  },
+  "spear_stun_d": {
+   "hiteffect/hit_1_cut_critical.efp": 2.273,
+   "hiteffect/hit_3_critical.efp": 2.273,
+   "hiteffect/hit_2_redblood.efp": 2.273,
+   "*": 2.39
+  },
+  "spear_roundarea_a": {
+   "skill/china/spear_roundarea_shoot_a.efp": 2.444,
+   "hiteffect/hit_1_cut_critical.efp": 1.468,
+   "hiteffect/hit_3_critical.efp": 1.468,
+   "hiteffect/hit_2_redblood.efp": 1.468,
+   "*": 3.65
+  },
+  "spear_roundarea_b": {
+   "skill/china/spear_roundarea_shoot_b.efp": 2.656,
+   "hiteffect/hit_1_cut_critical.efp": 0.756,
+   "hiteffect/hit_3_critical.efp": 0.756,
+   "hiteffect/hit_2_redblood.efp": 0.756,
+   "*": 3.58
+  },
+  "spear_roundarea_c": {
+   "skill/china/spear_roundarea_shoot_c.efp": 2.249,
+   "hiteffect/hit_1_cut_critical.efp": 1.845,
+   "hiteffect/hit_3_critical.efp": 1.845,
+   "hiteffect/hit_2_redblood.efp": 1.845,
+   "*": 2.14
+  },
+  "spear_chain_a": {
+   "hiteffect/hit_1_cut_critical.efp": 0.5,
+   "hiteffect/hit_1_pierce_chain.efp": 0.45,
+   "hiteffect/hit_3_critical.efp": 2.42,
+   "hiteffect/hit_2_redblood.efp": 0.45,
+   "*": 2.01
+  },
+  "spear_chain_b": {
+   "hiteffect/hit_1_pierce_chain.efp": 2.338,
+   "hiteffect/hit_1_pierce_smash.efp": 2.338,
+   "hiteffect/hit_3_critical.efp": 2.338,
+   "hiteffect/hit_2_redblood.efp": 2.338,
+   "*": 2.55
+  },
+  "spear_chain_c": {
+   "hiteffect/hit_1_cut_critical.efp": 4.176,
+   "hiteffect/hit_1_pierce_chain.efp": 4.176,
+   "hiteffect/hit_3_critical.efp": 3.037,
+   "hiteffect/hit_2_redblood.efp": 4.176,
+   "*": 4.392
+  },
+  "spear_chain_d": {
+   "hiteffect/hit_1_cut_critical.efp": 2.589,
+   "hiteffect/hit_1_pierce_chain.efp": 2.589,
+   "hiteffect/hit_3_critical.efp": 2.589,
+   "hiteffect/hit_2_redblood.efp": 2.589,
+   "*": 5.344
+  },
+  "spear_chain_e": {
+   "hiteffect/hit_1_pierce_chain.efp": 5.502,
+   "hiteffect/hit_1_cut_critical.efp": 5.502,
+   "hiteffect/hit_3_critical.efp": 3.148,
+   "hiteffect/hit_2_redblood.efp": 5.502,
+   "*": 3.955
+  },
+  "spear_shoot_a": {
+   "hiteffect/hit_3_critical.efp": 2.243,
+   "hiteffect/hit_2_redblood.efp": 2.243,
+   "*": 4.06
+  },
+  "spear_shoot_b": {
+   "hiteffect/hit_3_critical.efp": 2.345,
+   "hiteffect/hit_2_redblood.efp": 2.345,
+   "*": 4.363
+  },
+  "spear_shoot_c": {
+   "hiteffect/hit_3_critical.efp": 2.343,
+   "hiteffect/hit_2_redblood.efp": 2.343,
+   "*": 4.343
+  },
+  "wizard_mentala_damageup_a": {
+   "*": 2.26,
+   "skill/europe/skill_cast_foot_mental_a.efp": 2.35
+  },
+  "wizard_mentala_damageup_b": {
+   "*": 2.26,
+   "skill/europe/skill_cast_foot_mental_a.efp": 2.35
+  },
+  "wizard_eartha_point_a": {
+   "*": 2.21,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21,
+   "mix": 4.02
+  },
+  "wizard_eartha_abnormal_a": {
+   "*": 3.14,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21
+  },
+  "wizard_eartha_area_a": {
+   "*": 4.37,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21,
+   "mix": 2.2
+  },
+  "wizard_eartha_guard_a": {
+   "*": 0.5,
+   "mix": 2.02
+  },
+  "wizard_eartha_point_b": {
+   "*": 0.72,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21,
+   "mix": 2.85
+  },
+  "wizard_eartha_abnormal_b": {
+   "*": 3.09,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21
+  },
+  "wizard_eartha_area_b": {
+   "*": 5.46,
+   "skill/europe/skill_cast_foot_earth_a.efp": 2.21
+  },
+  "wizard_eartha_guard_b": {
+   "*": 2.86
+  },
+  "wizard_colda_point_a": {
+   "*": 3.92,
+   "skill/europe/skill_cast_foot_water_a.efp": 2.51
+  },
+  "wizard_colda_manadry_a": {
+   "*": 2.35
+  },
+  "wizard_colda_area_a": {
+   "*": 7.04,
+   "skill/europe/skill_cast_foot_water_a.efp": 2.51
+  },
+  "wizard_colda_invisible_a": 3.47,
+  "wizard_colda_point_b": {
+   "*": 3.01,
+   "skill/europe/skill_cast_foot_water_a.efp": 2.51
+  },
+  "wizard_colda_manadry_b": {
+   "*": 2.42
+  },
+  "wizard_colda_area_b": {
+   "*": 9.36,
+   "skill/europe/skill_cast_foot_water_a.efp": 2.51
+  },
+  "wizard_colda_invisible_b": 3.47,
+  "wizard_firea_point_a": {
+   "*": 2.95,
+   "skill/europe/skill_cast_foot_fire_a.efp": 2.49
+  },
+  "wizard_firea_trap_a": {
+   "*": 2.6
+  },
+  "wizard_firea_spray_a": {
+   "*": 4.26,
+   "skill/europe/skill_cast_foot_fire_a.efp": 2.49
+  },
+  "wizard_firea_detect_a": {
+   "*": 2.49
+  },
+  "wizard_firea_point_b": {
+   "*": 3.61,
+   "skill/europe/skill_cast_foot_fire_a.efp": 1.64
+  },
+  "wizard_firea_trap_b": 2.63,
+  "wizard_firea_spray_b": {
+   "*": 5.12,
+   "skill/europe/skill_cast_foot_fire_a.efp": 2.49
+  },
+  "wizard_firea_detect_b": {
+   "*": 2.3
+  },
+  "wizard_psychica_light_a": {
+   "*": 3.3,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 2.18
+  },
+  "wizard_psychica_untouch_a": {
+   "*": 2.81,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 2.18
+  },
+  "wizard_psychica_area_a": {
+   "*": 4.09,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 2.18
+  },
+  "wizard_psychica_teleport_a": {
+   "*": 2.02
+  },
+  "wizard_psychica_light_b": {
+   "*": 3.3,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 2.18
+  },
+  "wizard_psychica_untouch_b": {
+   "*": 4.49,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 3.1
+  },
+  "wizard_psychica_area_b": {
+   "*": 4.25,
+   "skill/europe/skill_cast_foot_lighting_a.efp": 2.18
+  },
+  "wizard_psychica_teleport_b": 3.09,
+  "cleric_battlea_cross_a": {
+   "*": 2.34,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_heala_target_a": {
+   "*": 2.92,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_rebirtha_target_a": {
+   "*": 5.03,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3,
+   "mix": 1.5
+  },
+  "cleric_sainta_innocent_a": {
+   "*": 1.59
+  },
+  "cleric_battlea_cross_b": {
+   "*": 1.13,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.7
+  },
+  "cleric_heala_target_b": {
+   "*": 2.82,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_rebirtha_target_b": {
+   "*": 5.03,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3,
+   "mix": 1.5
+  },
+  "cleric_sainta_innocent_b": {
+   "*": 3.62
+  },
+  "cleric_battlea_overheal_a": {
+   "*": 2.6,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_battlea_overheal_b": {
+   "*": 3.53,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_heala_group_a": {
+   "*": 4.65,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.88
+  },
+  "cleric_heala_divide_a": {
+   "*": 3.07,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_heala_cycle_a": {
+   "*": 3.05,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_heala_group_b": {
+   "*": 4.82,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.83
+  },
+  "cleric_heala_divide_b": {
+   "*": 3.13,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_heala_cycle_b": {
+   "*": 3.58,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_recoverya_healshield_a": {
+   "*": 3.23,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3,
+   "mix": 1.5
+  },
+  "cleric_recoverya_target_a": {
+   "*": 3.08,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_recoverya_group_a": {
+   "*": 2.99,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_recoverya_quick_a": {
+   "*": 2.77
+  },
+  "cleric_recoverya_target_b": {
+   "*": 3.08,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_rebirtha_group_a": {
+   "*": 3.34,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3,
+   "mix": 1.5
+  },
+  "cleric_rebirtha_special_a": {
+   "*": 2.61
+  },
+  "cleric_battlea_sacrifice_a": {
+   "*": 2.8,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3
+  },
+  "cleric_battlea_sacrifice_b": {
+   "*": 3.48,
+   "skill/europe/skill_cast_foot_heal_a.efp": 2.3,
+   "mix": 1.5
+  },
+  "cleric_sainta_abnormal_a": {
+   "*": 3.02
+  },
+  "cleric_battlea_root_a": {
+   "*": 2.58
+  },
+  "cleric_sainta_abnormal_b": {
+   "*": 3.27,
+   "mix": 1.5
+  },
+  "cleric_battlea_root_b": {
+   "*": 2.7
+  },
+  "cleric_blessa_str_a": {
+   "*": 2.58
+  },
+  "cleric_blessa_int_a": {
+   "*": 2.57
+  },
+  "cleric_blessa_physical_a": {
+   "*": 2.58
+  },
+  "cleric_blessa_magical_a": {
+   "*": 2.57
+  },
+  "cleric_blessa_str_b": {
+   "*": 2.58
+  },
+  "cleric_blessa_int_b": {
+   "*": 2.57
+  },
+  "cleric_blessa_physical_b": {
+   "*": 2.58
+  },
+  "cleric_rebirtha_special_a_buff": {
+   "*": 3.29
+  },
+  "_berserk": 1.0
+ }
+}

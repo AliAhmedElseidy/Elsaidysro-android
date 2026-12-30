@@ -1,0 +1,850 @@
+{
+ "_doc": "p0010 CHAR_CREATE: the original 52 create-screen presets (13 per race/gender, portrait order = index), starter kit + texts. Shared with the server (SERVER ACTIONS): key = style, refObjId = _RefObjCommon ID.",
+ "heights": [
+  0.92,
+  0.96,
+  1.0,
+  1.04,
+  1.08
+ ],
+ "bodies": [
+  0.9,
+  0.95,
+  1.0,
+  1.05,
+  1.1
+ ],
+ "default_step": 2,
+ "starter_slots": [
+  "chest",
+  "pants",
+  "boots"
+ ],
+ "presets": [
+  {
+   "key": "chinaman_adventurer",
+   "refObjId": 1907,
+   "code": "CHAR_CH_MAN_ADVENTURER",
+   "race": "chinese",
+   "gender": "male",
+   "index": 1,
+   "name": "Ryujoyeong",
+   "kind": "Adventurer",
+   "story": "The son of a famous military family. His family was destroyed by a faction of people who feared his parents' influence and he alone survived. He waits for the day of revenge.",
+   "icon": "char_ch_man1",
+   "shipped": true
+  },
+  {
+   "key": "chinaman_bogy",
+   "refObjId": 1908,
+   "code": "CHAR_CH_MAN_BOGY",
+   "race": "chinese",
+   "gender": "male",
+   "index": 2,
+   "name": "Angungroi",
+   "kind": "Bogy",
+   "story": "The eldest son of Ghost family. His ugly face forced him to travel in order to seek revenge on the human beings who despised his family.",
+   "icon": "char_ch_man2",
+   "shipped": true
+  },
+  {
+   "key": "chinaman_fighter",
+   "refObjId": 1909,
+   "code": "CHAR_CH_MAN_FIGHTER",
+   "race": "chinese",
+   "gender": "male",
+   "index": 3,
+   "name": "Dokgohak",
+   "kind": "Fighter",
+   "story": "A fighter with scars on his face and back. His memory was lost one day, he starts traveling to find himself.",
+   "icon": "char_ch_man3",
+   "shipped": true
+  },
+  {
+   "key": "chinaman_merchant",
+   "refObjId": 1910,
+   "code": "CHAR_CH_MAN_MERCHANT",
+   "race": "chinese",
+   "gender": "male",
+   "index": 4,
+   "name": "Punghyeonyang",
+   "kind": "Merchant",
+   "story": "He was one of the richest men in Jangan city, but lost it all in a day when he refused to offer bribes from villanious retainers of the palace. He is now trying his luck on the Silkroad.",
+   "icon": "char_ch_man4",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_monk",
+   "refObjId": 1911,
+   "code": "CHAR_CH_MAN_MONK",
+   "race": "chinese",
+   "gender": "male",
+   "index": 5,
+   "name": "Simhon",
+   "kind": "Monk",
+   "story": "Selected as a monk fighter that the secret unit Jaeunsa had organized. Jaeunsa sent him to the Silkroad in order to save his country.",
+   "icon": "char_ch_man5",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_monkey",
+   "refObjId": 1912,
+   "code": "CHAR_CH_MAN_MONKEY",
+   "race": "chinese",
+   "gender": "male",
+   "index": 6,
+   "name": "Bansoryong",
+   "kind": "Monkey",
+   "story": "A youth from Hyowon minority tribe on Whagwa mountain. Due to his monkeylike face, he is not friendly with human beings, but leaves the mountain by the order of Jecheondaeseong and reaches Jangan city.",
+   "icon": "char_ch_man6",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_necromancer",
+   "refObjId": 1913,
+   "code": "CHAR_CH_MAN_NECROMANCER",
+   "race": "chinese",
+   "gender": "male",
+   "index": 7,
+   "name": "Deoklabeopwang",
+   "kind": "Necromancer",
+   "story": "A magician of esoteric Buddhism who uses zombie skill. At last, he came to create his dream, the perfect zombie ghost. But misunderstood as the chief instigator of the sudden monster influx around Jangan city, he was exiled.",
+   "icon": "char_ch_man7",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_nobleboy",
+   "refObjId": 1914,
+   "code": "CHAR_CH_MAN_NOBLEBOY",
+   "race": "chinese",
+   "gender": "male",
+   "index": 8,
+   "name": "Moyongpung",
+   "kind": "Noble Boy",
+   "story": "As the son of a high official from the palace, he grew up arrogant with his father's power. But he went to Constantinople by the King's order...",
+   "icon": "char_ch_man8",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_performer",
+   "refObjId": 1915,
+   "code": "CHAR_CH_MAN_PERFORMER",
+   "race": "chinese",
+   "gender": "male",
+   "index": 9,
+   "name": "Hasocheon",
+   "kind": "Performer",
+   "story": "As an opera actor, His vagabond theatrical troupe went bankrupt and all the members left. He travels the Silkroad to earn enough money to rebuild the troupe.",
+   "icon": "char_ch_man9",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_priest",
+   "refObjId": 1916,
+   "code": "CHAR_CH_MAN_PRIEST",
+   "race": "chinese",
+   "gender": "male",
+   "index": 10,
+   "name": "Heojeong",
+   "kind": "Priest",
+   "story": "A high monk of Jaeunsa. One day, he experienced spiritual awakening and went to Cheonchuk to get the Sutra.",
+   "icon": "char_ch_man10",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_scholar",
+   "refObjId": 1917,
+   "code": "CHAR_CH_MAN_SCHOLAR",
+   "race": "chinese",
+   "gender": "male",
+   "index": 11,
+   "name": "Sangwanbi",
+   "kind": "Scholar",
+   "story": "As a young scholar from the palace, he was attracted to European culture introduced to him through the Silkroad and he decided to explore it all.",
+   "icon": "char_ch_man11",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_tattoo",
+   "refObjId": 1918,
+   "code": "CHAR_CH_MAN_TATTOO",
+   "race": "chinese",
+   "gender": "male",
+   "index": 12,
+   "name": "Pasageuk",
+   "kind": "Tattoo",
+   "story": "Instead of being executed as the son of a traitor, he suffered punishment of being disgracefully tattooed all over the body. He leaves Jangan to escape the scrutiny and travels the Silkroad.",
+   "icon": "char_ch_man12",
+   "shipped": false
+  },
+  {
+   "key": "chinaman_warrior",
+   "refObjId": 1919,
+   "code": "CHAR_CH_MAN_WARRIOR",
+   "race": "chinese",
+   "gender": "male",
+   "index": 13,
+   "name": "Gongsonryuwun",
+   "kind": "Warrior",
+   "story": "A man who went to Balhae to master his martial art. At last, he came to Jangan after wandering the world with the great ambition of being the best.",
+   "icon": "char_ch_man13",
+   "shipped": true
+  },
+  {
+   "key": "chinawoman_adventurer",
+   "refObjId": 1920,
+   "code": "CHAR_CH_WOMAN_ADVENTURER",
+   "race": "chinese",
+   "gender": "female",
+   "index": 1,
+   "name": "Imseolgun",
+   "kind": "Adventurer",
+   "story": "Accompanying her mother to Silla, she indulged herself with the foreign culture. She snuck out and joined the trade caravans on the Silkroad.",
+   "icon": "char_ch_woman1",
+   "shipped": true
+  },
+  {
+   "key": "chinawoman_assassin",
+   "refObjId": 1921,
+   "code": "CHAR_CH_WOMAN_ASSASSIN",
+   "race": "chinese",
+   "gender": "female",
+   "index": 2,
+   "name": "Aisa",
+   "kind": "Assassin",
+   "story": "As a decendant of a Saracenic family who migrated to the western country, she learned assassin skills to support her family.",
+   "icon": "char_ch_woman2",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_bogy",
+   "refObjId": 1922,
+   "code": "CHAR_CH_WOMAN_BOGY",
+   "race": "chinese",
+   "gender": "female",
+   "index": 3,
+   "name": "Anryeong",
+   "kind": "Bogy",
+   "story": "The youngest daughter of a Ghost family, so called Kuisalsega, and Kungroe's younger sister. She steps out into the world to find her brother.",
+   "icon": "char_ch_woman3",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_fighter",
+   "refObjId": 1923,
+   "code": "CHAR_CH_WOMAN_FIGHTER",
+   "race": "chinese",
+   "gender": "female",
+   "index": 4,
+   "name": "Jeokbyeokso",
+   "kind": "Fighter",
+   "story": "A girl who travels the world to revenge on her enemy. She seems to be related with Kongsonryuun who lost his memory.",
+   "icon": "char_ch_woman4",
+   "shipped": true
+  },
+  {
+   "key": "chinawoman_fox",
+   "refObjId": 1924,
+   "code": "CHAR_CH_WOMAN_FOX",
+   "race": "chinese",
+   "gender": "female",
+   "index": 5,
+   "name": "Mai",
+   "kind": "Fox",
+   "story": "A descendant of the minority Yorang tribe in the Namman region. To rescue her people who were sold as the slaves, she has left her home and arrived at Jangan.",
+   "icon": "char_ch_woman5",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_kangsi",
+   "refObjId": 1925,
+   "code": "CHAR_CH_WOMAN_KANGSI",
+   "race": "chinese",
+   "gender": "female",
+   "index": 6,
+   "name": "Soyong",
+   "kind": "Kangsi",
+   "story": "Perfect female Zombie who has been created by Deoklabeopwang. But, her body has been taken control by the evil force.",
+   "icon": "char_ch_woman6",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_kisaeng",
+   "refObjId": 1926,
+   "code": "CHAR_CH_WOMAN_KISAENG",
+   "race": "chinese",
+   "gender": "female",
+   "index": 7,
+   "name": "Eungyo",
+   "kind": "Kisaeng",
+   "story": "A gisaeng from the red-light district in Jangan. She indulged herself with the fantastic adventures of her clients and decided to make her own adventure on the Silkroad.",
+   "icon": "char_ch_woman7",
+   "shipped": true
+  },
+  {
+   "key": "chinawoman_merchant",
+   "refObjId": 1927,
+   "code": "CHAR_CH_WOMAN_MERCHANT",
+   "race": "chinese",
+   "gender": "female",
+   "index": 8,
+   "name": "Chwihwa",
+   "kind": "Merchant",
+   "story": "A young widow. She journeys on the Silkroad to find her missing husband.",
+   "icon": "char_ch_woman8",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_necromencerb",
+   "refObjId": 1928,
+   "code": "CHAR_CH_WOMAN_NECROMENCERB",
+   "race": "chinese",
+   "gender": "female",
+   "index": 9,
+   "name": "Cheollyeon",
+   "kind": "Necromancer (Black)",
+   "story": "A woman who learned dark magic to save her beloved one once he fell unconscious. She sets off to fine medicine to cure him.",
+   "icon": "char_ch_woman9",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_necromencerw",
+   "refObjId": 1929,
+   "code": "CHAR_CH_WOMAN_NECROMENCERW",
+   "race": "chinese",
+   "gender": "female",
+   "index": 10,
+   "name": "Muyakran",
+   "kind": "Necromancer (White)",
+   "story": "As a sorceress who serves the god of the north tribes, she came out to the world to find a way for her tribal people to escape the coming misfortune.",
+   "icon": "char_ch_woman10",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_noblegirl",
+   "refObjId": 1930,
+   "code": "CHAR_CH_WOMAN_NOBLEGIRL",
+   "race": "chinese",
+   "gender": "female",
+   "index": 11,
+   "name": "Choseol",
+   "kind": "Noble Girl",
+   "story": "A clever girl from a high class family. She entices her friend Wolyeon to join her adventures on the Silkroad.",
+   "icon": "char_ch_woman11",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_scholar",
+   "refObjId": 1931,
+   "code": "CHAR_CH_WOMAN_SCHOLAR",
+   "race": "chinese",
+   "gender": "female",
+   "index": 12,
+   "name": "Wolyeon",
+   "kind": "Scholar",
+   "story": "Against her parents' will, she is obsessed with martial art books since her childhood. She is a friend of Choseal.",
+   "icon": "char_ch_woman12",
+   "shipped": false
+  },
+  {
+   "key": "chinawoman_warrior",
+   "refObjId": 1932,
+   "code": "CHAR_CH_WOMAN_WARRIOR",
+   "race": "chinese",
+   "gender": "female",
+   "index": 13,
+   "name": "Sageum",
+   "kind": "Warrior",
+   "story": "She was a deserted baby who was found and raised by a fighter. She felt at home with him as if he was her real father. But one day he suddenly disappeared and she sets out to find him.",
+   "icon": "char_ch_woman13",
+   "shipped": true
+  },
+  {
+   "key": "europeman_noble",
+   "refObjId": 14875,
+   "code": "CHAR_EU_MAN_NOBLE",
+   "race": "european",
+   "gender": "male",
+   "index": 1,
+   "name": "Richard",
+   "kind": "Noble",
+   "story": "Irish Count. A wise leader who was peacefully running a territory granted by the King. He passes the territory on to his son and leaves for an adventure to restore his friend's life.",
+   "icon": "char_eu_man1",
+   "shipped": false
+  },
+  {
+   "key": "europeman_exorcist",
+   "refObjId": 14876,
+   "code": "CHAR_EU_MAN_EXORCIST",
+   "race": "european",
+   "gender": "male",
+   "index": 2,
+   "name": "Manuel",
+   "kind": "Exorcist",
+   "story": "A sagacious priest who had gained mystic eyes became an exorcist after giving up his eyes to protect the people. Learning one day that a huge evil had been reincarnated as a human being, he marches into the world to destroy the evil.",
+   "icon": "char_eu_man2",
+   "shipped": false
+  },
+  {
+   "key": "europeman_necromencer",
+   "refObjId": 14877,
+   "code": "CHAR_EU_MAN_NECROMENCER",
+   "race": "european",
+   "gender": "male",
+   "index": 3,
+   "name": "Melrin",
+   "kind": "Necromancer",
+   "story": "A Norman descendant who keeps a secret to himself and lives a tranquil life with no visitors. He was living with Kiske, a girl he found in a village and he took her home with him. One day Kiske runs away and he starts his journey to find her.",
+   "icon": "char_eu_man3",
+   "shipped": false
+  },
+  {
+   "key": "europeman_merchant",
+   "refObjId": 14878,
+   "code": "CHAR_EU_MAN_MERCHANT",
+   "race": "european",
+   "gender": "male",
+   "index": 4,
+   "name": "Bacon",
+   "kind": "Merchant",
+   "story": "A Venetian trader. He built a fortune through seaborne trade in the Mediterranean Sea. But, he got robbed of all of his fortune by pirates and managed to survive. Now, he marches to the Silkroad, a golden path, to rebuild his fortune.",
+   "icon": "char_eu_man4",
+   "shipped": false
+  },
+  {
+   "key": "europeman_priest",
+   "refObjId": 14879,
+   "code": "CHAR_EU_MAN_PRIEST",
+   "race": "european",
+   "gender": "male",
+   "index": 5,
+   "name": "Zenon",
+   "kind": "Priest",
+   "story": "He is concerned about Byzantine Christians embroiled in meaningless doctrine battles rather than being truly religious. Worried about Rhena on a journey after receiving an oracle, he goes on the road to protect her.",
+   "icon": "char_eu_man5",
+   "shipped": false
+  },
+  {
+   "key": "europeman_knight",
+   "refObjId": 14880,
+   "code": "CHAR_EU_MAN_KNIGHT",
+   "race": "european",
+   "gender": "male",
+   "index": 6,
+   "name": "Edward",
+   "kind": "Knight",
+   "story": "An Anglo-Saxon commoner. He's become a member of Saint Knights for his brilliant defense against enemy attacks at an early age. He starts his journey on a reconnaissance mission for Baghdad after the military gave him the assignment to look out for suspicious moves by the Saracens.",
+   "icon": "char_eu_man6",
+   "shipped": true
+  },
+  {
+   "key": "europeman_warrior",
+   "refObjId": 14881,
+   "code": "CHAR_EU_MAN_WARRIOR",
+   "race": "european",
+   "gender": "male",
+   "index": 7,
+   "name": "Leo",
+   "kind": "Warrior",
+   "story": "A mercenary soldier who manages to get by every day moving from one battlefield to another. He's been yearning for Silkroad, the unknown world, in his insipid daily life.",
+   "icon": "char_eu_man7",
+   "shipped": true
+  },
+  {
+   "key": "europeman_gladiator",
+   "refObjId": 14882,
+   "code": "CHAR_EU_MAN_GLADIATOR",
+   "race": "european",
+   "gender": "male",
+   "index": 8,
+   "name": "Alexius",
+   "kind": "Gladiator",
+   "story": "A former knight highly ranked in the military. He has become a slave gladiator after being set up by other knights who were jealous of him. He goes on a journey with an assignment. If he fails, the woman he's in love with may get killed.",
+   "icon": "char_eu_man8",
+   "shipped": true
+  },
+  {
+   "key": "europeman_barbarian",
+   "refObjId": 14883,
+   "code": "CHAR_EU_MAN_BARBARIAN",
+   "race": "european",
+   "gender": "male",
+   "index": 9,
+   "name": "Barkan",
+   "kind": "Barbarian",
+   "story": "A member of the Gothic Barbarian tribe. Disappointed at the ever-weakening tribe, he leaves the tribe counting solely on his bravery. He heads south as far as Constantinople and starts his journey.",
+   "icon": "char_eu_man9",
+   "shipped": false
+  },
+  {
+   "key": "europeman_adventurer",
+   "refObjId": 14884,
+   "code": "CHAR_EU_MAN_ADVENTURER",
+   "race": "european",
+   "gender": "male",
+   "index": 10,
+   "name": "Friedirich",
+   "kind": "Adventurer",
+   "story": "A German young noble. Defying his father and running away from home, he gives up his noble life and throws himself into the Silkroad to live as an adventurer.",
+   "icon": "char_eu_man10",
+   "shipped": true
+  },
+  {
+   "key": "europeman_angel",
+   "refObjId": 14885,
+   "code": "CHAR_EU_MAN_ANGEL",
+   "race": "european",
+   "gender": "male",
+   "index": 11,
+   "name": "Rahil",
+   "kind": "Angel",
+   "story": "The last warrior safeguarding the Schollen Mountains of Angel Zruphas who protects the forests. All the other warriors already left for heaven, but he wants to remain on earth and travel throughout the world of humans.",
+   "icon": "char_eu_man11",
+   "shipped": false
+  },
+  {
+   "key": "europeman_devil",
+   "refObjId": 14886,
+   "code": "CHAR_EU_MAN_DEVIL",
+   "race": "european",
+   "gender": "male",
+   "index": 12,
+   "name": "Lucifer",
+   "kind": "Devil",
+   "story": "A fallen angel who lost a war in heaven. He was punished for starting the war and reincarnated as a human being. Still, he cannot let go of his past glories and marches to the Silkroad to conquer the human world seeking a resurrection.",
+   "icon": "char_eu_man12",
+   "shipped": false
+  },
+  {
+   "key": "europeman_werewolf",
+   "refObjId": 14887,
+   "code": "CHAR_EU_MAN_WEREWOLF",
+   "race": "european",
+   "gender": "male",
+   "index": 13,
+   "name": "Valcs",
+   "kind": "Werewolf",
+   "story": "A half werewolf whose father was a werewolf and who has been raised by his human mother. He was unaware that he is a half werewolf until 20 when he discovered it on a full moon night. So shocked at the truth, he leaves the village seeking ways to return to human form.",
+   "icon": "char_eu_man13",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_noble",
+   "refObjId": 14888,
+   "code": "CHAR_EU_WOMAN_NOBLE",
+   "race": "european",
+   "gender": "female",
+   "index": 1,
+   "name": "Rusila",
+   "kind": "Noble",
+   "story": "She goes on a journey to the Silkroad looking for her husband who's not returned from a war against an alien people.",
+   "icon": "char_eu_woman1",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_witch",
+   "refObjId": 14889,
+   "code": "CHAR_EU_WOMAN_WITCH",
+   "race": "european",
+   "gender": "female",
+   "index": 2,
+   "name": "Kiske",
+   "kind": "Witch",
+   "story": "A young lady who has never been outside her home since being taken in by Melrin as a child. Though educated by Melrin, she knows nothing about the world. Then, when she gets a glimpse of the outside world she runs away from home out of curiosity.",
+   "icon": "char_eu_woman2",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_summoner",
+   "refObjId": 14890,
+   "code": "CHAR_EU_WOMAN_SUMMONER",
+   "race": "european",
+   "gender": "female",
+   "index": 3,
+   "name": "Helen",
+   "kind": "Summoner",
+   "story": "An orphan girl from Northern Europe who travels across the continent by herself and arrives in Byzantium. She always seems bright and is looking for her parents in this journey.",
+   "icon": "char_eu_woman3",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_merchant",
+   "refObjId": 14891,
+   "code": "CHAR_EU_WOMAN_MERCHANT",
+   "race": "european",
+   "gender": "female",
+   "index": 4,
+   "name": "Teodora",
+   "kind": "Merchant",
+   "story": "Born as a merchant's daughter, she inherited her father's business and built a grand business that reached as far as China. Yet, she lost everything in a single misfortune. Now, she's on the Silkroad with only her bare hands to rebuild her wealth.",
+   "icon": "char_eu_woman4",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_oracle",
+   "refObjId": 14892,
+   "code": "CHAR_EU_WOMAN_ORACLE",
+   "race": "european",
+   "gender": "female",
+   "index": 5,
+   "name": "Rhena",
+   "kind": "Oracle",
+   "story": "A 20-year-old girl found in a Byzantine church whom a divine prophecy is about. After receiving a divine message that the world is in danger, she heads toward the world as the message tells her.",
+   "icon": "char_eu_woman5",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_crusader",
+   "refObjId": 14893,
+   "code": "CHAR_EU_WOMAN_CRUSADER",
+   "race": "european",
+   "gender": "female",
+   "index": 6,
+   "name": "Valikie",
+   "kind": "Crusader",
+   "story": "A member of Saint Knights. The Royal Palace gathers gifted children and specially trains them as candidates for Saint Knights. Valikie secretly steps into the world in order to investigate and deal with an oracle that says the world is in danger.",
+   "icon": "char_eu_woman6",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_amazoness",
+   "refObjId": 14894,
+   "code": "CHAR_EU_WOMAN_AMAZONESS",
+   "race": "european",
+   "gender": "female",
+   "index": 7,
+   "name": "Hipoly",
+   "kind": "Amazoness",
+   "story": "A warrior from the Amazon tribe--the tribe of women warriors in the Iberian high lands. She starts her journey seeking revenge upon male soldiers who pillaged and destroyed her tribe.",
+   "icon": "char_eu_woman7",
+   "shipped": true
+  },
+  {
+   "key": "europewoman_knight",
+   "refObjId": 14895,
+   "code": "CHAR_EU_WOMAN_KNIGHT",
+   "race": "european",
+   "gender": "female",
+   "index": 8,
+   "name": "Parteeze",
+   "kind": "Knight",
+   "story": "She applies to become a general in the military to rebuild her fallen family. As a part of the verification of her credentials, she's assigned to deliver a letter to the Chinese Emperor.",
+   "icon": "char_eu_woman8",
+   "shipped": true
+  },
+  {
+   "key": "europewoman_adventurer",
+   "refObjId": 14896,
+   "code": "CHAR_EU_WOMAN_ADVENTURER",
+   "race": "european",
+   "gender": "female",
+   "index": 9,
+   "name": "Serin",
+   "kind": "Adventurer",
+   "story": "A gallant Irish girl who takes pleasure in adventuring across the world.",
+   "icon": "char_eu_woman9",
+   "shipped": true
+  },
+  {
+   "key": "europewoman_gladiator",
+   "refObjId": 14897,
+   "code": "CHAR_EU_WOMAN_GLADIATOR",
+   "race": "european",
+   "gender": "female",
+   "index": 10,
+   "name": "Anasta",
+   "kind": "Gladiator",
+   "story": "After being captured as a slave from the Atlas Mountains, she has become a gladiator who enjoys huge popularity for her splendid combat skills. Sold to a noble for a huge price, she starts her journey on a secret assignment.",
+   "icon": "char_eu_woman10",
+   "shipped": true
+  },
+  {
+   "key": "europewoman_angel",
+   "refObjId": 14898,
+   "code": "CHAR_EU_WOMAN_ANGEL",
+   "race": "european",
+   "gender": "female",
+   "index": 11,
+   "name": "Luria",
+   "kind": "Angel",
+   "story": "A warrior guarding Angel Zruphas who protects forests. She comes down to the land especially to monitor and protect Lahil who wants to travel in the human world. She accompanies Lahil on her travel throughout the human world.",
+   "icon": "char_eu_woman11",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_devil",
+   "refObjId": 14899,
+   "code": "CHAR_EU_WOMAN_DEVIL",
+   "race": "european",
+   "gender": "female",
+   "index": 12,
+   "name": "Medeia",
+   "kind": "Devil",
+   "story": "A descendant of the ancient devil Satanile. She was sealed on the ground with Satanile who had lost power. Then, under the cover of chaos and confusion in the world, she emerges again and dreams of the resurgence of evil.",
+   "icon": "char_eu_woman12",
+   "shipped": false
+  },
+  {
+   "key": "europewoman_succubus",
+   "refObjId": 14900,
+   "code": "CHAR_EU_WOMAN_SUCCUBUS",
+   "race": "european",
+   "gender": "female",
+   "index": 13,
+   "name": "Kailli",
+   "kind": "Succubus",
+   "story": "A seductive girl who seduces men with her sex appeal. The truth is that she works for Succubus and collects men's vitality.",
+   "icon": "char_eu_woman13",
+   "shipped": false
+  }
+ ],
+ "armors": {
+  "chinese": [
+   [
+    "heavy",
+    "Armor",
+    "Armor has very high physical defensive power. You can see this high defense during close ranged battles."
+   ],
+   [
+    "light",
+    "Protector",
+    "Protector is not just an ordinary defensive tool. It is slightly effective at increasing your agility and reducing the consumption of MP."
+   ],
+   [
+    "clothes",
+    "Garment",
+    "Garment is very good against magical attacks. When it is used in a full set, it is more effective than the Protector at increasing your agility and decreasing your MP consumption ratio."
+   ]
+  ],
+  "european": [
+   [
+    "heavy",
+    "Heavy Armor",
+    "Heavy Armor is good at protecting against physical attacks due to its high physical defensive power. But it is prone to magical attacks due to the relatively low magical defensive power."
+   ],
+   [
+    "light",
+    "Light Armor",
+    "Light Armor guarantees the stability of defensive power in any situation since it has a well balanced melee and magical defensive power."
+   ],
+   [
+    "clothes",
+    "Robe",
+    "Robes have a high magical defensive power, reducing damage from enemies' magical attacks. But they are prone to physical attacks due to the relatively low physical defensive power. It is more effective than Light Armor at increasing your agility and decreasing your MP."
+   ]
+  ]
+ },
+ "weapons": {
+  "chinese": [
+   [
+    "sword",
+    "Sword",
+    true,
+    "Attack: Short distance / high accuracy compared to attack power. Higher Magic Attack than Physical Attack.\nCharacteristics: Can train to become a character specializing in Magic Attacks.\nDefense: Uses armor with excellent Magic Defense or low MP consumption rate.",
+    ""
+   ],
+   [
+    "blade",
+    "Blade",
+    true,
+    "Attack: Short distance / high attack power with low accuracy. Higher Physical Attack than Magic Attack.\nCharacteristics: Character training possible, similarly to European Warrior Class.\nDefense: Uses armor with excellent Physical Defense.",
+    ""
+   ],
+   [
+    "spear",
+    "Spear",
+    false,
+    "Attack: Short distance / Item specializing in Magic Attack.\nCharacteristics: Can train to character specializing in magical skills such as Force or Heal Mastery.\nDefense: Uses armor with excellent Magic Defense or low MP consumption rate.",
+    ""
+   ],
+   [
+    "glavie",
+    "Glaive",
+    false,
+    "Attack: Short distance / Item specializing in Physical Attack.\nCharacteristics: Can train offensive character that can apply strong damage to many enemies simultaneously.\nDefense: Moves fast and uses armor with average defense.",
+    ""
+   ],
+   [
+    "bow",
+    "Bow",
+    false,
+    "Attack: Long distance / Item with appropriate balance between Physical Attack and Magic Attack\nCharacteristics: Can train character specializing in long-distance Physical Attacks.\nDefense: Moves fast and uses armor with average defense.",
+    "ITEM_ETC_AMMO_ARROW_01_DEF"
+   ]
+  ],
+  "european": [
+   [
+    "eu_sword",
+    "One-handed Sword",
+    true,
+    "Attack: Focuses on short-distance Physical Attack.\nCharacteristics: High defense using shield.\nDefense: Can use heavy or light armor.",
+    ""
+   ],
+   [
+    "eu_tsword",
+    "Two-handed Sword",
+    false,
+    "Attack: Focuses on short-distance Physical Attack.\nCharacteristics: Slow attack speed but strong attack power.\nDefense: Can use heavy or light armor.",
+    ""
+   ],
+   [
+    "eu_axe",
+    "Dual Axe",
+    false,
+    "Attack: Short-distance Physical Attack possible.\nCharacteristics: Balanced attacks and defenses.\nDefense: Can use heavy or light armor.",
+    ""
+   ],
+   [
+    "eu_dagger",
+    "Dagger",
+    false,
+    "Attack: Focuses on short-distance Physical Attack.\nCharacteristics: Fast attack speed and critical attack with high chance of success possible.\nDefense: Can use light armor.",
+    ""
+   ],
+   [
+    "eu_crossbow",
+    "Crossbow",
+    false,
+    "Attack: Focuses on short distance / long-distance Physical Attack.\nCharacteristics: Strong long-distance attack possible.\nDefense: Can use light armor.",
+    "ITEM_ETC_AMMO_BOLT_01_DEF"
+   ],
+   [
+    "eu_staff",
+    "Cleric Rod",
+    true,
+    "Attack: Magic Attack and treatment possible.\nCharacteristics: Various treatment and supplementary magical abilities.\nDefense: Can use shield, robe.",
+    ""
+   ],
+   [
+    "eu_darkstaff",
+    "Warlock Rod",
+    true,
+    "Attack: Magic Attack possible.\nCharacteristics: Uses curse magic to weaken the opponent.\nDefense: Can use shield and robe.",
+    ""
+   ],
+   [
+    "eu_tstaff",
+    "Staff",
+    false,
+    "Attack: Magic Attack possible.\nCharacteristics: Strong Magic Attack.\nDefense: Can use shield.",
+    ""
+   ],
+   [
+    "eu_harp",
+    "Harp",
+    false,
+    "Attack: Magic Attack and various reinforcing buffs.\nCharacteristics: Has various reinforcing buff skills.\nDefense: Can use robe.",
+    ""
+   ]
+  ]
+ },
+ "texts": {
+  "race_chinese": "The Chinese can bring out the mysterious energy of the east and use it in many ways to fight their enemy. \nThey also have strong classes so they do not have to play in large numbers. They can train in many ways according to how they learned up to 2 skill masteries.",
+  "race_european": "The Europeans understand the energy of Mana inside the human body and excel in using this energy in many ways.\nThey have clear division of assignments according to each class, and so can show off top efficiency when many play together. They can select up to 2 classes and train.",
+  "height": "You can decide the height of your character. You can choose one of 5 levels from the shortest to the tallest.",
+  "body": "You can select the body type of your character. You can select one of 5 types from the thinnest to the biggest.",
+  "weapon": "You can choose the type of weapon for your character.",
+  "armor": "You can choose the type of defense for your character.",
+  "confirm": "Do you want to create a new character?"
+ }
+}

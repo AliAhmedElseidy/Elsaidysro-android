@@ -1,0 +1,632 @@
+{
+ "version": 1,
+ "$source": "Aries client: bagh_mong_boss.dof + .bsr ModPalette particle records (SOLO_UNIQUE 2026-10-22, same builder as ZEALOT_LIGHTS)",
+ "zone": "kalia_hideout",
+ "frame": "kalia_hideout statics.json coordinates (u): dungeon space x 0.15, no z flip; y absolute; rotY = PI - yaw (same as the zone package; Godot applies it like statics.gd)",
+ "attachments": [
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    15.344,
+    14.871,
+    -84.073
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    88.233,
+    33.247,
+    0.016
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -80.528,
+    14.871,
+    28.724
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -80.456,
+    14.871,
+    -28.667
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -65.016,
+    14.871,
+    -55.276
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -15.358,
+    14.871,
+    -83.988
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -65.093,
+    14.871,
+    55.306
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    80.441,
+    14.871,
+    28.703
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    80.444,
+    14.871,
+    -28.712
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    65.108,
+    14.871,
+    -55.288
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    44.11,
+    33.247,
+    -76.458
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    -44.127,
+    33.247,
+    -76.43
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    -88.237,
+    33.247,
+    0.013
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    -44.114,
+    33.236,
+    76.384
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    44.126,
+    33.247,
+    76.393
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    65.051,
+    14.871,
+    55.323
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    13.914,
+    23.236,
+    106.367
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    -13.91,
+    23.236,
+    106.373
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "in client, identical"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s02.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s02.json",
+   "pos": [
+    -25.506,
+    4.672,
+    78.007
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s02.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s02.json",
+   "pos": [
+    25.5,
+    4.677,
+    78.014
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_glow_org.efp",
+   "fx": "effects/dun/mong_glow_org.json",
+   "pos": [
+    -13.911,
+    23.246,
+    105.882
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    -43.879,
+    33.132,
+    76.032
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    -87.714,
+    33.132,
+    0.028
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    -43.866,
+    33.132,
+    -75.956
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    43.831,
+    33.132,
+    -75.997
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    87.804,
+    33.132,
+    0.043
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_glow_org.efp",
+   "fx": "effects/dun/mong_glow_org.json",
+   "pos": [
+    13.939,
+    23.246,
+    105.756
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/pha_haro_top_glow_r.efp",
+   "fx": "effects/dun/pha_haro_top_glow_r.json",
+   "pos": [
+    43.707,
+    33.132,
+    75.975
+   ],
+   "rotY": 3.1416,
+   "recordRotation": null,
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_cristal.efp",
+   "fx": "effects/dun/mong_cristal.json",
+   "pos": [
+    -21.466,
+    9.996,
+    97.477
+   ],
+   "rotY": 3.1416,
+   "recordRotation": [
+    0,
+    3.1415927410125732,
+    0
+   ],
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_cristal.efp",
+   "fx": "effects/dun/mong_cristal.json",
+   "pos": [
+    36.824,
+    12.384,
+    97.855
+   ],
+   "rotY": 3.1416,
+   "recordRotation": [
+    0,
+    3.1415927410125732,
+    0
+   ],
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_cristal.efp",
+   "fx": "effects/dun/mong_cristal.json",
+   "pos": [
+    25.586,
+    10.057,
+    98.702
+   ],
+   "rotY": 3.1416,
+   "recordRotation": [
+    0,
+    3.1415927410125732,
+    0
+   ],
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  },
+  {
+   "efp": "dun/mong_cristal.efp",
+   "fx": "effects/dun/mong_cristal.json",
+   "pos": [
+    -32.294,
+    11.44,
+    97.838
+   ],
+   "rotY": 3.1416,
+   "recordRotation": [
+    0,
+    3.1415927410125732,
+    0
+   ],
+   "night": false,
+   "birthMs": 0,
+   "enabled": true,
+   "zone": "kalia_hideout",
+   "block": "bagh_mong_boss",
+   "source": "block",
+   "object": null,
+   "status": "new"
+  }
+ ]
+}

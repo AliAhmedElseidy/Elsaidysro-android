@@ -1,0 +1,322 @@
+{
+ "$source": "VSRO FILE NEW ZEALOT_HIDEOUT zone.json (Aries hide.dof, region 32790): rooms = block centres + their fog / ambient",
+ "zone": "zealot_hideout",
+ "gates": {
+  "thief": [
+   364.8,
+   98.1
+  ],
+  "hunter": [
+   -364.2,
+   162.6
+  ]
+ },
+ "env": {
+  "fogBeginU": 90.0,
+  "sunEnergy": 0.3,
+  "ambientEnergy": 1.4,
+  "ambientBase": "#4f8a86",
+  "tint": 0.2,
+  "$note": "teal over the block ambient, matched by eye to the owner's reference screenshots (D:/Temp/handoff/zealot_ref); interim until the room lights / lightmaps arrive",
+  "lift": 0.25,
+  "$lift": "owner 2026-10-13 (too dark): one hideout value k - shells lm + k(1-lm), bodies ambient + k(1-ambient); 0 = original"
+ },
+ "music": "jupiter_a_boss",
+ "rooms": [
+  {
+   "block": "hide_center",
+   "x": -0.01,
+   "z": 0.0,
+   "fog": "#1e1e1e",
+   "ambient": "#07100f",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_start",
+   "x": -0.12,
+   "z": -105.66,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_side01",
+   "x": 128.49,
+   "z": -179.86,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_boss",
+   "x": -0.07,
+   "z": -254.15,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_start",
+   "x": -91.44,
+   "z": 52.94,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_side01",
+   "x": -91.49,
+   "z": 201.42,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_boss",
+   "x": -220.06,
+   "z": 127.14,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_start",
+   "x": 91.56,
+   "z": 52.72,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_side01",
+   "x": 220.18,
+   "z": -21.48,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_boss",
+   "x": 220.13,
+   "z": 127.01,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_side02",
+   "x": 128.55,
+   "z": -328.34,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_side03",
+   "x": -0.02,
+   "z": -402.63,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_side04",
+   "x": -128.64,
+   "z": -328.43,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide01_side05",
+   "x": -128.69,
+   "z": -179.95,
+   "fog": "#1e1e1e",
+   "ambient": "#052620",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_side02",
+   "x": -220.11,
+   "z": 275.62,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_side03",
+   "x": -348.68,
+   "z": 201.33,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_side04",
+   "x": -348.63,
+   "z": 52.85,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide02_side05",
+   "x": -220.01,
+   "z": -21.35,
+   "fog": "#1e1e1e",
+   "ambient": "#031d24",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_side02",
+   "x": 348.75,
+   "z": 52.81,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_side03",
+   "x": 348.7,
+   "z": 201.3,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_side04",
+   "x": 220.08,
+   "z": 275.5,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  },
+  {
+   "block": "hide03_side05",
+   "x": 91.51,
+   "z": 201.21,
+   "fog": "#1e1e1e",
+   "ambient": "#16142e",
+   "fogFarU": 1000.0
+  }
+ ],
+ "links": {
+  "hide01_boss": [
+   "hide01_start"
+  ],
+  "hide01_side01": [
+   "hide01_side02",
+   "hide01_start"
+  ],
+  "hide01_side02": [
+   "hide01_side01",
+   "hide01_side03"
+  ],
+  "hide01_side03": [
+   "hide01_side02",
+   "hide01_side04"
+  ],
+  "hide01_side04": [
+   "hide01_side03",
+   "hide01_side05"
+  ],
+  "hide01_side05": [
+   "hide01_side04",
+   "hide01_start"
+  ],
+  "hide01_start": [
+   "hide01_boss",
+   "hide01_side01",
+   "hide01_side05",
+   "hide_center"
+  ],
+  "hide02_boss": [
+   "hide02_start"
+  ],
+  "hide02_side01": [
+   "hide02_side02",
+   "hide02_start"
+  ],
+  "hide02_side02": [
+   "hide02_side01",
+   "hide02_side03"
+  ],
+  "hide02_side03": [
+   "hide02_side02",
+   "hide02_side04"
+  ],
+  "hide02_side04": [
+   "hide02_side03",
+   "hide02_side05"
+  ],
+  "hide02_side05": [
+   "hide02_side04",
+   "hide02_start"
+  ],
+  "hide02_start": [
+   "hide02_boss",
+   "hide02_side01",
+   "hide02_side05",
+   "hide_center"
+  ],
+  "hide03_boss": [
+   "hide03_start"
+  ],
+  "hide03_side01": [
+   "hide03_side02",
+   "hide03_start"
+  ],
+  "hide03_side02": [
+   "hide03_side01",
+   "hide03_side03"
+  ],
+  "hide03_side03": [
+   "hide03_side02",
+   "hide03_side04"
+  ],
+  "hide03_side04": [
+   "hide03_side03",
+   "hide03_side05"
+  ],
+  "hide03_side05": [
+   "hide03_side04",
+   "hide03_start"
+  ],
+  "hide03_start": [
+   "hide03_boss",
+   "hide03_side01",
+   "hide03_side05",
+   "hide_center"
+  ],
+  "hide_center": [
+   "hide01_start",
+   "hide02_start",
+   "hide03_start"
+  ]
+ },
+ "$links": "zone.json connections = the dof portals: a block draws itself + the blocks these lead to (p117)",
+ "bosses": [
+  {
+   "room": 1,
+   "name": "Zielkiaxe",
+   "modelKey": "zielkiaxe",
+   "x": -0.073,
+   "z": -254.145
+  },
+  {
+   "room": 2,
+   "name": "Babilion",
+   "modelKey": "babilion",
+   "x": -220.062,
+   "z": 127.136
+  },
+  {
+   "room": 3,
+   "name": "Jupiter",
+   "modelKey": "jupiter",
+   "x": 220.131,
+   "z": 127.011
+  }
+ ],
+ "$bosses": "Master's event.match.arenaInfo.rooms (DEV 2026-10-13): room index -> its unique"
+}

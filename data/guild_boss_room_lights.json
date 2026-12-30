@@ -1,0 +1,495 @@
+{
+ "version": 2,
+ "zone": "guild_boss_room",
+ "frame": "dungeon space x 0.15, no z flip (same as sook_ctf / zealot / arena_1v1); rotY = PI - yaw; y absolute",
+ "blocks": [
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "model": "st_seth",
+   "posU": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#3e2a20",
+   "ambientColor": "#1e1e1e",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.00068,
+   "lights": 13,
+   "objects": 46
+  }
+ ],
+ "lights": [
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point",
+   "posU": [
+    1.198,
+    -3.711,
+    26.601
+   ],
+   "posRaw": [
+    7.99,
+    -24.74,
+    177.34
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_1",
+   "posU": [
+    -38.638,
+    -3.711,
+    5.898
+   ],
+   "posRaw": [
+    -257.59,
+    -24.74,
+    39.32
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.0,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_2",
+   "posU": [
+    -23.454,
+    -3.711,
+    -13.089
+   ],
+   "posRaw": [
+    -156.36,
+    -24.74,
+    -87.26
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.4745,
+    0.2784,
+    0.2078
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#794735",
+   "specularHex": "#dbc1b6",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_3",
+   "posU": [
+    1.198,
+    -8.211,
+    -2.284
+   ],
+   "posRaw": [
+    7.99,
+    -54.74,
+    -15.23
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.4745,
+    0.2784,
+    0.2078
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#794735",
+   "specularHex": "#dbc1b6",
+   "att0": 1.0,
+   "att1": 0.01,
+   "att2": 0.0
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_4",
+   "posU": [
+    45.124,
+    -3.711,
+    4.859
+   ],
+   "posRaw": [
+    300.83,
+    -24.74,
+    32.39
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_5",
+   "posU": [
+    21.09,
+    -3.711,
+    -13.089
+   ],
+   "posRaw": [
+    140.6,
+    -24.74,
+    -87.26
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.4745,
+    0.2784,
+    0.2078
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#794735",
+   "specularHex": "#dbc1b6",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_6",
+   "posU": [
+    0.403,
+    -9.13,
+    -41.499
+   ],
+   "posRaw": [
+    2.69,
+    -60.87,
+    -276.66
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.4745,
+    0.2784,
+    0.2078
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#794735",
+   "specularHex": "#dbc1b6",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_7",
+   "posU": [
+    0.403,
+    -9.13,
+    -65.84
+   ],
+   "posRaw": [
+    2.69,
+    -60.87,
+    -438.93
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.502,
+    0.2706,
+    0.2118
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#804536",
+   "specularHex": "#dbc1b6",
+   "att0": 1.1,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_8",
+   "posU": [
+    0.403,
+    -9.13,
+    -80.52
+   ],
+   "posRaw": [
+    2.69,
+    -60.87,
+    -536.8
+   ],
+   "diffuse": [
+    0.5412,
+    0.3216,
+    0.2471
+   ],
+   "ambient": [
+    0.3569,
+    0.2078,
+    0.1569
+   ],
+   "specular": [
+    0.8588,
+    0.7569,
+    0.7137
+   ],
+   "diffuseHex": "#8a523f",
+   "ambientHex": "#5b3528",
+   "specularHex": "#dbc1b6",
+   "att0": 1.0,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_9",
+   "posU": [
+    25.293,
+    -3.711,
+    18.501
+   ],
+   "posRaw": [
+    168.62,
+    -24.74,
+    123.34
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.0,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_10",
+   "posU": [
+    -21.558,
+    -3.711,
+    18.801
+   ],
+   "posRaw": [
+    -143.72,
+    -24.74,
+    125.34
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.0,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_11",
+   "posU": [
+    -58.812,
+    -3.711,
+    -27.756
+   ],
+   "posRaw": [
+    -392.08,
+    -24.74,
+    -185.04
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.0,
+   "att1": 0.0101,
+   "att2": 1.5
+  },
+  {
+   "zone": "guild_boss_room",
+   "block": "st_seth",
+   "name": "point_12",
+   "posU": [
+    63.256,
+    -3.711,
+    -27.756
+   ],
+   "posRaw": [
+    421.71,
+    -24.74,
+    -185.04
+   ],
+   "diffuse": [
+    0.2863,
+    0.6235,
+    0.2824
+   ],
+   "ambient": [
+    0.2392,
+    0.3451,
+    0.2627
+   ],
+   "specular": [
+    0.6667,
+    0.8353,
+    0.7412
+   ],
+   "diffuseHex": "#499f48",
+   "ambientHex": "#3d5843",
+   "specularHex": "#aad5bd",
+   "att0": 1.0,
+   "att1": 0.0102,
+   "att2": 1.5
+  }
+ ]
+}

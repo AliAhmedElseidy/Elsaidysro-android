@@ -1,0 +1,117 @@
+{
+ "$source": "HOTAN_WORLD_FX MAPPING.json numbers.A.perEfp, copied as is",
+ "perEfp": {
+  "effects/map/cj_pal_lamp_light.json": {
+   "attachments": 52,
+   "night": 52,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_orange.json": {
+   "attachments": 12,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_orange02_b.json": {
+   "attachments": 1,
+   "night": 1,
+   "liveParticlesEach": 1,
+   "meshTrisEach": 0,
+   "where": "NEW"
+  },
+  "effects/map/cj_pal_lamp_orange_b.json": {
+   "attachments": 15,
+   "night": 12,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/frame2.json": {
+   "attachments": 18,
+   "night": 11,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/frame6.json": {
+   "attachments": 26,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/guild/gate_potal.json": {
+   "attachments": 3,
+   "night": 0,
+   "liveParticlesEach": 23,
+   "meshTrisEach": 384,
+   "where": "client"
+  },
+  "effects/map/guild/waterup_blue_small_01.json": {
+   "attachments": 3,
+   "night": 0,
+   "liveParticlesEach": 28,
+   "meshTrisEach": 144,
+   "where": "client"
+  },
+  "effects/map/multugu-b.json": {
+   "attachments": 26,
+   "night": 0,
+   "liveParticlesEach": 60,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/pajang-b.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 4,
+   "where": "NEW"
+  },
+  "effects/map/pajang.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 4,
+   "where": "client"
+  },
+  "effects/map/pokpomulbangul-m.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/pokpomulbangul.json": {
+   "attachments": 22,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/ruin_takla_adimmu.json": {
+   "attachments": 7,
+   "night": 0,
+   "liveParticlesEach": 96,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/w_cd_potal_blue.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 33,
+   "meshTrisEach": 12,
+   "where": "client"
+  },
+  "effects/map/w_cd_potal_blue_g.json": {
+   "attachments": 4,
+   "night": 2,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  }
+ }
+}

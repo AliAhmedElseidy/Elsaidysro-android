@@ -1,0 +1,81 @@
+{
+ "$source": "clean 1.188 textdata\\skilleffect.txt EFFECT_AM_<code> rows (phase ACT_L, AT_LOOP = on while alive); VSRO FILE NEW package GUILD_BOSS/unique/flame_cowking 2026-11-14 (identical in Eternity). Keyed by the modelmap model file.",
+ "$sizeMul": "per model, x the MOB_BASE body size (the monster's size class); matched by eye to VSRO's SroPk2Studio reference of the clean 1.188 files (flame_cowking: 0.5 = half the size class at scalePct 200, D:/Temp/vsro/GUILD_BOSS/unique/flame_cowking/reference)",
+ "sizeMul": {
+  "flame_cowking": 0.5
+ },
+ "models": {
+  "flame_cowking": [
+   {
+    "phase": "ACT_L",
+    "atMs": 0,
+    "actType": "AT_LOOP",
+    "path": "res://assets/fx/effects/monster/god/skill_flame_cowking_fire_body.json",
+    "path2": null,
+    "bone": "Bip01 L UpperArm",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "scale": "MOB_BASE"
+   },
+   {
+    "phase": "ACT_L",
+    "atMs": 0,
+    "actType": "AT_LOOP",
+    "path": "res://assets/fx/effects/monster/god/skill_flame_cowking_fire_body.json",
+    "path2": null,
+    "bone": "Bip01 R UpperArm",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "scale": "MOB_BASE"
+   },
+   {
+    "phase": "ACT_L",
+    "atMs": 0,
+    "actType": "AT_LOOP",
+    "path": "res://assets/fx/effects/monster/god/skill_flame_cowking_fire_body.json",
+    "path2": null,
+    "bone": "Bip01 Spine1",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "scale": "MOB_BASE"
+   },
+   {
+    "phase": "ACT_L",
+    "atMs": 0,
+    "actType": "AT_LOOP",
+    "path": "res://assets/fx/effects/monster/god/skill_flame_cowking_fire_body_01.json",
+    "path2": null,
+    "bone": "Bip01 Spine1",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "scale": "MOB_BASE"
+   },
+   {
+    "phase": "ACT_L",
+    "atMs": 0,
+    "actType": "AT_LOOP",
+    "path": "res://assets/fx/effects/monster/god/skill_flame_cowking_keep_weapon.json",
+    "path2": null,
+    "bone": "Bone02",
+    "offset": [
+     0,
+     0,
+     0
+    ],
+    "scale": "MOB_BASE"
+   }
+  ]
+ }
+}

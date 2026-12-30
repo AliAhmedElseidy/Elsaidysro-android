@@ -1,0 +1,96 @@
+{
+ "$source": "DONWHANG_WORLD_FX MAPPING.json numbers.A.perEfp, copied as is",
+ "perEfp": {
+  "effects/dun/red_orange_flame.json": {
+   "attachments": 59,
+   "night": 0,
+   "liveParticlesEach": 10,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/dun/red_orange_flame_glow_3small.json": {
+   "attachments": 59,
+   "night": 0,
+   "liveParticlesEach": 1,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_blue.json": {
+   "attachments": 2,
+   "night": 2,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "NEW"
+  },
+  "effects/map/cj_pal_lamp_orange.json": {
+   "attachments": 1,
+   "night": 1,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_orange02_b.json": {
+   "attachments": 2,
+   "night": 2,
+   "liveParticlesEach": 1,
+   "meshTrisEach": 0,
+   "where": "HOTAN_WORLD_FX/A_ambient/client/assets/fx/effects/map/cj_pal_lamp_orange02_b.json"
+  },
+  "effects/map/frame.json": {
+   "attachments": 61,
+   "night": 55,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/frame2.json": {
+   "attachments": 20,
+   "night": 6,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/light.json": {
+   "attachments": 4,
+   "night": 4,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/oas_hot_etc_b.json": {
+   "attachments": 14,
+   "night": 0,
+   "liveParticlesEach": 30,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/w_cd_potal_blue.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 33,
+   "meshTrisEach": 12,
+   "where": "client"
+  },
+  "effects/map/w_cd_potal_blue_g.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/w_cd_shri.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 30,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/system/system_dungeonpotal.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 54,
+   "meshTrisEach": 2401,
+   "where": "client"
+  }
+ }
+}

@@ -1,0 +1,713 @@
+{
+ "version": 1,
+ "$source": "clean vSRO 1.188: map/126/215.o2 + object.ifo + .bsr ModPalette records (same as WFX build_town.py); records with enabled 0 skipped",
+ "zone": "battle_arena_random",
+ "frame": "statics.json coordinates (u): Godot position = (x, y, -z), basis = Basis(UP, PI - rotY) like statics.gd; y absolute",
+ "attachments": [
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23111.15,
+    21.205,
+    9877.886
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 17411,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.705
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23110.975,
+    21.205,
+    9888.553
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 17411,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.705
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23110.04,
+    20.808,
+    9917.072
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 17412,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.308
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23109.865,
+    20.808,
+    9927.739
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 17412,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.308
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23277.266,
+    21.38,
+    9903.363
+   ],
+   "rotY": 0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 21506,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.88
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23287.933,
+    21.38,
+    9903.538
+   ],
+   "rotY": 0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 21506,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.88
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23258.01,
+    20.79,
+    9954.582
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 28674,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.29
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23258.185,
+    20.79,
+    9943.915
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 28674,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.29
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23090.509,
+    21.567,
+    9967.721
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 24578,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 29.067
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23079.842,
+    21.567,
+    9967.546
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 24578,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 29.067
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23257.305,
+    21.295,
+    9993.963
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 28675,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.795
+  },
+  {
+   "efp": "dun/dun_waterfall_b1.efp",
+   "fx": "effects/dun/dun_waterfall_b1.json",
+   "pos": [
+    23257.48,
+    21.295,
+    9983.296
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": [
+    0,
+    1.5707963705062866,
+    0
+   ],
+   "bone": null,
+   "object": "compound/particle/dun_waterfall_small01.cpd",
+   "part": "res/nature/particle/dun_waterfall_s01.bsr",
+   "region": [
+    215,
+    126
+   ],
+   "uid": 28675,
+   "modelKey": "prop_dun_waterfall_small01",
+   "heightAboveGround": 28.795
+  }
+ ],
+ "statics_add": [],
+ "uv_scroll": {
+  "prop_air_garden8_water": [
+   {
+    "part": "res/dun/war/land_war/air_garden8_water01.bsr",
+    "mesh": "air_garden8_water01",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.019999999552965164,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": 0.0,
+    "uPerSecond_extra": 0.019999999552965164,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "air_garden8_water01"
+   },
+   {
+    "part": "res/dun/war/land_war/air_garden8_water02.bsr",
+    "mesh": "air_garden8_water02",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.03999999910593033,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": 0.0,
+    "uPerSecond_extra": -0.03999999910593033,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "air_garden8_water02"
+   }
+  ],
+  "prop_dun_waterfall_small03": [
+   {
+    "part": "res/nature/particle/dun_waterfall_s04.bsr",
+    "mesh": "dun_waterfall_s04",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.4000000059604645,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": -0.4000000059604645,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s04"
+   },
+   {
+    "part": "res/nature/particle/dun_waterfall_s05.bsr",
+    "mesh": "dun_waterfall_s05",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.20000000298023224,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": -0.20000000298023224,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s05"
+   }
+  ],
+  "prop_dun_waterfall_small01": [
+   {
+    "part": "res/nature/particle/dun_waterfall_s01.bsr",
+    "mesh": "dun_waterfall_s01",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.6000000238418579,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": -0.6000000238418579,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s01"
+   },
+   {
+    "part": "res/nature/particle/dun_waterfall_s03.bsr",
+    "mesh": "dun_waterfall_s03",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.4000000059604645,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": -0.4000000059604645,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s03"
+   }
+  ],
+  "prop_dun_waterfall_small04": [
+   {
+    "part": "res/nature/particle/dun_waterfall_s06.bsr",
+    "mesh": "dun_waterfall_s06",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": 0.5,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s06"
+   },
+   {
+    "part": "res/nature/particle/dun_waterfall_s07.bsr",
+    "mesh": "dun_waterfall_s07",
+    "record0x10000": [
+     0.0,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     1.401298464324817e-45,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "vPerSecond": 0.5,
+    "uPerSecond_extra": 0.0,
+    "diffuseKeys": [
+     [
+      0.0,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ],
+     [
+      1.401298464324817e-42,
+      0.5799999833106995,
+      0.5799999833106995,
+      0.5799999833106995,
+      1.0
+     ]
+    ],
+    "glbMesh": "dun_waterfall_s07"
+   }
+  ]
+ },
+ "uv_scroll_$status": "record 0x10000 = UModDataTexAni (client RTTI); float 14 used as V scroll speed (vPerSecond) like every town; unit (UV/s) and sign NOT proven. uPerSecond_extra = float 13 (the two pool waters use it, float 14 = 0): your world_fx.gd reads only vPerSecond",
+ "night_$status": "nocturne byte of the particle record; switching rule NOT proven"
+}

@@ -1,0 +1,807 @@
+{
+"_meta": {
+"source": "LOCOMOTION_FX (clean vSRO 1.188): per body x weapon type the clip the .bsr prescribes for idle / walk / ready / run; an existing base.glb clip when it is that exact file, else loco/<group>_<type> from assets/anims/loco/loco_<body>.glb; turn = loco/default_24 (standroll)"
+},
+"bodies": {
+"chinaman_adventurer": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinaman_bogy": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinaman_fighter": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinaman_warrior": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinawoman_adventurer": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/sword_7"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/sword_7"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinawoman_fighter": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinawoman_kisaeng": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/sword_7"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/sword_7"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"chinawoman_warrior": {
+"": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "loco/default_7"
+},
+"sword": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"blade": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run"
+},
+"spear": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"glavie": {
+"idle": "idle_spear",
+"ready": "ready_spear",
+"walk": "walk_spear",
+"run": "run_spear"
+},
+"bow": {
+"idle": "idle",
+"ready": "idle_bow",
+"walk": "walk",
+"run": "run_bow"
+}
+},
+"europeman_adventurer": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "loco/twohand_staff_0",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europeman_gladiator": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "loco/twohand_staff_0",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europeman_knight": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "loco/twohand_staff_0",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europeman_warrior": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "loco/onehand_staff_0",
+"ready": "ready_staff",
+"walk": "loco/onehand_staff_1",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "loco/twohand_staff_0",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europewoman_adventurer": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "idle",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europewoman_amazoness": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "idle",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europewoman_gladiator": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "idle",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+},
+"europewoman_knight": {
+"": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run_dual"
+},
+"eu_sword": {
+"idle": "idle",
+"ready": "loco/default_6",
+"walk": "walk",
+"run": "run"
+},
+"eu_tsword": {
+"idle": "idle_tsword",
+"ready": "ready_tsword",
+"walk": "walk",
+"run": "run_tsword"
+},
+"eu_axe": {
+"idle": "idle",
+"ready": "ready",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_dagger": {
+"idle": "idle",
+"ready": "ready_dagger",
+"walk": "walk",
+"run": "run_dagger"
+},
+"eu_crossbow": {
+"idle": "idle_bow",
+"ready": "loco/bow_6",
+"walk": "walk",
+"run": "run_bow"
+},
+"eu_staff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_darkstaff": {
+"idle": "idle",
+"ready": "ready_staff",
+"walk": "walk",
+"run": "run"
+},
+"eu_tstaff": {
+"idle": "idle",
+"ready": "ready_tstaff",
+"walk": "walk",
+"run": "run_tstaff"
+},
+"eu_harp": {
+"idle": "idle",
+"ready": "ready_harp",
+"walk": "walk",
+"run": "run_harp"
+}
+}
+}
+}

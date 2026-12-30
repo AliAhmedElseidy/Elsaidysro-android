@@ -1,0 +1,710 @@
+{
+ "$source": "p0010 item 7: SOOK_CTF package (clean vSRO 1.188) - strings, models, helmets, arena meta + the EVENT.md (2026-09-28) client texts. Read by scripts/event_ctf.gd + event_arena.gd + ui/event_window.gd + ui/event_hud.gd. Message / field NAMES are not here: they live in the adapter table at the top of scripts/event_ctf.gd.",
+ "zone": "sook_ctf",
+ "strings": {
+  "UIIT_MGS_ARENA_FLAGWAR_BLUE": "Blue Team",
+  "UIIT_MGS_ARENA_FLAGWAR_ERR_CANT_PICKING_FLAG_IN_SAFEZONE": "Unable to capture the flag while in the Safe Zone.",
+  "UIIT_MGS_ARENA_FLAGWAR_ERR_INSTALLED": "The flagpole already has a flag.",
+  "UIIT_MGS_ARENA_FLAGWAR_INSTALLED_DISPLAY": "[%s]  [%s] placed a flag in flagpole.",
+  "UIIT_MGS_ARENA_FLAGWAR_PLAYER_PUTDOWN_FLAG": "Other player is placing a flag.",
+  "UIIT_MGS_ARENA_FLAGWAR_RED": "Red Team",
+  "UIIT_STT_ARENA_FLAG": "Capture the flag",
+  "SN_SKILL_EVENT_FLAG_BUFF": "Get the Flag",
+  "SN_ITEM_ETC_E050526_M_EGHEAD": "Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_M_BLUE_EGHEAD": "Blue Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_M_RED_EGHEAD": "Red Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_M_BLACK_EGHEAD": "Black Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_W_EGHEAD": "Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_W_BLUE_EGHEAD": "Blue Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_W_RED_EGHEAD": "Red Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_W_BLACK_EGHEAD": "Black Earth Ghost Helmet",
+  "SN_ITEM_ETC_E050526_M_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_M_BLUE_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_M_RED_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_M_BLACK_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_W_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_W_BLUE_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_W_RED_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E050526_W_BLACK_EGHEAD_TT_DESC": "The helmet made from an Earth Ghost's head that has no special power.\nEquippable into the avatar slot.",
+  "SN_ITEM_ETC_E070919_TROPHY": "Ticket",
+  "SN_ITEM_ETC_E070919_TICKET": "Subscription Card",
+  "SN_ITEM_ETC_E070919_TROPHY_TT_DESC": "Bring 10 tickets to So-Ok, and she will give you a present.",
+  "SN_ITEM_ETC_E070919_TICKET_TT_DESC": "Right click on it, and you will automatically be subscribed to an event.",
+  "SN_NPC_CH_EVENT_KISAENG1": "Event So-Ok",
+  "SN_NPC_EVENT_FLAGWAR_MASTERKEY": "Key",
+  "SN_NPC_EVENT_FLAGWAR_FLAG_1": "Flag",
+  "SN_NPC_EVENT_FLAGWAR_FLAGPOLE_BLUE": "Flagpole (Blue)",
+  "SN_NPC_EVENT_FLAGWAR_FLAP_FLAGPOLE_BLUE": "Flagpole (Blue)",
+  "SN_NPC_EVENT_FLAGWAR_FLAGPOLE_RED": "Flagpole (Red)",
+  "SN_NPC_EVENT_FLAGWAR_FLAP_FLAGPOLE_RED": "Flagpole (Red)",
+  "SN_NPC_EVENT_FLAGWAR_FLAGPOLE_WHITE": "Flagpole",
+  "SN_NPC_EVENT_FLAGWAR_FLAP_FLAGPOLE_WHITE": "Flagpole",
+  "SN_NPC_EVENT_FLAGWAR_FLAG": "Flag",
+  "SN_NPC_EVENT_FLAGWAR_DOOR_BLUE": "Gate",
+  "SN_NPC_EVENT_FLAGWAR_DOOR_RED": "Gate",
+  "SN_QEV_CH_EVENT_KISAENG_070919": "Capture the Flag",
+  "SN_TALK_QEV_CH_EVENT_KISAENG_070919_A": "Welcome~",
+  "SN_TALK_QEV_CH_EVENT_KISAENG_070919_B": "Receive present for 10 tickets.",
+  "SN_TALK_QEV_CH_EVENT_KISAENG_070919_C": "I see you brought me 10 tickets.\nI will give you a present for the tickets. Check the inventory.",
+  "SN_TALK_QEV_CH_EVENT_KISAENG_070919_D": "I would like to give you a present for the tickets, but I can't because your inventory is full. Come visit me after making an empty slot in your inventory.",
+  "SN_TALK_QEV_CH_EVENT_KISAENG_070919_E": "You need to give me 10 tickets in order to receive a present. I will give you a present if you visit me with 10 tickets in your inventory.",
+  "SN_NOTICE_EVENT_KISAENG_070919": "Hello. This is So-Ok.\n\nExciting match through 'Capture the Flag'!!\nUnlimited P.K. is allowed with no penalty at all!\nWe ask for our users participation in this event.\nPlease check our website for detailed information.\nUnused tickets will be deleted at the end of the event, so don't forget!",
+  "SN_NPC_CH_EVENT_KISAENG1_BS": "Hohoho. Did you come to join in the event?",
+  "SN_NPC_CH_EVENT_KISAENG1_QS": "What event you came here for?",
+  "UIIT_MSG_FLAGWAR_STANDBY_10": "Capture the Flag will start in 10 minutes. Those who would like to participate in it, please register at Event So-Ok located in each town.",
+  "UIIT_MSG_FLAGWAR_STANDBY_5": "Capture the Flag will start in 5 minutes. Those who would like to participate in it, please register at Event So-Ok located in each town.",
+  "UIIT_MSG_FLAGWAR_STANDBY_1": "Capture the Flag will start in 1 minute. Those who would like to participate in it, please register at Event So-Ok located in each town.",
+  "UIIT_MSG_FLAGWAR_GAME_START_MISSION": "The match has started. Defeat the monsters and obtain the key.",
+  "UIIT_MSG_FLAGWAR_GAME_START": "The match has started.",
+  "UIIT_MSG_FLAGWAR_PICKUP_MASTERKEY": "[%s] has obtained the key and the door has opened. Please obtain the flag.",
+  "UIIT_MSG_FLAGWAR_PICKUP_FLAG_OURTEAM": "[%s] has obtained the flag. The flag needs to be attached to the flagpole in your camp within 60 seconds.",
+  "UIIT_MSG_FLAGWAR_PICKUP_FLAG_OTHERTEAM": "Opponent team has obtained the flag. You must either kill the player with the flag or obtain the flag from opponent camp's flagpole.",
+  "UIIT_MSG_FLAGWAR_GAME_START_NOT_ENTER": "You may not register at this time.",
+  "UIIT_MSG_FLAGWAR_GAME_JOB_NOT_ENTER": "Cannot enter while in Free PvP mode or wearing Job outfit.",
+  "UIIT_MSG_FLAGWAR_GAME_CANCEL": "Match has been cancelled because the required number of participants has not been met.",
+  "UIIT_MSG_FLAGWAR_EVENT_JOIN": "You have been subscribed to an event.",
+  "UIIT_MSG_FLAGWAR_GAME_JOIN_SUCCES": "Match registration has been accepted.",
+  "UIIT_MSG_FLAGWAR_GAME_JOIN_LEVEL_ERORR": "You may not participate in the match because you do not meet the required level. (Can be participated from level 20 or above)",
+  "UIIT_MSG_FLAGWAR_GAME_JOIN_REQ": "Capture the Flag Match Registration",
+  "UIIT_MSG_FLAGWAR_GAME_JOIN_REQ_CANCEL": "Cancel \"Capture the Flag\" Match Registration",
+  "UIIT_MSG_FLAGWAR_GAME_JOIN_CANCEL": "Match registration has been cancelled.",
+  "UIIT_MSG_FLAGWAR_GO_TO_ZONE": "remaining to be warped to your camp.",
+  "UIIT_MSG_FLAGWAR_GO_TO_REVIVAL": "Resurrect at your camp.",
+  "UIIT_MSG_FLAGWAR_FLAG_MISSION_CLEAR": "[%s] has attached the flag to the flagpole.",
+  "UIIT_MSG_FLAGWAR_FLAG_MISSION_FAIL": "Opponent team has attached the flag to the flagpole. You need to bring back the flag from the opponent camp.",
+  "UIIT_MSG_FLAGWAR_GAME_END": "The match has ended.",
+  "UIIT_MSG_FLAGWAR_GAME_WIN": "You have won the match. Reward has been sent to your chest. You will return to town in 1 minute.",
+  "UIIT_MSG_FLAGWAR_FLAG_DROP": "Flag has been dropped.",
+  "UIIT_MSG_FLAGWAR_PLAYER_FLAG_PICKUP": "Another player is obtaining the flag.",
+  "UIIT_MSG_FLAGWAR_GAME_ENTERD_ERORR": "You cannot enter, or request to enter, the Forgotten world while outside of a town, in the Job mode, in the Free PvP mode, while dead, on a moving quest, carrying out an exchange, engaged in a guild war, or while trading.",
+  "UIIT_MSG_FLAGWAR_FLAGZONE_CANNOT_ENTER": "You cannot enter because the door has not opened.",
+  "UIIT_MSG_FLAGWAR_FLAGZONE_CANNOT_OUT": "Unable to move, Key is missing.",
+  "UIIT_MSG_FLAGWAR_GAME_DRAW": "The match has ended in a draw.",
+  "UIIT_MSG_FLAGWAR_GAME_LOSE": "You have lost the match.",
+  "UIIT_MGS_ARENA_FLAG_OWNER_CANT_USE_SKILL": "Flag carrier cannot attack or use skills.",
+  "UIIT_MGS_ARENA_ERR_FLAG_PICKUP": "You already have a flag.",
+  "UIIT_MSG_EVENT_START": "Event has started.",
+  "UIIT_MSG_EVENT_END": "Event has ended."
+ },
+ "eventTexts": {
+  "start_sook_ctf": "UIIT_MSG_FLAGWAR_GAME_START_MISSION",
+  "start": "UIIT_MSG_FLAGWAR_GAME_START",
+  "gate_open": "UIIT_MSG_FLAGWAR_PICKUP_MASTERKEY",
+  "flag_taken_ours": "UIIT_MSG_FLAGWAR_PICKUP_FLAG_OURTEAM",
+  "flag_taken_theirs": "UIIT_MSG_FLAGWAR_PICKUP_FLAG_OTHERTEAM",
+  "flag_dropped": "UIIT_MSG_FLAGWAR_FLAG_DROP",
+  "capture_ours": "UIIT_MSG_FLAGWAR_FLAG_MISSION_CLEAR",
+  "capture_theirs": "UIIT_MSG_FLAGWAR_FLAG_MISSION_FAIL",
+  "attach_start": "=Attaching the flag to the flagpole.",
+  "attach_cancel": "=Attaching the flag has been cancelled.",
+  "win": "UIIT_MSG_FLAGWAR_GAME_WIN",
+  "loss": "UIIT_MSG_FLAGWAR_GAME_LOSE",
+  "draw": "UIIT_MSG_FLAGWAR_GAME_DRAW",
+  "cancelled": "UIIT_MSG_FLAGWAR_GAME_CANCEL",
+  "left": "=You have left the match.",
+  "revive": "UIIT_MSG_FLAGWAR_GO_TO_REVIVAL",
+  "transfer": "UIIT_MSG_FLAGWAR_GO_TO_ZONE",
+  "registered": "UIIT_MSG_FLAGWAR_GAME_JOIN_SUCCES",
+  "unregistered": "UIIT_MSG_FLAGWAR_GAME_JOIN_CANCEL",
+  "gift_ok": "SN_TALK_QEV_CH_EVENT_KISAENG_070919_C"
+ },
+ "errorTexts": {
+  "err.event.not_in_town": "=You can register only in a town.",
+  "err.event.pvp_cape": "=You cannot register while wearing a PvP cape.",
+  "err.event.trading": "=You cannot register while trading.",
+  "err.event.transport": "=You cannot register while riding a transport.",
+  "err.event.delivery": "=You cannot register during a delivery.",
+  "err.event.party_forbidden": "=You cannot enter this event while in a party. Leave your party first.",
+  "err.event.macro_forbidden": "=Turn off the macro and auto hunt before you enter this event.",
+  "err.event.solo.choose_room": "=Choose the STR or INT room.",
+  "err.event.solo.wrong_room": "=This room is not for your character build.",
+  "err.event.pole_busy_take": "UIIT_MSG_FLAGWAR_PLAYER_FLAG_PICKUP",
+  "err.event.pole_busy_place": "UIIT_MGS_ARENA_FLAGWAR_PLAYER_PUTDOWN_FLAG",
+  "err.event.no_key_here": "=There is no key here.",
+  "err.event.key_busy": "=Another player is obtaining the key.",
+  "err.event.unknown": "=The event does not exist.",
+  "err.event.disabled": "=The event is not available now.",
+  "err.event.closed": "UIIT_MSG_FLAGWAR_GAME_START_NOT_ENTER",
+  "err.event.level": "UIIT_MSG_FLAGWAR_GAME_JOIN_LEVEL_ERORR",
+  "err.event.premium": "=Only Premium users may participate.",
+  "err.event.full": "=The event is full.",
+  "err.event.party_solo": "=You cannot participate while in a party.",
+  "err.event.fee": "=Not enough gold or silk for the entry fee.",
+  "err.event.busy": "=You cannot participate while trading, operating a stall, dead or in another event.",
+  "err.event.not_in_match": "=You are not in a match.",
+  "err.event.not_running": "=The match has not started or has already ended.",
+  "err.event.gate_locked": "UIIT_MSG_FLAGWAR_FLAGZONE_CANNOT_ENTER",
+  "err.event.flag_taken": "UIIT_MSG_FLAGWAR_PLAYER_FLAG_PICKUP",
+  "err.event.flag_safe_zone": "UIIT_MGS_ARENA_FLAGWAR_ERR_CANT_PICKING_FLAG_IN_SAFEZONE",
+  "err.event.too_far": "=You are too far away.",
+  "err.event.carrier_no_attack": "UIIT_MGS_ARENA_FLAG_OWNER_CANT_USE_SKILL",
+  "err.event.locked": "=This cannot be used during the event.",
+  "err.event.job_mode": "=You cannot register for an event while in job mode.",
+  "err.event.base_safe": "=You cannot attack from inside your base.",
+  "err.event.bag_full": "SN_TALK_QEV_CH_EVENT_KISAENG_070919_D",
+  "err.event.gift_tickets": "SN_TALK_QEV_CH_EVENT_KISAENG_070919_E",
+  "err.event.flag_own_pole": "UIIT_MGS_ARENA_FLAGWAR_ERR_INSTALLED",
+  "err.event.no_flag": "=There is no flag in this event.",
+  "err.event.potion_cap": "=You cannot use any more potions in this match.",
+  "err.event.offline": "=The event is not available now."
+ },
+ "typeNames": {
+  "sook_ctf": "SN_QEV_CH_EVENT_KISAENG_070919",
+  "ctf": "=Capture the Flag (Battle Arena)",
+  "survival": "=Survival Arena",
+  "defend_tower": "=Tower Defend",
+  "solo_unique": "=SOLO UNIQUE",
+  "solo": "=SOLO UNIQUE",
+  "arena_score": "=Battle Arena - Score",
+  "score": "=Battle Arena - Score",
+  "battle_arena_score": "=Battle Arena - Score", "styria_clash": "=Styria Clash", "guild_boss": "=Guild Boss"
+ },
+ "modelmap": {
+  "event_kisaeng1": {
+   "file": "../event/sook/models/event_kisaeng1",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  }
+ },
+ "sook": {
+  "npcIds": [
+   "npc_ch_event_kisaeng1",
+   "NPC_CH_EVENT_KISAENG1"
+  ],
+  "eventId": "sook_ctf",
+  "modelKey": "event_kisaeng1",
+  "serverModelKey": "chinaetc_kisaeng1",
+  "talkRangeU": 6.0,
+  "towns": [
+   {
+    "town": "Constantinople",
+    "x": -16001.42,
+    "y": 12.56,
+    "z": 3914.7
+   },
+   {
+    "town": "Jangan",
+    "x": 9669.25,
+    "y": -4.84,
+    "z": 1568.14
+   },
+   {
+    "town": "Hotan",
+    "x": 169.56,
+    "y": 36.75,
+    "z": 55.6
+   },
+   {
+    "town": "Donwhang",
+    "x": 5323.85,
+    "y": -16.01,
+    "z": 3115.44
+   },
+   {
+    "town": "Samarkand",
+    "x": -7768.18,
+    "y": 27.0,
+    "z": 4284.2
+   }
+  ]
+ },
+ "objects": {
+  "prefix": "npc_ctf_",
+  "dir": "res://assets/event/sook/models/",
+  "rotY": {
+   "gate": 3.1416,
+   "flagpole": 3.1416,
+   "key": 3.1416,
+   "flag": 3.1416
+  },
+  "carry": "getflag",
+  "dropped": "flag",
+  "keyStand": "masterkey"
+ },
+ "items": {
+  "event_eghead_red": {
+   "kind": "skinned",
+   "slot": "avatarHat",
+   "type": "avatar",
+   "v": {
+    "male": {
+     "model": "event/sook/items/e050526_m_red_eghead.glb",
+     "icon": "../event/sook/icons/e050526_m_red_eghead",
+     "hides": [
+      "hair"
+     ]
+    },
+    "female": {
+     "model": "event/sook/items/e050526_w_red_eghead.glb",
+     "icon": "../event/sook/icons/e050526_w_red_eghead",
+     "hides": [
+      "hair"
+     ]
+    }
+   },
+   "name": "Red Earth Ghost Helmet"
+  },
+  "event_eghead_blue": {
+   "kind": "skinned",
+   "slot": "avatarHat",
+   "type": "avatar",
+   "v": {
+    "male": {
+     "model": "event/sook/items/e050526_m_blue_eghead.glb",
+     "icon": "../event/sook/icons/e050526_m_blue_eghead",
+     "hides": [
+      "hair"
+     ]
+    },
+    "female": {
+     "model": "event/sook/items/e050526_w_blue_eghead.glb",
+     "icon": "../event/sook/icons/e050526_w_blue_eghead",
+     "hides": [
+      "hair"
+     ]
+    }
+   },
+   "name": "Blue Earth Ghost Helmet"
+  },
+  "event_eghead_black": {
+   "kind": "skinned",
+   "slot": "avatarHat",
+   "type": "avatar",
+   "v": {
+    "male": {
+     "model": "event/sook/items/e050526_m_black_eghead.glb",
+     "icon": "../event/sook/icons/e050526_m_black_eghead",
+     "hides": [
+      "hair"
+     ]
+    },
+    "female": {
+     "model": "event/sook/items/e050526_w_black_eghead.glb",
+     "icon": "../event/sook/icons/e050526_w_black_eghead",
+     "hides": [
+      "hair"
+     ]
+    }
+   },
+   "name": "Black Earth Ghost Helmet"
+  },
+  "event_eghead": {
+   "kind": "skinned",
+   "slot": "avatarHat",
+   "type": "avatar",
+   "v": {
+    "male": {
+     "model": "event/sook/items/e050526_m_eghead.glb",
+     "icon": "../event/sook/icons/e050526_m_eghead",
+     "hides": [
+      "hair"
+     ]
+    },
+    "female": {
+     "model": "event/sook/items/e050526_w_eghead.glb",
+     "icon": "../event/sook/icons/e050526_w_eghead",
+     "hides": [
+      "hair"
+     ]
+    }
+   },
+   "name": "Earth Ghost Helmet"
+  }
+ },
+ "itemAliases": {
+  "ITEM_ETC_E050526_M_RED_EGHEAD": "event_eghead_red",
+  "ITEM_ETC_E050526_W_RED_EGHEAD": "event_eghead_red",
+  "ITEM_ETC_E071030_M_RED_EGHEAD": "event_eghead_red",
+  "ITEM_ETC_E071030_W_RED_EGHEAD": "event_eghead_red",
+  "ITEM_ETC_E050526_M_BLUE_EGHEAD": "event_eghead_blue",
+  "ITEM_ETC_E050526_W_BLUE_EGHEAD": "event_eghead_blue",
+  "ITEM_ETC_E071030_M_BLUE_EGHEAD": "event_eghead_blue",
+  "ITEM_ETC_E071030_W_BLUE_EGHEAD": "event_eghead_blue",
+  "ITEM_ETC_E050526_M_BLACK_EGHEAD": "event_eghead_black",
+  "ITEM_ETC_E050526_W_BLACK_EGHEAD": "event_eghead_black",
+  "ITEM_ETC_E071030_M_BLACK_EGHEAD": "event_eghead_black",
+  "ITEM_ETC_E071030_W_BLACK_EGHEAD": "event_eghead_black",
+  "ITEM_ETC_E050526_M_EGHEAD": "event_eghead",
+  "ITEM_ETC_E050526_W_EGHEAD": "event_eghead",
+  "ITEM_ETC_E071030_M_EGHEAD": "event_eghead",
+  "ITEM_ETC_E071030_W_EGHEAD": "event_eghead",
+  "e050526_m_red_eghead": "event_eghead_red",
+  "e050526_w_red_eghead": "event_eghead_red",
+  "e050526_m_blue_eghead": "event_eghead_blue",
+  "e050526_w_blue_eghead": "event_eghead_blue",
+  "e050526_m_black_eghead": "event_eghead_black",
+  "e050526_w_black_eghead": "event_eghead_black",
+  "e050526_m_eghead": "event_eghead",
+  "e050526_w_eghead": "event_eghead"
+ },
+ "tickets": {
+  "ticket": "sook_ticket",
+  "card": "sook_card",
+  "giftCount": 10,
+  "icons": {
+   "sook_ticket": "res://assets/event/sook/icons/e070919_trophy.png",
+   "sook_card": "res://assets/event/sook/icons/e070919_ticket.png"
+  }
+ },
+ "icons": {
+  "buff": "res://assets/event/sook/icons/flagwar_buff.png",
+  "trophy": "res://assets/event/sook/icons/e070919_trophy.png",
+  "card": "res://assets/event/sook/icons/e070919_ticket.png",
+  "helmet_red": "res://assets/event/sook/icons/e050526_m_red_eghead.png",
+  "helmet_blue": "res://assets/event/sook/icons/e050526_m_blue_eghead.png"
+ },
+ "teamColors": {
+  "red": "#ff6a5c",
+  "blue": "#6aa8ff"
+ },
+ "rules": {
+  "minLevel": 20,
+  "carrySec": 60,
+  "attachSec": 5,
+  "flagReturnSec": 30,
+  "respawnSec": 30,
+  "flagRangeU": 6.0,
+  "returnHomeSec": 10
+ },
+ "arena": {
+  "camps": {
+   "blue": [
+    -30.57,
+    0.0,
+    -0.09
+   ],
+   "red": [
+    318.46,
+    -0.0,
+    0.01
+   ]
+  },
+  "flagRooms": {
+   "blue": [
+    92.95,
+    0.0,
+    30.0
+   ],
+   "red": [
+    194.95,
+    0.0,
+    30.0
+   ]
+  },
+  "gatePoints": [
+   [
+    84.75,
+    -1.35,
+    -15.75
+   ],
+   [
+    99.75,
+    3.0,
+    -15.75
+   ],
+   [
+    201.75,
+    3.0,
+    -15.75
+   ],
+   [
+    186.75,
+    -1.5,
+    -15.75
+   ]
+  ],
+  "rooms": [
+   {
+    "block": "room102",
+    "room": "FLAG_DH_BLUE_ROOM",
+    "team": "blue",
+    "fog": "#114d88",
+    "ambient": "#303b3b",
+    "fogFarU": 240.0,
+    "box": [
+     47.07,
+     -15.88,
+     149.27,
+     75.04
+    ]
+   },
+   {
+    "block": "room103",
+    "room": "FLAG_DH_RED_ROOM",
+    "team": "red",
+    "fog": "#882516",
+    "ambient": "#342f28",
+    "fogFarU": 240.0,
+    "box": [
+     149.91,
+     -15.88,
+     240.83,
+     86.32
+    ]
+   },
+   {
+    "block": "passage01_04",
+    "room": "FLAG_DH_PASS",
+    "team": "neutral",
+    "fog": "#2c2306",
+    "ambient": "#3b391c",
+    "fogFarU": 218.4,
+    "box": [
+     85.78,
+     -58.16,
+     100.11,
+     -15.0
+    ]
+   },
+   {
+    "block": "passage01_06",
+    "room": "FLAG_DH_PASS",
+    "team": "neutral",
+    "fog": "#2c2306",
+    "ambient": "#565329",
+    "fogFarU": 218.4,
+    "box": [
+     187.76,
+     -58.1,
+     202.1,
+     -15.0
+    ]
+   },
+   {
+    "block": "passage01_05",
+    "room": "FLAG_DH_PASS",
+    "team": "neutral",
+    "fog": "#2c2306",
+    "ambient": "#373419",
+    "fogFarU": 218.4,
+    "box": [
+     98.95,
+     -58.24,
+     188.95,
+     -43.84
+    ]
+   },
+   {
+    "block": "passage01_03",
+    "room": "FLAG_DH_BLUE_PASS",
+    "team": "blue",
+    "fog": "#114d88",
+    "ambient": "#303b3b",
+    "fogFarU": 150.0,
+    "box": [
+     16.84,
+     22.23,
+     47.95,
+     37.16
+    ]
+   },
+   {
+    "block": "passage01_02",
+    "room": "FLAG_DH_BLUE_PASS",
+    "team": "blue",
+    "fog": "#114d88",
+    "ambient": "#313c3c",
+    "fogFarU": 150.0,
+    "box": [
+     16.82,
+     6.0,
+     31.1,
+     24.0
+    ]
+   },
+   {
+    "block": "passage01_07",
+    "room": "FLAG_DH_RED_PASS",
+    "team": "red",
+    "fog": "#882516",
+    "ambient": "#342f28",
+    "fogFarU": 150.0,
+    "box": [
+     239.95,
+     22.84,
+     271.05,
+     37.16
+    ]
+   },
+   {
+    "block": "passage01_08",
+    "room": "FLAG_DH_RED_PASS",
+    "team": "red",
+    "fog": "#882516",
+    "ambient": "#342f28",
+    "fogFarU": 150.0,
+    "box": [
+     256.81,
+     6.0,
+     271.09,
+     24.0
+    ]
+   },
+   {
+    "block": "passage01_09",
+    "room": "FLAG_DH_RED_PASS",
+    "team": "red",
+    "fog": "#882516",
+    "ambient": "#342f28",
+    "fogFarU": 150.0,
+    "box": [
+     256.84,
+     -7.13,
+     287.95,
+     7.1
+    ]
+   },
+   {
+    "block": "revival_01",
+    "room": "FLAG_DH_BLUE_REV_ROOM",
+    "team": "blue",
+    "fog": "#114d88",
+    "ambient": "#303b3b",
+    "fogFarU": 150.0,
+    "box": [
+     -61.53,
+     -30.04,
+     0.22,
+     30.9
+    ]
+   },
+   {
+    "block": "revival_02",
+    "room": "FLAG_DH_RED_REV_ROOM",
+    "team": "red",
+    "fog": "#882516",
+    "ambient": "#342f28",
+    "fogFarU": 150.0,
+    "box": [
+     287.67,
+     -30.98,
+     349.42,
+     29.96
+    ]
+   },
+   {
+    "block": "passage01_01",
+    "room": "FLAG_DH_BLUE_PASS",
+    "team": "blue",
+    "fog": "#114d88",
+    "ambient": "#303b3b",
+    "fogFarU": 150.0,
+    "box": [
+     -0.05,
+     -7.15,
+     31.1,
+     7.1
+    ]
+   }
+  ],
+  "links": {
+   "revival_01": [
+    "passage01_01"
+   ],
+   "passage01_01": [
+    "revival_01",
+    "passage01_02"
+   ],
+   "passage01_02": [
+    "passage01_01",
+    "passage01_03"
+   ],
+   "passage01_03": [
+    "passage01_02",
+    "room102"
+   ],
+   "room102": [
+    "passage01_03",
+    "passage01_04"
+   ],
+   "passage01_04": [
+    "room102",
+    "passage01_05"
+   ],
+   "passage01_05": [
+    "passage01_04",
+    "passage01_06"
+   ],
+   "passage01_06": [
+    "passage01_05",
+    "room103"
+   ],
+   "room103": [
+    "passage01_06",
+    "passage01_07"
+   ],
+   "passage01_07": [
+    "room103",
+    "passage01_08"
+   ],
+   "passage01_08": [
+    "passage01_07",
+    "passage01_09"
+   ],
+   "passage01_09": [
+    "passage01_08",
+    "revival_02"
+   ],
+   "revival_02": [
+    "passage01_09"
+   ]
+  },
+  "$links": "the dof portals as a chain (revival - passages - flag room - centre - flag room - passages - revival): a block draws itself + these (event_arena p_sook, like the Zealot p117)",
+  "env": {
+   "fogBeginU": 90.0,
+   "sunEnergy": 0.45,
+   "ambientEnergy": 1.15,
+   "hideTerrain": true,
+   "hideSky": true,
+   "ambientBase": "#a08c6a",
+   "teamTint": 0.22,
+   "fogWarm": "#211c15",
+   "fogMix": 0.65,
+   "ambientRaw": false,
+   "lift": 0.0,
+   "lmGain": 2.0,
+   "fogCurve": 1.2,
+   "$lift": "So-Ok shells: lm + k(1 - lm) on the lightmap, bodies ambient + k(1 - ambient); 0 = the original; lmGain = the original lightmap stage MODULATE2X (gamma space); fogCurve = Godot depth-fog curve fitted to the original EXP 2^-(density x zRaw)^2 (end where it reaches 0.9)"
+  },
+  "zones": [
+   "sook_ctf",
+   "ctf_arena",
+   "survival_colosseum",
+   "battle_arena_random",
+   "arena_score_8"
+  ]
+ },
+ "flagWave": {
+  "enabled": true,
+  "material": "event_flag_070919",
+  "models": [
+   "flap_flagpole_blue",
+   "flap_flagpole_red",
+   "flap_flagpole_white",
+   "flag"
+  ],
+  "ampNative": 1.2,
+  "waveLen": 6.0,
+  "speed": 3.2,
+  "x0": 1.0,
+  "x1": 13.6
+ },
+ "carry": {
+  "model": "res://assets/event/sook/models/getflag.glb",
+  "bone": "Bip01 Spine",
+  "offset": [
+   0.0,
+   0.0,
+   1.5
+  ],
+  "rotDeg": [
+   0.0,
+   0.0,
+   -90.0
+  ]
+ },
+ "idleFix": {
+  "event_kisaeng1": "event_kisaeng1"
+ }
+}

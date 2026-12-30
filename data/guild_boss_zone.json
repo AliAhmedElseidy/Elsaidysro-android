@@ -1,0 +1,20 @@
+{
+ "$source": "2026-11-14 VSRO GUILD_BOSS staged package (dungeon/asiam/r2_cv/st_seth.dof, block st_seth, region 32783): the Seth temple room for the Guild Unique Boss",
+ "zone": "guild_boss_room",
+ "rooms": [
+  {
+   "block": "st_seth",
+   "x": 0.0,
+   "z": 0.0
+  }
+ ],
+ "links": {},
+ "music": "",
+ "env": {
+  "lift": 0.0,
+  "gain": 2.0,
+  "$lift": "the original dungeon light (fog #3e2a20 / ambient #1e1e1e, proven order)",
+  "farU": 420.0,
+  "$farU": "the whole room (walkable 191 x 216 u, box ~405 u) inside the far plane"
+ }
+}

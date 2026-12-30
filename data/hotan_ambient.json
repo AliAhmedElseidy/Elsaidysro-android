@@ -1,0 +1,5460 @@
+{
+"version": 1,
+"$source": "clean vSRO 1.188: map/*.o2 + object.ifo + .bsr ModPalette particle records",
+"zone": "hotan",
+"frame": "statics.json coordinates (u): Godot position = (x, y, -z), basis = Basis(UP, PI - rotY) like statics.gd; y absolute",
+"attachments": [
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-1017.804,
+-22.939,
+2316.062
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+131,
+100
+],
+"uid": 2049,
+"static": 4121,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 48.157
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-796.821,
+-46.122,
+2458.895
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+132,
+100
+],
+"uid": 25601,
+"static": 4178,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 38.546
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-178.284,
+-24.561,
+2307.374
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+134,
+100
+],
+"uid": 2049,
+"static": 4123,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 34.756
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+13.569,
+-37.896,
+2338.447
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+135,
+100
+],
+"uid": 1,
+"static": 4181,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 37.368
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-30.062,
+-16.849,
+2578.403
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+134,
+100
+],
+"uid": 46082,
+"static": 4184,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 33.007
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2894.825,
+65.249,
+2967.732
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+102
+],
+"uid": 8193,
+"static": 4265,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 6.209
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2906.26,
+65.249,
+2974.409
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+102
+],
+"uid": 8193,
+"static": 4265,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 6.237
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2877.726,
+65.249,
+2964.075
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+102
+],
+"uid": 8193,
+"static": 4265,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 6.209
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-1332.621,
+-30.396,
+2687.27
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+130,
+101
+],
+"uid": 10241,
+"static": 4278,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 39.656
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4056.238,
+33.29,
+3165.03
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 4344,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -64.596
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4044.803,
+33.29,
+3158.353
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 4344,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -112.208
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4073.337,
+33.29,
+3168.687
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 4344,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 2.908
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-2713.26,
+57.292,
+2905.804
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+125,
+102
+],
+"uid": 3076,
+"static": 4364,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.229
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4103.786,
+97.156,
+4032.348
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 4682,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 12.754
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4091.448,
+97.156,
+4027.542
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 4682,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -93.406
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4121.247,
+97.156,
+4033.285
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 4682,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 7.734
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3905.328,
+324.466,
+-1506.45
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 13.701
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3984.729,
+333.554,
+-1484.791
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 23.981
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3933.477,
+324.466,
+-1526.938
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 17.495
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3960.257,
+313.319,
+-1547.585
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.027
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3983.382,
+333.554,
+-1495.283
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 24.05
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3962.591,
+318.264,
+-1536.944
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 11.092
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3966.187,
+318.264,
+-1554.815
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 10.902
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3957.63,
+318.287,
+-1568.882
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 11.555
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3923.016,
+318.287,
+-1596.911
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.668
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3907.425,
+317.849,
+-1604.319
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.553
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3872.446,
+313.319,
+-1554.432
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.015
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3886.967,
+313.319,
+-1534.408
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.876
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3929.128,
+313.319,
+-1589.967
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+86
+],
+"uid": 34818,
+"static": 108,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.497
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1154.781,
+-37.197,
+-733.223
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21506,
+"static": 4703,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 3.118
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1142.41,
+-37.195,
+-724.266
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21506,
+"static": 4703,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 3.115
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1117.313,
+82.759,
+-765.308
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21506,
+"static": 4703,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 4.086
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1125.526,
+82.76,
+-771.316
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21506,
+"static": 4703,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 2.391
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1142.494,
+-40.791,
+-722.114
+],
+"rotY": 1.9348,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21507,
+"static": 4704,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.481
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1128.213,
+-40.789,
+-716.7
+],
+"rotY": 1.9348,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21507,
+"static": 4704,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.508
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1114.709,
+79.165,
+-762.873
+],
+"rotY": 1.9348,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21507,
+"static": 4704,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 2.09
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1124.206,
+79.165,
+-766.527
+],
+"rotY": 1.9348,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 21507,
+"static": 4704,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 0.767
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1106.937,
+-40.257,
+-707.272
+],
+"rotY": 2.2967,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20482,
+"static": 4705,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -41.3
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1095.497,
+-40.255,
+-697.152
+],
+"rotY": 2.2967,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20482,
+"static": 4705,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 0.937
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1066.52,
+79.699,
+-735.553
+],
+"rotY": 2.2967,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20482,
+"static": 4705,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 3.705
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1074.108,
+79.7,
+-742.333
+],
+"rotY": 2.2967,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20482,
+"static": 4705,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -2.7
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1082.357,
+-41.87,
+-688.101
+],
+"rotY": 2.0081,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20481,
+"static": 4706,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.194
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1068.51,
+-41.868,
+-681.656
+],
+"rotY": 2.0081,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20481,
+"static": 4706,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -10.143
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1051.662,
+78.087,
+-726.716
+],
+"rotY": 2.0081,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20481,
+"static": 4706,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 3.789
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1060.865,
+78.087,
+-731.055
+],
+"rotY": 2.0081,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 20481,
+"static": 4706,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 2.914
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1051.712,
+-46.205,
+-676.287
+],
+"rotY": 1.5964,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27651,
+"static": 4707,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -42.996
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1036.443,
+-46.203,
+-675.921
+],
+"rotY": 1.5964,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27651,
+"static": 4707,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -9.539
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1039.034,
+73.752,
+-723.958
+],
+"rotY": 1.5964,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27651,
+"static": 4707,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -13.743
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1049.205,
+73.752,
+-724.252
+],
+"rotY": 1.5964,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27651,
+"static": 4707,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 0.552
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+948.626,
+-42.5,
+-653.407
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 25601,
+"static": 4708,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -4.544
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+933.537,
+-42.498,
+-651.042
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 25601,
+"static": 4708,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -2.507
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+929.807,
+77.457,
+-699.004
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 25601,
+"static": 4708,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.035
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+939.852,
+77.457,
+-700.63
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 25601,
+"static": 4708,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 0.093
+},
+{
+"efp": "map/pajang-b.efp",
+"fx": "effects/map/pajang-b.json",
+"pos": [
+1030.793,
+-34.926,
+-673.309
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27649,
+"static": 4709,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": 5.564
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1030.784,
+-39.867,
+-673.382
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27649,
+"static": 4709,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": 0.623
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+1023.013,
+18.337,
+-697.121
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+138,
+89
+],
+"uid": 27649,
+"static": 4709,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": -40.059
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1205.257,
+-44.547,
+-758.657
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+139,
+89
+],
+"uid": 8194,
+"static": 4710,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -2.087
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1190.168,
+-44.545,
+-756.293
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+139,
+89
+],
+"uid": 8194,
+"static": 4710,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -2.1
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1186.437,
+75.409,
+-804.255
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+139,
+89
+],
+"uid": 8194,
+"static": 4710,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.481
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+1196.482,
+75.409,
+-805.88
+],
+"rotY": 1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+139,
+89
+],
+"uid": 8194,
+"static": 4710,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 1.221
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1699.515,
+-65.786,
+-656.712
+],
+"rotY": 0.1571,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+140,
+89
+],
+"uid": 37889,
+"static": 4711,
+"modelKey": "prop_cj_waterfall01",
+"heightAboveGround": -23.066
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+1724.177,
+-7.582,
+-660.674
+],
+"rotY": 0.1571,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+140,
+89
+],
+"uid": 37889,
+"static": 4711,
+"modelKey": "prop_cj_waterfall01",
+"heightAboveGround": 7.364
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+1701.691,
+-66.14,
+-646.56
+],
+"rotY": 0.1571,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+140,
+89
+],
+"uid": 37891,
+"static": 4712,
+"modelKey": "prop_cj_waterfall01",
+"heightAboveGround": -23.427
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+1726.354,
+-7.936,
+-650.522
+],
+"rotY": 0.1571,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"region": [
+140,
+89
+],
+"uid": 37891,
+"static": 4712,
+"modelKey": "prop_cj_waterfall01",
+"heightAboveGround": 5.156
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+181.583,
+28.121,
+-399.67
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 27.545
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+160.177,
+28.304,
+-399.807
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 30.208
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.656,
+18.981,
+-360.326
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.981
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.072,
+18.962,
+-360.324
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.962
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.075,
+18.944,
+-317.917
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.801
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.63,
+18.801,
+-317.884
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.081
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.66,
+18.793,
+-274.633
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 106.513
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.094,
+18.944,
+-274.633
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 107.327
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.647,
+18.773,
+-238.453
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 17.111
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.035,
+18.945,
+-238.362
+],
+"rotY": -1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+135,
+90
+],
+"uid": 44034,
+"static": 702,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 55.793
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1724.57,
+-2.807,
+-442.297
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+90
+],
+"uid": 21506,
+"static": 1023,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 9.019
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1707.476,
+-0.451,
+-457.356
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+90
+],
+"uid": 21506,
+"static": 1023,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 9.108
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1707.424,
+-0.35,
+-468.007
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+90
+],
+"uid": 21506,
+"static": 1023,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 8.845
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1683.346,
+6.65,
+-480.817
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+90
+],
+"uid": 21506,
+"static": 1023,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 12.96
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+-138.855,
+76.416,
+198.333
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c3_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11266,
+"static": 1149,
+"modelKey": "wall_oas_hot_c3_castle",
+"heightAboveGround": 165.626
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+-138.841,
+76.38,
+-64.117
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c3_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11266,
+"static": 1149,
+"modelKey": "wall_oas_hot_c3_castle",
+"heightAboveGround": 165.851
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+47.298,
+76.418,
+-249.879
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c3_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11266,
+"static": 1149,
+"modelKey": "wall_oas_hot_c3_castle",
+"heightAboveGround": 166.048
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+46.2,
+76.511,
+384.082
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c3_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11266,
+"static": 1149,
+"modelKey": "wall_oas_hot_c3_castle",
+"heightAboveGround": 160.681
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+96.545,
+131.399,
+248.054
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.487
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+242.87,
+131.434,
+248.055
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.53
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+345.931,
+132.014,
+144.82
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 117.123
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+-6.441,
+132.039,
+144.847
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 117.119
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+-6.618,
+131.379,
+-1.264
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.459
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+345.973,
+131.279,
+-1.333
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.269
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+96.41,
+130.929,
+-104.566
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.009
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+242.877,
+130.924,
+-104.329
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c1_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11267,
+"static": 1154,
+"modelKey": "wall_oas_hot_c1_castle",
+"heightAboveGround": 116.004
+},
+{
+"efp": "map/cj_pal_lamp_orange02_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange02_b.json",
+"pos": [
+308.945,
+77.594,
+-249.014
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c2_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11268,
+"static": 1163,
+"modelKey": "wall_oas_hot_c2_castle",
+"heightAboveGround": 153.444
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+494.393,
+76.799,
+-63.298
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c2_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11268,
+"static": 1163,
+"modelKey": "wall_oas_hot_c2_castle",
+"heightAboveGround": 153.559
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+494.133,
+76.067,
+199.034
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c2_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11268,
+"static": 1163,
+"modelKey": "wall_oas_hot_c2_castle",
+"heightAboveGround": 159.273
+},
+{
+"efp": "map/cj_pal_lamp_orange_b.efp",
+"fx": "effects/map/cj_pal_lamp_orange_b.json",
+"pos": [
+308.319,
+76.417,
+383.915
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_c2_castle.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11268,
+"static": 1163,
+"modelKey": "wall_oas_hot_c2_castle",
+"heightAboveGround": 134.705
+},
+{
+"efp": "map/w_cd_potal_blue_g.efp",
+"fx": "effects/map/w_cd_potal_blue_g.json",
+"pos": [
+109.085,
+53.566,
+-7.607
+],
+"rotY": 3.0454,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_accessory.bsr",
+"part": null,
+"region": [
+135,
+91
+],
+"uid": 43017,
+"static": 1192,
+"modelKey": "bld_oas_hot_accessory",
+"heightAboveGround": 16.996
+},
+{
+"efp": "map/w_cd_potal_blue_g.efp",
+"fx": "effects/map/w_cd_potal_blue_g.json",
+"pos": [
+131.988,
+53.897,
+-26.686
+],
+"rotY": 3.0454,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_accessory.bsr",
+"part": null,
+"region": [
+135,
+91
+],
+"uid": 43017,
+"static": 1192,
+"modelKey": "bld_oas_hot_accessory",
+"heightAboveGround": 17.327
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+1418.635,
+-1.742,
+-171.949
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/oasis/karakorm/oas_kara_fire.bsr",
+"part": null,
+"region": [
+139,
+91
+],
+"uid": 21511,
+"static": 1490,
+"modelKey": "prop_oas_kara_fire",
+"heightAboveGround": 0.068
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+1502.502,
+-1.761,
+-158.015
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/oasis/karakorm/oas_kara_fire.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 17409,
+"static": 1550,
+"modelKey": "prop_oas_kara_fire",
+"heightAboveGround": 0.067
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+1491.675,
+-2.544,
+-106.657
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/oasis/karakorm/oas_kara_fire.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 25602,
+"static": 1561,
+"modelKey": "prop_oas_kara_fire",
+"heightAboveGround": 0.067
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1658.586,
+-1.15,
+-68.119
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 35844,
+"static": 1567,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 8.103
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1641.493,
+1.207,
+-83.178
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 35844,
+"static": 1567,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 8.378
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1641.44,
+1.308,
+-93.829
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 35844,
+"static": 1567,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 8.751
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+1617.362,
+8.308,
+-106.639
+],
+"rotY": 1.5708,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+140,
+91
+],
+"uid": 35844,
+"static": 1567,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 12.938
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-292.18,
+28.387,
+61.049
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 26.349
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-292.272,
+28.57,
+82.455
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 26.309
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-252.79,
+19.246,
+82.893
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 42.562
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-252.835,
+19.227,
+60.477
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 42.317
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-210.428,
+19.21,
+60.385
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 106.757
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-210.348,
+19.067,
+82.83
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 107.366
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-167.097,
+19.058,
+82.708
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 106.554
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-167.144,
+19.209,
+60.275
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 105.417
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-130.917,
+19.038,
+82.645
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 51.767
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+-130.873,
+19.211,
+60.258
+],
+"rotY": 0.0021,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+134,
+92
+],
+"uid": 9217,
+"static": 1690,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 17.181
+},
+{
+"efp": "map/w_cd_potal_blue.efp",
+"fx": "effects/map/w_cd_potal_blue.json",
+"pos": [
+169.54,
+40.34,
+73.173
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_portal.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11265,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 4.5
+},
+{
+"efp": "map/w_cd_potal_blue_g.efp",
+"fx": "effects/map/w_cd_potal_blue_g.json",
+"pos": [
+169.54,
+47.147,
+73.221
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_portal.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11265,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 11.294
+},
+{
+"efp": "map/pajang.efp",
+"fx": "effects/map/pajang.json",
+"pos": [
+169.54,
+37.665,
+73.156
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_portal.bsr",
+"part": null,
+"region": [
+135,
+92
+],
+"uid": 11265,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 1.829
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+646.568,
+28.214,
+83.107
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 26.894
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+646.706,
+28.397,
+61.701
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 27.077
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+607.225,
+19.074,
+61.181
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.744
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+607.223,
+19.055,
+83.597
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 107.362
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+564.816,
+19.037,
+83.6
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.707
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+564.782,
+18.894,
+61.155
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 108.564
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+521.532,
+18.886,
+61.186
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 95.786
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+521.531,
+19.037,
+83.62
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 95.93
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+485.352,
+18.866,
+61.173
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 16.886
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+485.261,
+19.038,
+83.561
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b1_bridge.bsr",
+"part": null,
+"region": [
+137,
+92
+],
+"uid": 8194,
+"static": 1869,
+"modelKey": "bld_oas_hot_b1_bridge",
+"heightAboveGround": 17.254
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+440.77,
+17.084,
+221.909
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 35841,
+"static": 1883,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.494
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+458.15,
+17.093,
+204.518
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 35841,
+"static": 1883,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.473
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+477.089,
+17.087,
+185.661
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 35841,
+"static": 1883,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.369
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+423.247,
+17.204,
+239.577
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub02.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 43010,
+"static": 1884,
+"modelKey": "bld_oas_hot_armysub02",
+"heightAboveGround": 15.653
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+404.676,
+17.208,
+258.094
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub02.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 43010,
+"static": 1884,
+"modelKey": "bld_oas_hot_armysub02",
+"heightAboveGround": 15.562
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+386.691,
+17.208,
+276.083
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub02.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 43010,
+"static": 1884,
+"modelKey": "bld_oas_hot_armysub02",
+"heightAboveGround": 15.402
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+367.797,
+17.256,
+294.972
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub02.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 43010,
+"static": 1884,
+"modelKey": "bld_oas_hot_armysub02",
+"heightAboveGround": 15.539
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+350.46,
+17.232,
+312.361
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub02.bsr",
+"part": null,
+"region": [
+136,
+92
+],
+"uid": 43010,
+"static": 1884,
+"modelKey": "bld_oas_hot_armysub02",
+"heightAboveGround": 15.568
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3917.913,
+334.925,
+638.588
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 19.23
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3986.737,
+344.014,
+683.718
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 28.057
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3951.015,
+334.925,
+627.799
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 15.007
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3982.864,
+323.778,
+616.435
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.698
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3988.698,
+344.014,
+673.324
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 28.027
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3981.796,
+328.723,
+627.277
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.551
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3990.738,
+328.723,
+611.391
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.643
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3986.945,
+328.747,
+595.369
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.667
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3962.685,
+328.747,
+558.017
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.778
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3950.145,
+328.309,
+546.154
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 12.349
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3901.464,
+323.778,
+582.793
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 1.96
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3909.089,
+323.778,
+606.325
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 3.601
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-3966.353,
+323.778,
+566.509
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/karakorm/ferry/oas_kk_ferry_00.bsr",
+"part": null,
+"region": [
+121,
+94
+],
+"uid": 9218,
+"static": 2085,
+"modelKey": "bld_oas_kk_ferry_00",
+"heightAboveGround": 7.807
+},
+{
+"efp": "map/pajang-b.efp",
+"fx": "effects/map/pajang-b.json",
+"pos": [
+-3.451,
+-56.349,
+545.88
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+134,
+93
+],
+"uid": 46081,
+"static": 4726,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": -15.179
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+-3.454,
+-61.29,
+545.953
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+134,
+93
+],
+"uid": 46081,
+"static": 4726,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": -20.133
+},
+{
+"efp": "map/pokpomulbangul-m.efp",
+"fx": "effects/map/pokpomulbangul-m.json",
+"pos": [
+0.507,
+-3.086,
+570.616
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/oa_ho_waterfall01.cpd",
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"region": [
+134,
+93
+],
+"uid": 46081,
+"static": 4726,
+"modelKey": "prop_oa_ho_waterfall01",
+"heightAboveGround": 1.804
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+158.686,
+39.229,
+315.683
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 37.187
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+181.18,
+39.216,
+315.528
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 36.927
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+181.623,
+39.206,
+358.757
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 37.486
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.041,
+39.201,
+359.025
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 37.481
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+181.964,
+39.229,
+401.224
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 117.28
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.592,
+39.419,
+401.436
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 119.717
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.361,
+39.319,
+444.41
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 117.589
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+159.942,
+39.324,
+444.615
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 117.453
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+182.808,
+39.193,
+487.694
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 87.575
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+160.302,
+39.194,
+487.895
+],
+"rotY": 0.0097,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/castle/oas_hot_b2_bridge.bsr",
+"part": null,
+"region": [
+135,
+93
+],
+"uid": 11265,
+"static": 2183,
+"modelKey": "bld_oas_hot_b2_bridge",
+"heightAboveGround": 88.009
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+72.314,
+-115.053,
+503.027
+],
+"rotY": -1.3065,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 41986,
+"static": 4727,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -61.129
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+87.063,
+-115.051,
+499.061
+],
+"rotY": -1.3065,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 41986,
+"static": 4727,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -57.871
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+95.904,
+4.903,
+546.349
+],
+"rotY": -1.3065,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 41986,
+"static": 4727,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 17.864
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+86.09,
+4.903,
+549.04
+],
+"rotY": -1.3065,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 41986,
+"static": 4727,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 9.274
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+258.037,
+-116.399,
+496.147
+],
+"rotY": -1.7915,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 46082,
+"static": 4728,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -75.529
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+272.934,
+-116.397,
+499.515
+],
+"rotY": -1.7915,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 46082,
+"static": 4728,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -75.527
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+258.709,
+3.558,
+545.471
+],
+"rotY": -1.7915,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 46082,
+"static": 4728,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 4.858
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+248.773,
+3.558,
+543.276
+],
+"rotY": -1.7915,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+93
+],
+"uid": 46082,
+"static": 4728,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": 4.949
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+298.785,
+17.211,
+363.679
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+93
+],
+"uid": 8194,
+"static": 2206,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.601
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+316.165,
+17.221,
+346.287
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+93
+],
+"uid": 8194,
+"static": 2206,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.641
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+335.104,
+17.215,
+327.431
+],
+"rotY": 0.7854,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/hot_army/oas_hot_armysub03.bsr",
+"part": null,
+"region": [
+136,
+93
+],
+"uid": 8194,
+"static": 2206,
+"modelKey": "bld_oas_hot_armysub03",
+"heightAboveGround": 15.86
+},
+{
+"efp": "map/w_cd_potal_blue_g.efp",
+"fx": "effects/map/w_cd_potal_blue_g.json",
+"pos": [
+5.339,
+38.283,
+697.141
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_tree_stone.bsr",
+"part": null,
+"region": [
+135,
+94
+],
+"uid": 2006728705,
+"static": 2543,
+"modelKey": "bld_oas_hot_tree_stone",
+"heightAboveGround": 39.309
+},
+{
+"efp": "map/w_cd_potal_blue.efp",
+"fx": "effects/map/w_cd_potal_blue.json",
+"pos": [
+5.339,
+38.268,
+697.161
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/oas_hot_tree_stone.bsr",
+"part": null,
+"region": [
+135,
+94
+],
+"uid": 2006728705,
+"static": 2543,
+"modelKey": "bld_oas_hot_tree_stone",
+"heightAboveGround": 39.277
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+88.424,
+-112.973,
+900.813
+],
+"rotY": 1.3978,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+94
+],
+"uid": 41986,
+"static": 4729,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -69.143
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+73.383,
+-112.971,
+898.159
+],
+"rotY": 1.3978,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+94
+],
+"uid": 41986,
+"static": 4729,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -69.25
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+85.4,
+6.984,
+851.577
+],
+"rotY": 1.3978,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+94
+],
+"uid": 41986,
+"static": 4729,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -4.366
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+95.43,
+6.984,
+853.295
+],
+"rotY": 1.3978,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+94
+],
+"uid": 41986,
+"static": 4729,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -3.973
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+276.597,
+-114.276,
+906.323
+],
+"rotY": 1.869,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+95
+],
+"uid": 5122,
+"static": 4730,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -67.576
+},
+{
+"efp": "map/multugu-b.efp",
+"fx": "effects/map/multugu-b.json",
+"pos": [
+261.991,
+-114.274,
+910.786
+],
+"rotY": 1.869,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+95
+],
+"uid": 5122,
+"static": 4730,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -67.646
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+251.552,
+5.68,
+863.825
+],
+"rotY": 1.869,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+95
+],
+"uid": 5122,
+"static": 4730,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -0.743
+},
+{
+"efp": "map/pokpomulbangul.efp",
+"fx": "effects/map/pokpomulbangul.json",
+"pos": [
+261.269,
+5.68,
+860.803
+],
+"rotY": 1.869,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "compound/particle/cj_waterfall02.cpd",
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"region": [
+135,
+95
+],
+"uid": 5122,
+"static": 4730,
+"modelKey": "prop_cj_waterfall02",
+"heightAboveGround": -1.568
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+189.288,
+-31.522,
+1019.2
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+135,
+95
+],
+"uid": 35842,
+"static": 2875,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 10.426
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+174.229,
+-29.165,
+1036.294
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+135,
+95
+],
+"uid": 35842,
+"static": 2875,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 12.146
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+163.578,
+-29.064,
+1036.346
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+135,
+95
+],
+"uid": 35842,
+"static": 2875,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 11.484
+},
+{
+"efp": "map/cj_pal_lamp_light.efp",
+"fx": "effects/map/cj_pal_lamp_light.json",
+"pos": [
+150.768,
+-22.064,
+1060.425
+],
+"rotY": 3.1416,
+"night": true,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/oasis/hotang/small_ferry/oas_hot_simplst_01.bsr",
+"part": null,
+"region": [
+135,
+95
+],
+"uid": 35842,
+"static": 2875,
+"modelKey": "bld_oas_hot_simplst_01",
+"heightAboveGround": 13.576
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+-199.764,
+1.004,
+1162.93
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+134,
+96
+],
+"uid": 1025,
+"static": 3211,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.174
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+-199.781,
+-8.863,
+1162.875
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+134,
+96
+],
+"uid": 1025,
+"static": 3211,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.693
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+55.94,
+11.24,
+1218.021
+],
+"rotY": -0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+135,
+96
+],
+"uid": 9220,
+"static": 3288,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.303
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+55.957,
+1.373,
+1218.077
+],
+"rotY": -0.0,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+135,
+96
+],
+"uid": 9220,
+"static": 3288,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.564
+},
+{
+"efp": "map/guild/gate_potal.efp",
+"fx": "effects/map/guild/gate_potal.json",
+"pos": [
+273.363,
+10.925,
+1280.032
+],
+"rotY": 2.6482,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+135,
+96
+],
+"uid": 21511,
+"static": 3311,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": 6.283
+},
+{
+"efp": "map/guild/waterup_blue_small_01.efp",
+"fx": "effects/map/guild/waterup_blue_small_01.json",
+"pos": [
+273.374,
+1.058,
+1279.975
+],
+"rotY": 2.6482,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/guild/gate_4/fort_gate.bsr",
+"part": null,
+"region": [
+135,
+96
+],
+"uid": 21511,
+"static": 3311,
+"modelKey": "prop_fort_gate",
+"heightAboveGround": -3.581
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2884.392,
+45.374,
+2060.353
+],
+"rotY": 1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 8193,
+"static": 3806,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 2.844
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2897.612,
+45.374,
+2061.111
+],
+"rotY": 1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 8193,
+"static": 3806,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 2.844
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-2867.497,
+45.374,
+2064.857
+],
+"rotY": 1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 8193,
+"static": 3806,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 4.543
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-2803.713,
+34.067,
+2138.28
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 17414,
+"static": 4006,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.273
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-2675.65,
+11.684,
+2117.062
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 20481,
+"static": 4009,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.254
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-2760.358,
+27.328,
+2172.43
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+125,
+99
+],
+"uid": 26632,
+"static": 4020,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.189
+},
+{
+"efp": "map/ruin_takla_adimmu.efp",
+"fx": "effects/map/ruin_takla_adimmu.json",
+"pos": [
+-1271.867,
+-30.363,
+2196.401
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/nature/ruins/taklamakan des/edimmu/ruin_takla_edimmu1_1.bsr",
+"part": null,
+"region": [
+130,
+99
+],
+"uid": 27650,
+"static": 4120,
+"modelKey": "env_ruin_takla_edimmu1_1",
+"heightAboveGround": 39.683
+}
+],
+"statics_add": [],
+"uv_scroll": {
+"prop_cj_waterfall01": [
+{
+"part": "res/nature/particle/oa_ho_waterfall01_01-1.bsr",
+"vPerSecond": -1.909999966621399,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.909999966621399,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_01"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_02.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_02"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_03.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_03"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_04.bsr",
+"vPerSecond": -1.1100000143051147,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.1100000143051147,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_04"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_05.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_05"
+}
+],
+"prop_cj_waterfall02": [
+{
+"part": "res/nature/particle/cj_waterfall02_01.bsr",
+"vPerSecond": -1.909999966621399,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.909999966621399,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_01"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_02.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_02"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_03.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_03"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_04.bsr",
+"vPerSecond": -1.1100000143051147,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.1100000143051147,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_04"
+},
+{
+"part": "res/nature/particle/cj_waterfall02_05.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "cj_waterfall02_05"
+}
+],
+"prop_oa_ho_waterfall01": [
+{
+"part": "res/nature/particle/oa_ho_waterfall01_01.bsr",
+"vPerSecond": -1.909999966621399,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.909999966621399,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_01"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_02.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_02"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_03.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_03"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_04.bsr",
+"vPerSecond": -1.1100000143051147,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.1100000143051147,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_04"
+},
+{
+"part": "res/nature/particle/oa_ho_waterfall01_05.bsr",
+"vPerSecond": -1.0,
+"record0x10000": [
+0.0,
+1.401298464324817e-45,
+1.401298464324817e-44,
+1.401298464324817e-45,
+1.401298464324817e-45,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+-1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"diffuseKeys": [
+[
+0.0,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+],
+[
+1.401298464324817e-42,
+0.5799999833106995,
+0.5799999833106995,
+0.5799999833106995,
+1.0
+]
+],
+"glbMesh": "oa_ho_waterfall01_05"
+}
+]
+},
+"uv_scroll_$status": "record 0x10000 float 14 read as V scroll speed; unit (UV/s) and sign NOT proven (see JANGAN_WORLD_FX README)",
+"night_$status": "nocturne byte of the particle record; switching rule NOT proven (JANGAN_WORLD_FX C_daynight day_night.json nightRule)",
+"assets": {
+"effects": {
+"map/cj_pal_lamp_light.efp": "client",
+"map/cj_pal_lamp_orange.efp": "client",
+"map/cj_pal_lamp_orange02_b.efp": "NEW",
+"map/cj_pal_lamp_orange_b.efp": "client",
+"map/frame2.efp": "client",
+"map/frame6.efp": "client",
+"map/guild/gate_potal.efp": "client",
+"map/guild/waterup_blue_small_01.efp": "client",
+"map/multugu-b.efp": "client",
+"map/pajang-b.efp": "NEW",
+"map/pajang.efp": "client",
+"map/pokpomulbangul-m.efp": "client",
+"map/pokpomulbangul.efp": "client",
+"map/ruin_takla_adimmu.efp": "client",
+"map/w_cd_potal_blue.efp": "client",
+"map/w_cd_potal_blue_g.efp": "client"
+},
+"textures": {
+"00illusion_basic.png": "client",
+"pasang.png": "client"
+},
+"fxMeshes": {
+"levelup03.glb": "client"
+},
+"staticGlbs": {}
+},
+"statics_add_$hotan": "statics_add entries already present in the HOTAN_FULL statics.json (staging p19x) carry inHotanFull = true: skip them if HOTAN_FULL is installed"
+}

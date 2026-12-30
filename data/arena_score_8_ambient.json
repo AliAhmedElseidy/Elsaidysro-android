@@ -1,0 +1,1271 @@
+{
+ "version": 1,
+ "$source": "clean vSRO 1.188: map/115-116/214.o2 + object.ifo + .bsr ModPalette particle records (same as WFX build_town.py); records with enabled 0 skipped",
+ "zone": "arena_score_8",
+ "frame": "statics.json coordinates (u): Godot position = (x, y, -z), basis = Basis(UP, PI - rotY) like statics.gd; y absolute",
+ "attachments": [
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22785.338,
+    37.934,
+    6667.487
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 2
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22824.878,
+    38.122,
+    6667.219
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 1025
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22863.356,
+    37.711,
+    6667.46
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 2049
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22785.028,
+    37.954,
+    6723.614
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 16385
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22823.826,
+    37.927,
+    6723.669
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 17409
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22863.057,
+    37.921,
+    6723.663
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 18433
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    23019.661,
+    68.105,
+    6742.035
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 21505
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22986.529,
+    68.105,
+    6742.035
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 21505
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    23031.213,
+    67.739,
+    6785.357
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 29699
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    23031.213,
+    67.739,
+    6752.226
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 29699
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    23023.142,
+    21.696,
+    6749.567
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 21507
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    23019.21,
+    67.677,
+    6796.177
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 29698
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22986.079,
+    67.677,
+    6796.177
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door01.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 29698
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    23023.149,
+    21.703,
+    6789.879
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    115
+   ],
+   "uid": 29697
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22893.182,
+    80.475,
+    7084.404
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_08.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 831268866
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22847.89,
+    80.499,
+    7084.429
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_08.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 831268866
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22870.977,
+    80.493,
+    7084.421
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_08.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 831268866
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22834.175,
+    63.237,
+    6939.571
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1025
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22834.044,
+    63.237,
+    6916.337
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1025
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22906.258,
+    63.44,
+    6939.364
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3073
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22906.127,
+    63.44,
+    6916.13
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3073
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22800.957,
+    63.31,
+    6948.725
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1026
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22824.191,
+    63.31,
+    6948.594
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1026
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22800.134,
+    28.105,
+    6942.494
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1030
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22835.226,
+    46.383,
+    6964.947
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 9217
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22804.236,
+    27.687,
+    6955.008
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1028
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22822.534,
+    27.734,
+    6955.11
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1029
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22840.286,
+    27.78,
+    6918.463
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1027
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22840.437,
+    27.656,
+    6936.281
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1031
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22824.692,
+    28.239,
+    6942.653
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1032
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22827.529,
+    28.048,
+    6915.255
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 1034
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22870.211,
+    46.408,
+    6929.239
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 2050
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22915.701,
+    63.278,
+    6948.88
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3077
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22938.936,
+    63.278,
+    6948.749
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3077
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22904.825,
+    46.392,
+    6965.438
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 11266
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22918.676,
+    27.696,
+    6955.328
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3075
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22936.907,
+    27.675,
+    6955.485
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3076
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22899.999,
+    27.783,
+    6919.123
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3074
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22900.064,
+    27.715,
+    6937.276
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3079
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22914.6,
+    28.118,
+    6942.506
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3078
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22939.305,
+    28.108,
+    6942.452
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3080
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22912.534,
+    28.029,
+    6914.346
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 3082
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22837.404,
+    64.501,
+    7021.494
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17410
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22837.273,
+    64.501,
+    6998.259
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17410
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22842.475,
+    35.231,
+    6994.53
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 9219
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22824.934,
+    27.723,
+    7001.134
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 9220
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22902.711,
+    64.16,
+    7021.455
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19457
+  },
+  {
+   "efp": "dun/yellow_green_flame.efp",
+   "fx": "effects/dun/yellow_green_flame.json",
+   "pos": [
+    22902.58,
+    64.16,
+    6998.221
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_door02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19457
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22898.832,
+    35.348,
+    6994.716
+   ],
+   "rotY": 1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 11267
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22915.629,
+    28.006,
+    7000.373
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 11268
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22807.247,
+    42.884,
+    7044.639
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17414
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22835.584,
+    42.947,
+    7045.414
+   ],
+   "rotY": -3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17411
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22824.843,
+    27.758,
+    7019.351
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17413
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22841.774,
+    35.225,
+    7023.59
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 17415
+  },
+  {
+   "efp": "dun/red_orange_flame_sb_s.efp",
+   "fx": "effects/dun/red_orange_flame_sb_s.json",
+   "pos": [
+    22935.257,
+    41.364,
+    7043.648
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue02.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19462
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22904.665,
+    42.971,
+    7046.225
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19458
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22897.814,
+    35.351,
+    7023.668
+   ],
+   "rotY": -1.5708,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19459
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22915.629,
+    27.736,
+    7018.375
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 19460
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22835.382,
+    42.794,
+    7085.566
+   ],
+   "rotY": 3.1416,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 25601
+  },
+  {
+   "efp": "dun/red_orange_flame.efp",
+   "fx": "effects/dun/red_orange_flame.json",
+   "pos": [
+    22904.758,
+    42.906,
+    7086.065
+   ],
+   "rotY": -0.0,
+   "night": false,
+   "birthMs": 0,
+   "rotation": null,
+   "bone": null,
+   "object": "res/dun/war/score_war/mayan_statue.bsr",
+   "part": null,
+   "region": [
+    214,
+    116
+   ],
+   "uid": 27650
+  }
+ ],
+ "statics_add": [],
+ "uv_scroll": {},
+ "night_$status": "nocturne byte of the particle record; switching rule NOT proven"
+}

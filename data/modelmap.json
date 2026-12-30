@@ -1,0 +1,1772 @@
+{
+ "$kaynak": "istemci paketi: r6 tablosu (+ yayilimlar)",
+ "$not": "modelKey -> assets/models/<file>.glb. Naif \"mob_ kirp\" kurali YANLIS. | n6(anahtar,dosya,yukseklik) CAGRILARI da tabloyu dolduruyor - sadece nesne degismezi taramak YETMEZ, NPC kayitlari bu yolla giriyor.",
+ "models": {
+"mob_ev_bear": {"file": "mob_ev_bear", "scale": 0.15, "height": 1.95},
+"MOB_EV_BEAR_25": {"file": "mob_ev_bear", "scale": 0.15, "height": 1.95},
+"mob_ev_bear_25": {"file": "mob_ev_bear", "scale": 0.15, "height": 1.95},
+"mob_ev_bear_25": {"file": "mob_ev_bear", "scale": 0.15, "height": 1.95},
+"mob_ev_fox": {"file": "mob_ev_fox", "scale": 0.3, "height": 2.1},
+"MOB_EV_FOX_45": {"file": "mob_ev_fox", "scale": 0.3, "height": 2.1},
+"mob_ev_fox_45": {"file": "mob_ev_fox", "scale": 0.3, "height": 2.1},
+"mob_ev_fox_45": {"file": "mob_ev_fox", "scale": 0.3, "height": 2.1},
+"mob_ev_raven": {"file": "mob_ev_raven", "scale": 0.3, "height": 0.91},
+"MOB_EV_RAVEN_60": {"file": "mob_ev_raven", "scale": 0.3, "height": 0.91},
+"mob_ev_raven_60": {"file": "mob_ev_raven", "scale": 0.3, "height": 0.91},
+"mob_ev_raven_60": {"file": "mob_ev_raven", "scale": 0.3, "height": 0.91},
+"mob_ev_penguin": {"file": "mob_ev_penguin", "scale": 0.225, "height": 2.8},
+"MOB_EV_PENGUIN_75": {"file": "mob_ev_penguin", "scale": 0.225, "height": 2.8},
+"mob_ev_penguin_75": {"file": "mob_ev_penguin", "scale": 0.225, "height": 2.8},
+"mob_ev_penguin_75": {"file": "mob_ev_penguin", "scale": 0.225, "height": 2.8},
+"mob_ev_kangaroo": {"file": "mob_ev_kangaroo", "scale": 0.225, "height": 4.75},
+"MOB_EV_KANGAROO_85": {"file": "mob_ev_kangaroo", "scale": 0.225, "height": 4.75},
+"mob_ev_kangaroo_85": {"file": "mob_ev_kangaroo", "scale": 0.225, "height": 4.75},
+"mob_ev_kangaroo_85": {"file": "mob_ev_kangaroo", "scale": 0.225, "height": 4.75},
+"mob_ev_jinn": {"file": "mob_ev_jinn", "scale": 0.15, "height": 4.49},
+"MOB_EV_JINN_95": {"file": "mob_ev_jinn", "scale": 0.15, "height": 4.49},
+"mob_ev_jinn_95": {"file": "mob_ev_jinn", "scale": 0.15, "height": 4.49},
+"mob_ev_jinn_95": {"file": "mob_ev_jinn", "scale": 0.15, "height": 4.49},
+"pet_panda": {"file": "pets/pet_panda_yellow", "scale": 0.09, "height": 0.94},
+"pet_mummy": {"file": "pets/pet_mummy", "scale": 0.06, "height": 0.9},
+"pet_nimble": {"file": "pets/pet_nimble_feet_white", "scale": 0.135, "height": 0.95},
+"pet_scorpion": {"file": "pets/pet_scorpion", "scale": 0.0078, "height": 1.33},
+"pet_aries_black_cat": {"file": "pets/pet_cat", "scale": 0.10012, "height": 2.64},
+"pet_aries_mountain_dog": {"file": "pets/pet_dog", "scale": 0.10473, "height": 3.31},
+"pet_aries_fire_bird": {"file": "pets/pet_bird", "scale": 0.06023, "height": 1.64},
+"pet_aries_blood_dinosaur": {"file": "pets/pet_dinosaur", "scale": 0.07477, "height": 2.4},
+"pet_aries_red_dragon": {"file": "pets/pet_dragon", "scale": 0.02757, "height": 1.07},
+"pet_aries_dark_bear": {"file": "pets/pet_bear", "scale": 0.10577, "height": 2.6},
+"pet_aries_yellow_ostrich": {"file": "pets/pet_ostrich", "scale": 0.04033, "height": 3.73},
+"pet_aries_night_fang": {"file": "pets/pet_jaguar", "scale": 0.04981, "height": 1.73},
+"pet_aries_gold_horn": {"file": "pets/pet_lion", "scale": 0.05545, "height": 1.28},
+"pet_aries_neon_tail": {"file": "pets/pet_fox", "scale": 0.07509, "height": 1.81},
+"pet_aries_dark_griffin": {"file": "pets/pet_darkgriffin", "scale": 0.05528, "height": 1.63},
+"pet_aries_king_kong": {"file": "pets/pet_silverback", "scale": 0.08419, "height": 3.41},
+"pet_aries_wild_crocodile": {"file": "pets/pet_klox", "scale": 0.07634, "height": 1.88},
+"pet_aries_dragon_jax": {"file": "pets/pet_djax", "scale": 0.06483, "height": 2.05},
+"cos_p_vortex_panda_yellow": {"file": "pets/pet_panda_yellow", "scale": 0.09, "height": 0.94},
+"COS_P_VORTEX_PANDA_YELLOW": {"file": "pets/pet_panda_yellow", "scale": 0.09, "height": 0.94},
+"cos_p_vortex_mummy": {"file": "pets/pet_mummy", "scale": 0.06, "height": 0.9},
+"COS_P_VORTEX_MUMMY": {"file": "pets/pet_mummy", "scale": 0.06, "height": 0.9},
+"cos_p_vortex_nimble_feet_white": {"file": "pets/pet_nimble_feet_white", "scale": 0.135, "height": 0.95},
+"COS_P_VORTEX_NIMBLE_FEET_WHITE": {"file": "pets/pet_nimble_feet_white", "scale": 0.135, "height": 0.95},
+"cos_p_vortex_scorpion": {"file": "pets/pet_scorpion", "scale": 0.0078, "height": 1.33},
+"COS_P_VORTEX_SCORPION": {"file": "pets/pet_scorpion", "scale": 0.0078, "height": 1.33},
+"cos_p_vortex_fellow_cat_001": {"file": "pets/pet_cat", "scale": 0.10012, "height": 2.64},
+"COS_P_VORTEX_FELLOW_CAT_001": {"file": "pets/pet_cat", "scale": 0.10012, "height": 2.64},
+"cos_p_vortex_fellow_dog_001": {"file": "pets/pet_dog", "scale": 0.10473, "height": 3.31},
+"COS_P_VORTEX_FELLOW_DOG_001": {"file": "pets/pet_dog", "scale": 0.10473, "height": 3.31},
+"cos_p_vortex_fellow_bird_001": {"file": "pets/pet_bird", "scale": 0.06023, "height": 1.64},
+"COS_P_VORTEX_FELLOW_BIRD_001": {"file": "pets/pet_bird", "scale": 0.06023, "height": 1.64},
+"cos_p_vortex_fellow_dinosaur_001": {"file": "pets/pet_dinosaur", "scale": 0.07477, "height": 2.4},
+"COS_P_VORTEX_FELLOW_DINOSAUR_001": {"file": "pets/pet_dinosaur", "scale": 0.07477, "height": 2.4},
+"cos_p_vortex_fellow_dragon_001": {"file": "pets/pet_dragon", "scale": 0.02757, "height": 1.07},
+"COS_P_VORTEX_FELLOW_DRAGON_001": {"file": "pets/pet_dragon", "scale": 0.02757, "height": 1.07},
+"cos_p_vortex_fellow_bear_001": {"file": "pets/pet_bear", "scale": 0.10577, "height": 2.6},
+"COS_P_VORTEX_FELLOW_BEAR_001": {"file": "pets/pet_bear", "scale": 0.10577, "height": 2.6},
+"cos_p_vortex_fellow_ostrich_001": {"file": "pets/pet_ostrich", "scale": 0.04033, "height": 3.73},
+"COS_P_VORTEX_FELLOW_OSTRICH_001": {"file": "pets/pet_ostrich", "scale": 0.04033, "height": 3.73},
+"cos_p_vortex_fellow_jaguar_001": {"file": "pets/pet_jaguar", "scale": 0.04981, "height": 1.73},
+"COS_P_VORTEX_FELLOW_JAGUAR_001": {"file": "pets/pet_jaguar", "scale": 0.04981, "height": 1.73},
+"cos_p_vortex_fellow_lion_001": {"file": "pets/pet_lion", "scale": 0.05545, "height": 1.28},
+"COS_P_VORTEX_FELLOW_LION_001": {"file": "pets/pet_lion", "scale": 0.05545, "height": 1.28},
+"cos_p_vortex_fellow_fox_001": {"file": "pets/pet_fox", "scale": 0.07509, "height": 1.81},
+"COS_P_VORTEX_FELLOW_FOX_001": {"file": "pets/pet_fox", "scale": 0.07509, "height": 1.81},
+"cos_p_vortex_fellow_darkgriffin_001": {"file": "pets/pet_darkgriffin", "scale": 0.05528, "height": 1.63},
+"COS_P_VORTEX_FELLOW_DARKGRIFFIN_001": {"file": "pets/pet_darkgriffin", "scale": 0.05528, "height": 1.63},
+"cos_p_vortex_fellow_silverback_001": {"file": "pets/pet_silverback", "scale": 0.08419, "height": 3.41},
+"COS_P_VORTEX_FELLOW_SILVERBACK_001": {"file": "pets/pet_silverback", "scale": 0.08419, "height": 3.41},
+"cos_p_vortex_fellow_klox_001": {"file": "pets/pet_klox", "scale": 0.07634, "height": 1.88},
+"COS_P_VORTEX_FELLOW_KLOX_001": {"file": "pets/pet_klox", "scale": 0.07634, "height": 1.88},
+"cos_p_vortex_fellow_djax_001": {"file": "pets/pet_djax", "scale": 0.06483, "height": 2.05},
+"COS_P_VORTEX_FELLOW_DJAX_001": {"file": "pets/pet_djax", "scale": 0.06483, "height": 2.05},
+"mob_jupiter_dark_dog": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"mob_jupiter_dark_dog2": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"MOB_JUPITER_DARK_DOG": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"MOB_JUPITER_DARK_DOG2": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"mob_zielkiaxe": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"mob_jupiter_babilion": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"mob_jupiter_babilion1": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"MOB_JUPITER_BABILION": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"MOB_ARABIA_THIEF_BOSS": {"file": "kalia", "scale": 0.15, "height": 8.0},
+"MOB_GOD_FLAME_COWKING": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_STYRIA_BOX": {"file": "../static/bld_euro_esteuro_box001_1", "scale": 0.15, "height": 1.6, "fixedScale": true},
+"mob_god_flame_cowking": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_A1": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_a1": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_A2": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_a2": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_A3": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_a3": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_A4": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_a4": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_B1": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_b1": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_B2": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_b2": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_B3": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_b3": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_B4": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_b4": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"MOB_GOD_FLAME_COWKING_SURVIVAL": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_god_flame_cowking_survival": {"file": "flame_cowking", "scale": 0.3, "height": 14.0, "fixedScale": true},
+"mob_arabia_thief_boss": {"file": "kalia", "scale": 0.15, "height": 8.0},
+"MOB_JUPITER_BABILION1": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"mob_babilion": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"mob_jupiter_jupiter": {"file": "jupiter_jupiter", "scale": 0.15, "height": 15.4},
+"MOB_JUPITER_JUPITER": {"file": "jupiter_jupiter", "scale": 0.15, "height": 15.4},
+"mob_jupiter": {"file": "jupiter_jupiter", "scale": 0.15, "height": 15.4},
+"zielkiaxe": {"file": "jupiter_zielkiaxe", "scale": 0.15, "height": 10.0},
+"babilion": {"file": "jupiter_babilion", "scale": 0.15, "height": 7.5},
+"jupiter": {"file": "jupiter_jupiter", "scale": 0.15, "height": 15.4},
+"yuno": {"file": "jupiter_yuno", "scale": 0.15, "height": 12.4},
+"mob_jupiter_yuno": {"file": "jupiter_yuno", "scale": 0.15, "height": 12.4},
+"MOB_JUPITER_YUNO": {"file": "jupiter_yuno", "scale": 0.15, "height": 12.4},
+"mob_yuno": {"file": "jupiter_yuno", "scale": 0.15, "height": 12.4},
+"cos_t_behemoth": {"file": "t_behemoth", "scale": 0.15, "height": 10.9},
+"COS_T_BEHEMOTH": {"file": "t_behemoth", "scale": 0.15, "height": 10.9},
+"COS_T_WHITEELEPHANT": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_20": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_30": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_45": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_60": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_75": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_90": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_105": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_120": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_20": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_30": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_45": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_60": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_75": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_90": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_105": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_120": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"mount_t_whiteelephant": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_WHITEELEPHANT_20.120": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"cos_t_whiteelephant_20.120": {"file": "t_whiteelephant_2011", "scale": 0.15, "height": 8.2},
+"COS_T_DHORSE1": {"file": "t_dhorse1", "scale": 0.15, "height": 3.75},
+"COS_T_DONKEY": {"file": "t_donkey", "scale": 0.15, "height": 2.85},
+"COS_T_HORSE1": {"file": "t_horse1", "scale": 0.15, "height": 3.79},
+"cos_t_dhorse1": {"file": "t_dhorse1", "scale": 0.15, "height": 3.75},
+"cos_t_donkey": {"file": "t_donkey", "scale": 0.15, "height": 2.85},
+"cos_t_horse1": {"file": "t_horse1", "scale": 0.15, "height": 3.79},
+  "mob_mangyang": {
+   "file": "mangnyang",
+   "scale": 0.15,
+   "height": 1.4
+  },
+  "mob_bigeyeghost": {
+   "file": "bigeyeghost",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_gyo": {
+   "file": "gyo",
+   "scale": 0.15,
+   "height": 1.6
+  },
+  "mob_waterghost": {
+   "file": "waterghost",
+   "scale": 0.15,
+   "height": 2
+  },
+  "mob_stoneghost": {
+   "file": "stoneghost",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_tombstone": {
+   "file": "tombstone",
+   "scale": 0.15,
+   "height": 2.2,
+   "dieFile": "tombstone_die"
+  },
+  "mob_yeoha": {
+   "file": "yeoha",
+   "scale": 0.15,
+   "height": 1.7
+  },
+  "mob_banditarcher": {
+   "file": "banditarcher",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_tiger": {
+   "file": "tiger",
+   "scale": 0.15,
+   "height": 1.5
+  },
+  "mob_bandit": {
+   "file": "bandit",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_archer": {
+   "file": "archer",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_archer_clon": {
+   "file": "archer_clon",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_bandit_clon": {
+   "file": "bandit_clon",
+   "scale": 0.15,
+   "height": 2.2
+  },
+  "mob_banditarcher_clon": {
+   "file": "banditarcher_clon",
+   "scale": 0.15,
+   "height": 2.2
+  },
+  "mob_baroi": {
+   "file": "baroi",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_baroi_clon": {
+   "file": "baroi_clon",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_bartis": {
+   "file": "bartis",
+   "scale": 0.15,
+   "height": 4.3
+  },
+  "mob_bartis_clon": {
+   "file": "bartis_clon",
+   "scale": 0.15,
+   "height": 4.3
+  },
+  "mob_bigeyeghost_clon": {
+   "file": "bigeyeghost_clon",
+   "scale": 0.15,
+   "height": 2.3
+  },
+  "mob_blackrobber": {
+   "file": "blackrobber",
+   "scale": 0.15,
+   "height": 3.7
+  },
+  "mob_blackrobber_clon": {
+   "file": "blackrobber_clon",
+   "scale": 0.15,
+   "height": 3.7
+  },
+  "mob_blackrobberarcher": {
+   "file": "blackrobberarcher",
+   "scale": 0.15,
+   "height": 3.2
+  },
+  "mob_blackrobberarcher_clon": {
+   "file": "blackrobberarcher_clon",
+   "scale": 0.15,
+   "height": 3.2
+  },
+  "mob_bonegeneral": {
+   "file": "bonegeneral",
+   "scale": 0.15,
+   "height": 5.6
+  },
+  "mob_bonegeneral_clon": {
+   "file": "bonegeneral_clon",
+   "scale": 0.15,
+   "height": 5.6
+  },
+  "mob_bonehunter": {
+   "file": "bonehunter",
+   "scale": 0.15,
+   "height": 3.7,
+   "dieFile": "bonehunter_die"
+  },
+  "mob_bonehunter_clon": {
+   "file": "bonehunter_clon",
+   "scale": 0.15,
+   "height": 3.7,
+   "dieFile": "bonehunter_die"
+  },
+  "mob_bonelord": {
+   "file": "bonelord",
+   "scale": 0.15,
+   "height": 12.9
+  },
+  "mob_bonemage": {
+   "file": "bonemage",
+   "scale": 0.15,
+   "height": 7.4,
+   "dieFile": "bonemage_die"
+  },
+  "mob_bonemage_clon": {
+   "file": "bonemage_clon",
+   "scale": 0.15,
+   "height": 7.4,
+   "dieFile": "bonemage_die"
+  },
+  "mob_bonesoldier": {
+   "file": "bonesoldier",
+   "scale": 0.15,
+   "height": 3.3,
+   "dieFile": "bonesoldier_die"
+  },
+  "mob_bonesoldier_clon": {
+   "file": "bonesoldier_clon",
+   "scale": 0.15,
+   "height": 3.3,
+   "dieFile": "bonesoldier_die"
+  },
+  "mob_bunwang": {
+   "file": "bunwang",
+   "scale": 0.15,
+   "height": 2.9
+  },
+  "mob_bunwang_clon": {
+   "file": "bunwang_clon",
+   "scale": 0.15,
+   "height": 2.9
+  },
+  "mob_chakji": {
+   "file": "chakji",
+   "scale": 0.15,
+   "height": 3.5
+  },
+  "mob_chakji_clon": {
+   "file": "chakji_clon",
+   "scale": 0.15,
+   "height": 3.5
+  },
+  "mob_crab": {
+   "file": "crab",
+   "scale": 0.15,
+   "height": 4.2
+  },
+  "mob_crab_clon": {
+   "file": "crab_clon",
+   "scale": 0.15,
+   "height": 4.2
+  },
+  "mob_deathkara": {
+   "file": "deathkara",
+   "scale": 0.15,
+   "height": 2.1
+  },
+  "mob_deathkara_clon": {
+   "file": "deathkara_clon",
+   "scale": 0.15,
+   "height": 2.1
+  },
+  "mob_demonhorse": {
+   "file": "demonhorse",
+   "scale": 0.15,
+   "height": 3.3
+  },
+  "mob_demonhorse_clon": {
+   "file": "demonhorse_clon",
+   "scale": 0.15,
+   "height": 3.3
+  },
+  "mob_deserttrunkz": {
+   "file": "deserttrunkz",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_deserttrunkz_clon": {
+   "file": "deserttrunkz_clon",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_deserttrunkz_clon2": {
+   "file": "deserttrunkz_clon2",
+   "scale": 0.15,
+   "height": 3.9
+  },
+  "mob_devilbug": {
+   "file": "devilbug",
+   "scale": 0.15,
+   "height": 3.6
+  },
+  "mob_devileye": {
+   "file": "devileye",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_devileye_clon": {
+   "file": "devileye_clon",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_dowb": {
+   "file": "dowb",
+   "scale": 0.15,
+   "height": 4.6
+  },
+  "mob_dowb_clon": {
+   "file": "dowb_clon",
+   "scale": 0.15,
+   "height": 4.6
+  },
+  "mob_earthghost": {
+   "file": "earthghost",
+   "scale": 0.15,
+   "height": 1.7
+  },
+  "mob_earthghost_clon": {
+   "file": "earthghost_clon",
+   "scale": 0.15,
+   "height": 1.7
+  },
+  "mob_earthking": {
+   "file": "earthking",
+   "scale": 0.15,
+   "height": 3.1
+  },
+  "mob_earthking_clon": {
+   "file": "earthking_clon",
+   "scale": 0.15,
+   "height": 3.1
+  },
+  "mob_edenp": {
+   "file": "edenp",
+   "scale": 0.15,
+   "height": 2.3
+  },
+  "mob_edenp_clon": {
+   "file": "edenp_clon",
+   "scale": 0.15,
+   "height": 2.3
+  },
+  "mob_edimmu": {
+   "file": "edimmu",
+   "scale": 0.15,
+   "height": 3.7
+  },
+  "mob_edimmu_clon": {
+   "file": "edimmu_clon",
+   "scale": 0.15,
+   "height": 3.7
+  },
+  "mob_ghostbug": {
+   "file": "ghostbug",
+   "scale": 0.12,
+   "height": 3.1
+  },
+  "mob_golem": {
+   "file": "golem",
+   "scale": 0.15,
+   "height": 5.5
+  },
+  "mob_golem_clon": {
+   "file": "golem_clon",
+   "scale": 0.15,
+   "height": 5.5
+  },
+  "mob_gunpowderghost": {
+   "file": "gunpowderghost",
+   "scale": 0.15,
+   "height": 1.7
+  },
+  "mob_gunpowderghost_clon": {
+   "file": "gunpowderghost_clon",
+   "scale": 0.15,
+   "height": 1.7
+  },
+  "mob_gwhitespider": {
+   "file": "gwhitespider",
+   "scale": 0.15,
+   "height": 3.6
+  },
+  "mob_gwhitespider_clon": {
+   "file": "gwhitespider_clon",
+   "scale": 0.15,
+   "height": 3.6
+  },
+  "mob_gyo_clon": {
+   "file": "gyo_clon",
+   "scale": 0.15,
+   "height": 2.2
+  },
+  "mob_hunarcher": {
+   "file": "hunarcher",
+   "scale": 0.15,
+   "height": 4.4
+  },
+  "mob_hunarcher_clon": {
+   "file": "hunarcher_clon",
+   "scale": 0.15,
+   "height": 4.4
+  },
+  "mob_hunlancer": {
+   "file": "hunlancer",
+   "scale": 0.15,
+   "height": 4.4
+  },
+  "mob_hunlancer_clon": {
+   "file": "hunlancer_clon",
+   "scale": 0.15,
+   "height": 4.4
+  },
+  "mob_hyeongcheon": {
+   "file": "hyeongcheon",
+   "scale": 0.15,
+   "height": 4.3
+  },
+  "mob_hyeongcheon_clon": {
+   "file": "hyeongcheon_clon",
+   "scale": 0.12,
+   "height": 3.5
+  },
+  "mob_hyungno": {
+   "file": "hyungno",
+   "scale": 0.15,
+   "height": 3.6
+  },
+  "mob_hyungno_clon": {
+   "file": "hyungno_clon",
+   "scale": 0.15,
+   "height": 3.6
+  },
+  "mob_ishade": {
+   "file": "ishade",
+   "scale": 0.15,
+   "height": 5.4
+  },
+  "mob_ishade_clon": {
+   "file": "ishade_clon",
+   "scale": 0.15,
+   "height": 5.4
+  },
+  "mob_isyutaru": {
+   "file": "isyutaru",
+   "scale": 0.15,
+   "height": 7.3
+  },
+  "mob_ivy": {
+   "file": "ivy",
+   "scale": 0.15,
+   "height": 5.1
+  },
+  "mob_kerberos": {
+   "file": "kerberos",
+   "scale": 0.15,
+   "height": 10
+  },
+  "mob_kyklopess": {
+   "file": "kyklopess",
+   "scale": 0.15,
+   "height": 6.4
+  },
+  "mob_kyklopess_clon": {
+   "file": "kyklopess_clon",
+   "scale": 0.15,
+   "height": 6.4
+  },
+  "mob_kyklopess_clon2": {
+   "file": "kyklopess_clon2",
+   "scale": 0.15,
+   "height": 6.4
+  },
+  "mob_ladon": {
+   "file": "ladon",
+   "scale": 0.15,
+   "height": 5.5
+  },
+  "mob_ladon_clon": {
+   "file": "ladon_clon",
+   "scale": 0.15,
+   "height": 5.5
+  },
+  "mob_lion": {
+   "file": "lion",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_lion_clon": {
+   "file": "lion_clon",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_monkey": {
+   "file": "monkey",
+   "scale": 0.15,
+   "height": 2.9
+  },
+  "mob_monkey_clon": {
+   "file": "monkey_clon",
+   "scale": 0.15,
+   "height": 2.9
+  },
+  "mob_movoi": {
+   "file": "movoi",
+   "scale": 0.15,
+   "height": 2.7
+  },
+  "mob_movoi_clon": {
+   "file": "movoi_clon",
+   "scale": 0.15,
+   "height": 2.7
+  },
+  "mob_mujigi": {
+   "file": "mujigi",
+   "scale": 0.15,
+   "height": 7.4
+  },
+  "mob_mujigi_clon": {
+   "file": "mujigi_clon",
+   "scale": 0.15,
+   "height": 7.4
+  },
+  "mob_ong": {
+   "file": "ong",
+   "scale": 0.15,
+   "height": 5.3
+  },
+  "mob_ong_clon": {
+   "file": "ong_clon",
+   "scale": 0.15,
+   "height": 5.3
+  },
+  "mob_ong_clon2": {
+   "file": "ong_clon2",
+   "scale": 0.15,
+   "height": 5.3
+  },
+  "mob_penon_f": {
+   "file": "penon_f",
+   "scale": 0.15,
+   "height": 3.6,
+   "dieFile": "penon_f_die"
+  },
+  "mob_penon_w": {
+   "file": "penon_w",
+   "scale": 0.15,
+   "height": 3.6,
+   "dieFile": "penon_w_die"
+  },
+  "mob_peryton": {
+   "file": "peryton",
+   "scale": 0.15,
+   "height": 4.5
+  },
+  "mob_peryton_clon": {
+   "file": "peryton_clon",
+   "scale": 0.15,
+   "height": 4.5
+  },
+  "mob_planar": {
+   "file": "planar",
+   "scale": 0.15,
+   "height": 3.1,
+   "dieFile": "planar_die"
+  },
+  "mob_planar_clon": {
+   "file": "planar_clon",
+   "scale": 0.15,
+   "height": 3.1,
+   "dieFile": "planar_die"
+  },
+  "mob_punisher": {
+   "file": "punisher",
+   "scale": 0.15,
+   "height": 6.5
+  },
+  "mob_punisher_clon": {
+   "file": "punisher_clon",
+   "scale": 0.15,
+   "height": 6.5
+  },
+  "mob_redeyeghost": {
+   "file": "redeyeghost",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_redeyeghost_clon": {
+   "file": "redeyeghost_clon",
+   "scale": 0.15,
+   "height": 1.8
+  },
+  "mob_redscorpion": {
+   "file": "redscorpion",
+   "scale": 0.15,
+   "height": 3.4
+  },
+  "mob_redscorpion_clon": {
+   "file": "redscorpion_clon",
+   "scale": 0.15,
+   "height": 3.4
+  },
+  "mob_rogue": {
+   "file": "rogue",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_rogue_clon": {
+   "file": "rogue_clon",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_scorpion": {
+   "file": "scorpion",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_scorpion_clon": {
+   "file": "scorpion_clon",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_siren": {
+   "file": "siren",
+   "scale": 0.15,
+   "height": 4.9
+  },
+  "mob_siren_clon": {
+   "file": "siren_clon",
+   "scale": 0.15,
+   "height": 4.9
+  },
+  "mob_soldier": {
+   "file": "soldier",
+   "scale": 0.15,
+   "height": 4.3
+  },
+  "mob_soldier_clon": {
+   "file": "soldier_clon",
+   "scale": 0.15,
+   "height": 4.3
+  },
+  "mob_spider": {
+   "file": "spider",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_spider_clon": {
+   "file": "spider_clon",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_stoneghost_clon": {
+   "file": "stoneghost_clon",
+   "scale": 0.15,
+   "height": 2.6
+  },
+  "mob_tiger_clon": {
+   "file": "tiger",
+   "scale": 0.12,
+   "height": 2.4
+  },
+  "mob_tigerwoman": {
+   "file": "tigerwoman",
+   "scale": 0.15,
+   "height": 3.2,
+   "mount": {
+    "file": "c_tiger",
+    "scale": 0.15,
+    "riderOffset": [
+     0,
+     0,
+     0
+    ],
+    "riderRotYDeg": 0
+   }
+  },
+  "mob_tombstone_clon": {
+   "file": "tombstone_clon",
+   "scale": 0.15,
+   "height": 4.6,
+   "dieFile": "tombstone_die"
+  },
+  "mob_uruchi": {
+   "file": "uruchi",
+   "scale": 0.15,
+   "height": 6.5,
+   "mount": {
+    "file": "t_uruchidragon",
+    "scale": 0.15,
+    "riderOffset": [
+     0,
+     0,
+     0
+    ],
+    "riderRotYDeg": 0
+   }
+  },
+  "mob_waterghost_clon": {
+   "file": "waterghost_clon",
+   "scale": 0.15,
+   "height": 2.3
+  },
+  "mob_whitespider": {
+   "file": "whitespider",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_whitespider_clon": {
+   "file": "whitespider_clon",
+   "scale": 0.15,
+   "height": 2.4
+  },
+  "mob_whitetiger": {
+   "file": "whitetiger",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_whitetiger_clon": {
+   "file": "whitetiger_clon",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_wolf": {
+   "file": "wolf",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_wolf_clon": {
+   "file": "wolf_clon",
+   "scale": 0.15,
+   "height": 3
+  },
+  "mob_yeoha_clon": {
+   "file": "yeoha_clon",
+   "scale": 0.15,
+   "height": 3.2
+  },
+  "mob_yeowa": {
+   "file": "yeowa",
+   "scale": 0.15,
+   "height": 3.3
+  },
+  "mob_yeowa_clon": {
+   "file": "yeowa_clon",
+   "scale": 0.15,
+   "height": 3.3
+  },
+  "mob_yeti": {
+   "file": "yeti",
+   "scale": 0.15,
+   "height": 7.2
+  },
+  "mob_yeti_clon": {
+   "file": "yeti_clon",
+   "scale": 0.15,
+   "height": 7.2
+  },
+  "npc_ch_potion": {
+   "file": "chinashop_herbalistman",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_ch_armor": {
+   "file": "chinashop_dignifiedgirl",
+   "scale": 0.15,
+   "height": 1.7,
+   "runSpeedU": 0
+  },
+  "tdefend_tower": {"file": "tdefend_tower", "scale": 0.15, "height": 12.3, "runSpeedU": 0},
+  "mob_tdefend_tower_blue": {
+   "file": "tdefend_tower",
+   "scale": 0.15,
+   "height": 12.3,
+   "runSpeedU": 0
+  },
+  "mob_tdefend_tower_red": {
+   "liftNative": 41.07,
+   "file": "tdefend_tower_red",
+   "scale": 0.15,
+   "height": 12.3,
+   "runSpeedU": 0
+  },
+  "npc_neria": {
+   "file": "npc_neria",
+   "scale": 0.2,
+   "height": 3.9,
+   "runSpeedU": 0,
+   "fixedScale": true
+  },
+  "npc_ch_smith": {
+   "file": "chinashop_smith",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_ch_accessory": {
+   "file": "chinashop_accessoryshopgirl",
+   "scale": 0.15,
+   "height": 1.7,
+   "runSpeedU": 0
+  },
+  "npc_wc_potion": {
+   "file": "westchinashop_herbalistman",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_wc_armor": {
+   "file": "westchinashop_armorshopgirl",
+   "scale": 0.15,
+   "height": 1.7,
+   "runSpeedU": 0
+  },
+  "npc_wc_smith": {
+   "file": "westchinashop_smith",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_wc_accessory": {
+   "file": "westchinashop_accessoryshopgirl",
+   "scale": 0.15,
+   "height": 1.7,
+   "runSpeedU": 0
+  },
+  "npc_ch_warehouse": {
+   "file": "chinasystem_warehousekeeper",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_wc_warehouse": {
+   "file": "westchinasystem_warehousekeeper",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldiereast2": {
+   "file": "chinaetc_soldiereast2",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldierpalace1": {
+   "file": "chinaetc_soldierpalace1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldiersouth1": {
+   "file": "chinaetc_soldiersouth1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldierwest1": {
+   "file": "chinaetc_soldierwest1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_ch_ferry": {
+   "file": "chinasystem_boatman1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_wc_ferry": {
+   "file": "westchinasystem_boatman1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "npc_kt_ferry": {
+   "file": "khotansystem_turtleshipticketagent",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Lipria": {
+   "file": "EastEuropeQuest_Lipria",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "AsiaMinor_Ferry1": {
+   "file": "AsiaMinor_Ferry1",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "AsiaMinor_Ferry2": {
+   "file": "AsiaMinor_Ferry2",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "pet_rabbit": {
+   "file": "p_rabbit",
+   "scale": 0.09,
+   "height": 1.16
+  },
+  "pet_monkey": {
+   "file": "p_myowon",
+   "scale": 0.15,
+   "height": 1.85
+  },
+  "pet_cat": {
+   "file": "p_cat",
+   "scale": 0.0975,
+   "height": 0.69
+  },
+  "pet_goldpig": {
+   "file": "p_goldpig",
+   "scale": 0.0825,
+   "height": 1.04
+  },
+  "p_wolf_01": {
+   "file": "p_wolf_01",
+   "scale": 0.15,
+   "height": 0.77
+  },
+  "p_wolf_02": {
+   "file": "p_wolf_02",
+   "scale": 0.15,
+   "height": 2.04
+  },
+  "p_wolf_white_01": {
+   "file": "p_wolf_white_01",
+   "scale": 0.15,
+   "height": 0.77
+  },
+  "p_wolf_white_02": {
+   "file": "p_wolf_white_02",
+   "scale": 0.15,
+   "height": 2.04
+  },
+  "mount_c_tiger": {
+   "file": "c_tiger",
+   "scale": 0.15,
+   "height": 2.71
+  },
+  "mount_uruchidragon": {
+   "file": "t_uruchidragon",
+   "scale": 0.15,
+   "height": 15.02
+  },
+  "mount_c_horse1": {
+   "file": "c_horse1",
+   "scale": 0.15,
+   "height": 3.79
+  },
+  "mount_c_horse2": {
+   "file": "c_horse2",
+   "scale": 0.15,
+   "height": 3.79
+  },
+  "mount_c_horse3": {
+   "file": "c_horse3",
+   "scale": 0.15,
+   "height": 3.79
+  },
+  "AsiaMinor_Flyship": {
+   "file": "AsiaMinor_Flyship",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_Ea1": {
+   "file": "CentralAsiaQuest_Soldier_Ea1",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_Ea2": {
+   "file": "CentralAsiaQuest_Soldier_Ea2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_So1": {
+   "file": "CentralAsiaQuest_Soldier_So1",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_So2": {
+   "file": "CentralAsiaQuest_Soldier_So2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_We1": {
+   "file": "CentralAsiaQuest_Soldier_We1",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaQuest_Soldier_We2": {
+   "file": "CentralAsiaQuest_Soldier_We2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Accessory": {
+   "file": "CentralAsiaShop_Accessory",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Armor": {
+   "file": "CentralAsiaShop_Armor",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Horse": {
+   "file": "CentralAsiaShop_Horse",
+   "scale": 0.15,
+   "height": 3.2,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Hunter": {
+   "file": "CentralAsiaShop_Hunter",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Merchant": {
+   "file": "CentralAsiaShop_Merchant",
+   "scale": 0.15,
+   "height": 3.1,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Potion": {
+   "file": "CentralAsiaShop_Potion",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Special": {
+   "file": "CentralAsiaShop_Special",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Warehouse": {
+   "file": "CentralAsiaShop_Warehouse",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "CentralAsiaShop_Weapon": {
+   "file": "CentralAsiaShop_Weapon",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "CentralAsiaSystem_Flyship": {
+   "file": "CentralAsiaSystem_Flyship",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "CentralAsiaSystem_Tunnel_No": {
+   "file": "CentralAsiaSystem_Tunnel_No",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "CentralAsiaSystem_Tunnel_So": {
+   "file": "CentralAsiaSystem_Tunnel_So",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "Chinaetc_QinshiQuest": {
+   "file": "Chinaetc_QinshiQuest",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Adventure": {
+   "file": "EastEuropeQuest_Adventure",
+   "scale": 0.15,
+   "height": 3.1,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Chamberlain": {
+   "file": "EastEuropeQuest_Chamberlain",
+   "scale": 0.15,
+   "height": 3.2,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_ChinaSlave": {
+   "file": "EastEuropeQuest_ChinaSlave",
+   "scale": 0.15,
+   "height": 1.9,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Commander_Baltegru": {
+   "file": "EastEuropeQuest_Commander_Baltegru",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_GraveKeeper": {
+   "file": "EastEuropeQuest_GraveKeeper",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Priest": {
+   "file": "EastEuropeQuest_Priest",
+   "scale": 0.15,
+   "height": 3.2,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Alex": {
+   "file": "EastEuropeQuest_Soldier_Alex",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Besaros": {
+   "file": "EastEuropeQuest_Soldier_Besaros",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Justia": {
+   "file": "EastEuropeQuest_Soldier_Justia",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Kartino": {
+   "file": "EastEuropeQuest_Soldier_Kartino",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Kasius": {
+   "file": "EastEuropeQuest_Soldier_Kasius",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Kotomo": {
+   "file": "EastEuropeQuest_Soldier_Kotomo",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Masimus": {
+   "file": "EastEuropeQuest_Soldier_Masimus",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Riedo": {
+   "file": "EastEuropeQuest_Soldier_Riedo",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Soldier_Takia": {
+   "file": "EastEuropeQuest_Soldier_Takia",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_Steward": {
+   "file": "EastEuropeQuest_Steward",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_UnionLeader_Kafros": {
+   "file": "EastEuropeQuest_UnionLeader_Kafros",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_UnionLeader_Ubetino": {
+   "file": "EastEuropeQuest_UnionLeader_Ubetino",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "EastEuropeQuest_WitchOfSunset": {
+   "file": "EastEuropeQuest_WitchOfSunset",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_Accessory": {
+   "file": "EastEuropeShop_Accessory",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_Armor": {
+   "file": "EastEuropeShop_Armor",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_Potion": {
+   "file": "EastEuropeShop_Potion",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_Smith": {
+   "file": "EastEuropeShop_Smith",
+   "scale": 0.15,
+   "height": 3.1,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_SpecialProduct": {
+   "file": "EastEuropeShop_SpecialProduct",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "EastEuropeShop_Stable": {
+   "file": "EastEuropeShop_Stable",
+   "scale": 0.15,
+   "height": 3.2,
+   "runSpeedU": 0
+  },
+  "EastEuropeSystem_Guild": {
+   "file": "EastEuropeSystem_Guild",
+   "scale": 0.15,
+   "height": 3.1,
+   "runSpeedU": 0
+  },
+  "EastEuropeSystem_HunterUnion": {
+   "file": "EastEuropeSystem_HunterUnion",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "EastEuropeSystem_MerchantUnion": {
+   "file": "EastEuropeSystem_MerchantUnion",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "EastEuropeSystem_PortManager": {
+   "file": "EastEuropeSystem_PortManager",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "EastEuropeSystem_PortManager2": {
+   "file": "EastEuropeSystem_PortManager2",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "TaklamakanSystem_Tunnel_No": {
+   "file": "TaklamakanSystem_Tunnel_No",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "TaklamakanSystem_Tunnel_So": {
+   "file": "TaklamakanSystem_Tunnel_So",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "chinaetc_europegirl": {
+   "file": "chinaetc_europegirl",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "chinaetc_gamblingplaceman": {
+   "file": "chinaetc_gamblingplaceman",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "chinaetc_indiapriest": {
+   "file": "chinaetc_indiapriest",
+   "scale": 0.15,
+   "height": 3.5,
+   "runSpeedU": 0
+  },
+  "chinaetc_islamman": {
+   "file": "chinaetc_islamman",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng1": {
+   "file": "chinaetc_kisaeng1",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng2": {
+   "file": "chinaetc_kisaeng2",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng3": {
+   "file": "chinaetc_kisaeng3",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng4": {
+   "file": "chinaetc_kisaeng4",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng5": {
+   "file": "chinaetc_kisaeng5",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "chinaetc_kisaeng6": {
+   "file": "chinaetc_kisaeng6",
+   "scale": 0.15,
+   "height": 2.7,
+   "runSpeedU": 0
+  },
+  "chinaetc_slumboy": {
+   "file": "chinaetc_slumboy",
+   "scale": 0.15,
+   "height": 1.1,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldiereast1": {
+   "file": "chinaetc_soldiereast1",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldierpalace2": {
+   "file": "chinaetc_soldierpalace2",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldiersouth2": {
+   "file": "chinaetc_soldiersouth2",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "chinaetc_soldierwest2": {
+   "file": "chinaetc_soldierwest2",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "chinaquest_doctor": {
+   "file": "chinaquest_doctor",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "chinaquest_merchant": {
+   "file": "chinaquest_merchant",
+   "scale": 0.15,
+   "height": 3.2,
+   "runSpeedU": 0
+  },
+  "chinaquest_merchant_bow": {
+   "file": "chinaquest_merchant_bow",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "chinaquest_merchant_spear": {
+   "file": "chinaquest_merchant_spear",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "chinaquest_merchant_sword": {
+   "file": "chinaquest_merchant_sword",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "chinaquest_priest": {
+   "file": "chinaquest_priest",
+   "scale": 0.15,
+   "height": 2.4,
+   "runSpeedU": 0
+  },
+  "chinaquest_villageheadman": {
+   "file": "chinaquest_villageheadman",
+   "scale": 0.15,
+   "height": 2.2,
+   "runSpeedU": 0
+  },
+  "chinashop_spacialmerchant": {
+   "file": "chinashop_spacialmerchant",
+   "scale": 0.15,
+   "height": 2.1,
+   "runSpeedU": 0
+  },
+  "chinashop_stableman": {
+   "file": "chinashop_stableman",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "chinasystem_bookmakergirl": {
+   "file": "chinasystem_bookmakergirl",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "chinasystem_bookmakerman": {
+   "file": "chinasystem_bookmakerman",
+   "scale": 0.15,
+   "height": 2.4,
+   "runSpeedU": 0
+  },
+  "chinasystem_shaman": {
+   "file": "chinasystem_shaman",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "chinasystem_warehousekeeper_woman": {
+   "file": "chinasystem_warehousekeeper_woman",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "gacha_machine": {
+   "file": "gacha_machine",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldiereast": {
+   "file": "khotanetc_soldiereast",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldiereast2": {
+   "file": "khotanetc_soldiereast2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldierpalace": {
+   "file": "khotanetc_soldierpalace",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldierpalace2": {
+   "file": "khotanetc_soldierpalace2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldiersouth": {
+   "file": "khotanetc_soldiersouth",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldiersouth2": {
+   "file": "khotanetc_soldiersouth2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldierwest": {
+   "file": "khotanetc_soldierwest",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanetc_soldierwest2": {
+   "file": "khotanetc_soldierwest2",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanquest_minister": {
+   "file": "khotanquest_minister",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "khotanquest_refiner": {
+   "file": "khotanquest_refiner",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "khotanshop_armor": {
+   "file": "khotanshop_armor",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "khotanshop_craftsman": {
+   "file": "khotanshop_craftsman",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "khotanshop_designer": {
+   "file": "khotanshop_designer",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "khotanshop_smith": {
+   "file": "khotanshop_smith",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "khotanshop_spacialmerchant": {
+   "file": "khotanshop_spacialmerchant",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "khotanshop_stableman": {
+   "file": "khotanshop_stableman",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "khotanshop_veilgirl": {
+   "file": "khotanshop_veilgirl",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "khotansystem_turtleshipticketagent": {
+   "file": "khotansystem_turtleshipticketagent",
+   "scale": 0.15,
+   "height": 1.8,
+   "runSpeedU": 0
+  },
+  "khotansystem_warehousekeeper": {
+   "file": "khotansystem_warehousekeeper",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "thiefden_thief_d": {
+   "file": "thiefden_thief_d",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "thiefden_thief_e": {
+   "file": "thiefden_thief_e",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "westchinaetc_maintemplepriest": {
+   "file": "westchinaetc_maintemplepriest",
+   "scale": 0.15,
+   "height": 2.4,
+   "runSpeedU": 0
+  },
+  "westchinaetc_soldiereast1": {
+   "file": "westchinaetc_soldiereast1",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "westchinaetc_soldiereast2": {
+   "file": "westchinaetc_soldiereast2",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "westchinaetc_soldiersouth1": {
+   "file": "westchinaetc_soldiersouth1",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "westchinaetc_soldierwest1": {
+   "file": "westchinaetc_soldierwest1",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "westchinaetc_soldierwest2": {
+   "file": "westchinaetc_soldierwest2",
+   "scale": 0.15,
+   "height": 3.7,
+   "runSpeedU": 0
+  },
+  "westchinaquest_doctor": {
+   "file": "westchinaquest_doctor",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  },
+  "westchinaquest_hyunjang": {
+   "file": "westchinaquest_hyunjang",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "westchinaquest_merchant_bow": {
+   "file": "westchinaquest_merchant_bow",
+   "scale": 0.15,
+   "height": 2.9,
+   "runSpeedU": 0
+  },
+  "westchinaquest_merchant_spear": {
+   "file": "westchinaquest_merchant_spear",
+   "scale": 0.15,
+   "height": 2.8,
+   "runSpeedU": 0
+  },
+  "westchinaquest_merchant_sword": {
+   "file": "westchinaquest_merchant_sword",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "westchinaquest_oldman": {
+   "file": "westchinaquest_oldman",
+   "scale": 0.15,
+   "height": 2.2,
+   "runSpeedU": 0
+  },
+  "westchinaquest_priest": {
+   "file": "westchinaquest_priest",
+   "scale": 0.15,
+   "height": 2.6,
+   "runSpeedU": 0
+  },
+  "westchinashop_herbalistman": {
+   "file": "westchinashop_herbalistman",
+   "scale": 0.15,
+   "height": 2.3,
+   "runSpeedU": 0
+  },
+  "westchinashop_stableman": {
+   "file": "westchinashop_stableman",
+   "scale": 0.15,
+   "height": 3,
+   "runSpeedU": 0
+  },
+  "westchinasystem_warehousekeeper_woman": {
+   "file": "westchinasystem_warehousekeeper_woman",
+   "scale": 0.15,
+   "height": 2.5,
+   "runSpeedU": 0
+  }
+ }
+}

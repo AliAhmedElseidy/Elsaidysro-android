@@ -1,0 +1,373 @@
+{
+ "unarmed": {
+  "id": "base_punch",
+  "hitOffsetsMs": [
+   208
+  ],
+  "actionMs": 1500,
+  "hits": 1,
+  "contacts": {
+   "m": [
+    [
+     208
+    ],
+    [
+     146
+    ],
+    [
+     222
+    ],
+    [
+     128
+    ]
+   ],
+   "w": [
+    [
+     208
+    ],
+    [
+     146
+    ],
+    [
+     222
+    ],
+    [
+     128
+    ]
+   ]
+  }
+ },
+ "sword": {
+  "id": "base_ch_sword",
+  "hitOffsetsMs": [
+   200,
+   566
+  ],
+  "actionMs": 1200,
+  "hits": 2,
+  "contacts": {
+   "m": [
+    [
+     200,
+     566
+    ],
+    [
+     201,
+     572
+    ],
+    [
+     266,
+     570
+    ],
+    [
+     200,
+     567
+    ]
+   ],
+   "w": [
+    [
+     200,
+     566
+    ],
+    [
+     201,
+     572
+    ],
+    [
+     266,
+     570
+    ],
+    [
+     200,
+     567
+    ]
+   ]
+  }
+ },
+ "blade": {
+  "id": "base_ch_sword",
+  "hitOffsetsMs": [
+   200,
+   566
+  ],
+  "actionMs": 1200,
+  "hits": 2,
+  "contacts": {
+   "m": [
+    [
+     200,
+     566
+    ],
+    [
+     201,
+     572
+    ],
+    [
+     266,
+     570
+    ],
+    [
+     200,
+     567
+    ]
+   ],
+   "w": [
+    [
+     200,
+     566
+    ],
+    [
+     201,
+     572
+    ],
+    [
+     266,
+     570
+    ],
+    [
+     200,
+     567
+    ]
+   ]
+  }
+ },
+ "spear": {
+  "id": "base_ch_spear",
+  "hitOffsetsMs": [
+   338
+  ],
+  "actionMs": 1166,
+  "hits": 1,
+  "contacts": {
+   "m": [
+    [
+     338
+    ],
+    [
+     352
+    ],
+    [
+     299
+    ],
+    [
+     549
+    ]
+   ],
+   "w": [
+    [
+     338
+    ],
+    [
+     352
+    ],
+    [
+     299
+    ],
+    [
+     549
+    ]
+   ]
+  }
+ },
+ "glavie": {
+  "id": "base_ch_spear",
+  "hitOffsetsMs": [
+   338
+  ],
+  "actionMs": 1166,
+  "hits": 1,
+  "contacts": {
+   "m": [
+    [
+     338
+    ],
+    [
+     352
+    ],
+    [
+     299
+    ],
+    [
+     549
+    ]
+   ],
+   "w": [
+    [
+     338
+    ],
+    [
+     352
+    ],
+    [
+     299
+    ],
+    [
+     549
+    ]
+   ]
+  }
+ },
+ "bow": {
+  "id": "base_ch_bow",
+  "hitOffsetsMs": [
+   445
+  ],
+  "actionMs": 840,
+  "hits": 1
+ },
+ "eu_sword": {
+  "id": "base_eu_sword",
+  "hitOffsetsMs": [
+   437
+  ],
+  "actionMs": 1333,
+  "hits": 1,
+  "contacts": {
+   "m": [
+    [
+     437
+    ],
+    [
+     567
+    ]
+   ],
+   "w": [
+    [
+     444
+    ],
+    [
+     564
+    ]
+   ]
+  }
+ },
+ "eu_tsword": {
+  "id": "base_eu_tsword",
+  "hitOffsetsMs": [
+   638
+  ],
+  "actionMs": 2000,
+  "hits": 1,
+  "contacts": {
+   "m": [
+    [
+     638
+    ],
+    [
+     452
+    ]
+   ],
+   "w": [
+    [
+     584
+    ],
+    [
+     465
+    ]
+   ]
+  }
+ },
+ "eu_axe": {
+  "id": "base_eu_axe",
+  "hitOffsetsMs": [
+   290,
+   740
+  ],
+  "actionMs": 1500,
+  "hits": 2,
+  "contacts": {
+   "m": [
+    [
+     290,
+     740
+    ],
+    [
+     328,
+     844
+    ]
+   ],
+   "w": [
+    [
+     286,
+     741
+    ],
+    [
+     325,
+     844
+    ]
+   ]
+  }
+ },
+ "eu_dagger": {
+  "id": "base_eu_dagger",
+  "hitOffsetsMs": [
+   200,
+   533
+  ],
+  "actionMs": 1000,
+  "hits": 2,
+  "contacts": {
+   "m": [
+    [
+     200,
+     533
+    ],
+    [
+     220,
+     565
+    ]
+   ],
+   "w": [
+    [
+     195,
+     529
+    ],
+    [
+     216,
+     564
+    ]
+   ]
+  }
+ },
+ "eu_crossbow": {
+  "id": "base_eu_crossbow",
+  "hitOffsetsMs": [
+   1213
+  ],
+  "actionMs": 780,
+  "hits": 1
+ },
+ "eu_darkstaff": {
+  "id": "base_eu_darkstaff",
+  "hitOffsetsMs": [
+   801
+  ],
+  "actionMs": 865,
+  "hits": 1
+ },
+ "eu_tstaff": {
+  "id": "base_eu_tstaff",
+  "hitOffsetsMs": [
+   933
+  ],
+  "actionMs": 732,
+  "hits": 1
+ },
+ "eu_staff": {
+  "id": "base_eu_staff",
+  "hitOffsetsMs": [
+   801
+  ],
+  "actionMs": 865,
+  "hits": 1
+ },
+ "eu_harp": {
+  "id": "base_eu_harp",
+  "hitOffsetsMs": [
+   493
+  ],
+  "actionMs": 2000,
+  "hits": 1
+ },
+ "_contacts_source": "HIT_ANIMS_v2.md s3 (clean vSRO 1.188 .bsr damage events per attack clip, man / woman)"
+}

@@ -1,0 +1,168 @@
+{
+ "$status": "FROM AN EXE, PARTLY INFERRED: decoded from the Eternity v6 sro_client (a vSRO-based client; the clean 1.188 client ships no exe), function 0xa21280. Texture index, size and alpha rules are read from its tables; the axis (sun -> screen centre) and the size unit (screen pixels at the 1024-wide reference?) are NOT proven.",
+ "elements": [
+  {
+   "i": 0,
+   "texture": "lens7",
+   "size": 30.0,
+   "t": -0.1053,
+   "alpha": 20
+  },
+  {
+   "i": 1,
+   "texture": "lens6",
+   "size": 40.0,
+   "t": -0.0526,
+   "alpha": 20
+  },
+  {
+   "i": 2,
+   "texture": "lens3",
+   "size": 150.0,
+   "t": 0.0,
+   "alpha": 255
+  },
+  {
+   "i": 3,
+   "texture": "lens7",
+   "size": 30.0,
+   "t": 0.0526,
+   "alpha": 20
+  },
+  {
+   "i": 4,
+   "texture": "lens6",
+   "size": 40.0,
+   "t": 0.1053,
+   "alpha": 20
+  },
+  {
+   "i": 5,
+   "texture": "lens7",
+   "size": 50.0,
+   "t": 0.1579,
+   "alpha": 20
+  },
+  {
+   "i": 6,
+   "texture": "lens4",
+   "size": 300.0,
+   "t": 0.2105,
+   "alpha": 20
+  },
+  {
+   "i": 7,
+   "texture": "lens7",
+   "size": 40.0,
+   "t": 0.2632,
+   "alpha": 20
+  },
+  {
+   "i": 8,
+   "texture": "lens6",
+   "size": 30.0,
+   "t": 0.3158,
+   "alpha": 20
+  },
+  {
+   "i": 9,
+   "texture": "lens7",
+   "size": 50.0,
+   "t": 0.3684,
+   "alpha": 20
+  },
+  {
+   "i": 11,
+   "texture": "lens6",
+   "size": 30.0,
+   "t": 0.4737,
+   "alpha": 19
+  },
+  {
+   "i": 12,
+   "texture": "lens7",
+   "size": 40.0,
+   "t": 0.5263,
+   "alpha": 18
+  },
+  {
+   "i": 14,
+   "texture": "lens6",
+   "size": 40.0,
+   "t": 0.6316,
+   "alpha": 16
+  },
+  {
+   "i": 15,
+   "texture": "lens7",
+   "size": 30.0,
+   "t": 0.6842,
+   "alpha": 15
+  },
+  {
+   "i": 17,
+   "texture": "lens6",
+   "size": 80.0,
+   "t": 0.7895,
+   "alpha": 13
+  },
+  {
+   "i": 18,
+   "texture": "lens7",
+   "size": 40.0,
+   "t": 0.8421,
+   "alpha": 12
+  }
+ ],
+ "rules": {
+  "fn": "0xa21280",
+  "elements": 20,
+  "textureIndex(0-based lens1..8)": [
+   6,
+   5,
+   2,
+   6,
+   5,
+   6,
+   3,
+   6,
+   5,
+   6,
+   4,
+   5,
+   6,
+   4,
+   5,
+   6,
+   4,
+   5,
+   6,
+   4
+  ],
+  "size": [
+   30.0,
+   40.0,
+   150.0,
+   30.0,
+   40.0,
+   50.0,
+   300.0,
+   40.0,
+   30.0,
+   50.0,
+   0.0,
+   30.0,
+   40.0,
+   0.0,
+   40.0,
+   30.0,
+   0.0,
+   80.0,
+   40.0,
+   0.0
+  ],
+  "position": "t = (i - 2) / 19 along the sun-to-screen axis (axis vector at 0x1109648..50, meaning inferred); element 2 sits on the sun (t = 0)",
+  "alpha": "base 20 (10 in one branch); element 2 = 255; i >= 10: alpha += 10 - i; then x visibility factor [env+0x6764]; colour = alpha<<24 | 0xFFFFFF via TEXTUREFACTOR",
+  "skip": "size <= 0 is not drawn"
+ }
+}

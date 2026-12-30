@@ -1,0 +1,2479 @@
+{
+"version": 1,
+"$source": "clean vSRO 1.188: map/*.o2 + object.ifo + .bsr ModPalette particle records",
+"zone": "samarkand",
+"frame": "statics.json coordinates (u): Godot position = (x, y, -z), basis = Basis(UP, PI - rotY) like statics.gd; y absolute",
+"attachments": [
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4372.313,
+56.874,
+2804.603
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.409
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4423.574,
+72.528,
+2671.848
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 27.98
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4440.893,
+52.365,
+2780.029
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 7.992
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4433.251,
+52.311,
+2803.555
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 7.941
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4452.717,
+63.42,
+2748.787
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 19.05
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4371.144,
+52.263,
+2778.57
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 7.855
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4387.108,
+52.263,
+2728.455
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 7.995
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4419.59,
+63.42,
+2737.995
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 19.05
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4369.141,
+57.246,
+2787.649
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.85
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4371.427,
+57.246,
+2743.177
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.786
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4377.864,
+57.246,
+2727.932
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 14.101
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4394.422,
+57.246,
+2720.26
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 13.366
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-4415.789,
+72.528,
+2679.023
+],
+"rotY": 1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+119,
+101
+],
+"uid": 19458,
+"static": 1542,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 28.284
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-6847.326,
+46.605,
+3015.247
+],
+"rotY": 0.6629,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+111,
+102
+],
+"uid": 17409,
+"static": 2039,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.605
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4056.238,
+33.29,
+3165.03
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 2207,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -64.596
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4044.803,
+33.29,
+3158.353
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 2207,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -112.208
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4073.337,
+33.29,
+3168.687
+],
+"rotY": -1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+102
+],
+"uid": 2513482753,
+"static": 2207,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 2.908
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-7391.667,
+65.538,
+3433.678
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+109,
+103
+],
+"uid": 43009,
+"static": 2371,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.055
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-7081.725,
+53.763,
+3422.597
+],
+"rotY": 0.7854,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+110,
+103
+],
+"uid": 43009,
+"static": 2392,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.177
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-7865.034,
+54.87,
+3639.4
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+107,
+104
+],
+"uid": 28673,
+"static": 2867,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.608
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-7976.901,
+54.973,
+3667.53
+],
+"rotY": -2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+107,
+104
+],
+"uid": 33793,
+"static": 2868,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.603
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8165.766,
+36.471,
+3923.296
+],
+"rotY": 2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+106,
+105
+],
+"uid": 27649,
+"static": 3350,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.361
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-8146.821,
+26.37,
+3901.834
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/oasis/karakorm/oas_kara_fire.bsr",
+"part": null,
+"region": [
+106,
+105
+],
+"uid": 28674,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.075
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8132.551,
+37.816,
+3944.409
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+106,
+105
+],
+"uid": 36865,
+"static": 3354,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.816
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7416.379,
+37.821,
+3807.133
+],
+"rotY": -1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+109,
+105
+],
+"uid": 9217,
+"static": 3380,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.821
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7378.127,
+37.729,
+3880.335
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao06_01.bsr",
+"part": null,
+"region": [
+109,
+105
+],
+"uid": 18433,
+"static": 3391,
+"modelKey": "bld_centerasia_pao06_01",
+"heightAboveGround": 10.729
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7461.049,
+37.76,
+3919.649
+],
+"rotY": 2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+109,
+105
+],
+"uid": 24577,
+"static": 3394,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.76
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7411.9,
+37.816,
+3957.303
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+109,
+105
+],
+"uid": 33793,
+"static": 3404,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.816
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6687.809,
+21.638,
+3931.992
+],
+"rotY": -1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+105
+],
+"uid": 28673,
+"static": 3410,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.218
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6752.489,
+32.172,
+3984.569
+],
+"rotY": 0.9425,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+111,
+105
+],
+"uid": 35842,
+"static": 3411,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.752
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6680.08,
+31.514,
+3950.887
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao06_01.bsr",
+"part": null,
+"region": [
+111,
+105
+],
+"uid": 36865,
+"static": 3412,
+"modelKey": "bld_centerasia_pao06_01",
+"heightAboveGround": 10.404
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6792.349,
+32.009,
+4001.415
+],
+"rotY": 2.042,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao06_01.bsr",
+"part": null,
+"region": [
+111,
+105
+],
+"uid": 43010,
+"static": 3414,
+"modelKey": "bld_centerasia_pao06_01",
+"heightAboveGround": 10.601
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6617.036,
+31.295,
+4036.216
+],
+"rotY": -2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+112,
+106
+],
+"uid": 2,
+"static": 3415,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.398
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4103.786,
+97.156,
+4032.348
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 3640,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 12.754
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4091.448,
+97.156,
+4027.542
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 3640,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": -93.406
+},
+{
+"efp": "map/cj_pal_lamp_orange.efp",
+"fx": "effects/map/cj_pal_lamp_orange.json",
+"pos": [
+-4121.247,
+97.156,
+4033.285
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/ruins/taklamakan des/portal/ruin_takla_portal01_01.bsr",
+"part": null,
+"region": [
+120,
+105
+],
+"uid": 45057,
+"static": 3640,
+"modelKey": "bld_ruin_takla_portal01_01",
+"heightAboveGround": 7.7
+},
+{
+"efp": "map/cj_pal_potal_blue.efp",
+"fx": "effects/map/cj_pal_potal_blue.json",
+"pos": [
+-7776.298,
+39.272,
+4336.111
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/samarkand/samarkand_center_01.bsr",
+"part": null,
+"region": [
+107,
+107
+],
+"uid": 5121,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 12.272
+},
+{
+"efp": "map/cj_pal_potal_blue.efp",
+"fx": "effects/map/cj_pal_potal_blue.json",
+"pos": [
+-7776.298,
+35.389,
+4336.111
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/samarkand/samarkand_center_01.bsr",
+"part": null,
+"region": [
+107,
+107
+],
+"uid": 5121,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 8.389
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6798.808,
+32.406,
+4071.662
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 2049,
+"static": 3925,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.522
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6698.409,
+31.566,
+4064.144
+],
+"rotY": 2.042,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 4097,
+"static": 3926,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.52
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6625.354,
+31.295,
+4083.887
+],
+"rotY": -2.3562,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 13315,
+"static": 3933,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.322
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6631.303,
+21.229,
+4075.869
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 5122,
+"static": 3935,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.255
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6654.965,
+21.233,
+4061.389
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 5123,
+"static": 3936,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.253
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6660.76,
+21.241,
+4076.473
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 5124,
+"static": 3937,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.255
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6829.294,
+32.231,
+4130.662
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 9217,
+"static": 3938,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.325
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6645.814,
+31.295,
+4101.062
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+106
+],
+"uid": 13314,
+"static": 3941,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.315
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8224.562,
+53.566,
+4429.705
+],
+"rotY": 1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 18433,
+"static": 4095,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.851
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8214.002,
+53.574,
+4447.168
+],
+"rotY": 2.6704,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 18434,
+"static": 4097,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.824
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8230.227,
+46.788,
+4563.485
+],
+"rotY": 2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 43009,
+"static": 4102,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.917
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-8216.325,
+35.638,
+4541.287
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/oasis/karakorm/oas_kara_fire.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 34817,
+"static": null,
+"modelKey": null,
+"heightAboveGround": 0.054
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8191.039,
+46.092,
+4526.429
+],
+"rotY": -1.885,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 35841,
+"static": 4105,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.735
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-8190.127,
+46.417,
+4566.574
+],
+"rotY": -2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao06_01.bsr",
+"part": null,
+"region": [
+106,
+107
+],
+"uid": 44033,
+"static": 4106,
+"modelKey": "bld_centerasia_pao06_01",
+"heightAboveGround": 10.727
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7086.808,
+32.406,
+4359.662
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 2049,
+"static": 4246,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.522
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6986.409,
+31.566,
+4352.144
+],
+"rotY": 2.042,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 4097,
+"static": 4247,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 9.924
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6913.354,
+31.295,
+4371.887
+],
+"rotY": -2.3562,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 13315,
+"static": 4254,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.315
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6919.303,
+21.229,
+4363.869
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 5122,
+"static": 4256,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.249
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6942.965,
+21.233,
+4349.389
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 5123,
+"static": 4257,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.237
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6948.76,
+21.241,
+4364.473
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 5124,
+"static": 4258,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.254
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7117.294,
+32.231,
+4418.662
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 9217,
+"static": 4259,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.325
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6933.814,
+31.295,
+4389.062
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+110,
+107
+],
+"uid": 13314,
+"static": 4262,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.315
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6798.808,
+32.406,
+4359.662
+],
+"rotY": 2.1991,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 2049,
+"static": 4271,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.522
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6698.409,
+31.566,
+4352.144
+],
+"rotY": 2.042,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 4097,
+"static": 4272,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.52
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6625.354,
+31.295,
+4371.887
+],
+"rotY": -2.3562,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 13315,
+"static": 4279,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.315
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6631.303,
+21.229,
+4363.869
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 5122,
+"static": 4281,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.249
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6654.965,
+21.233,
+4349.389
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 5123,
+"static": 4282,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.253
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-6660.76,
+21.241,
+4364.473
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 5124,
+"static": 4283,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.261
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6829.294,
+32.231,
+4418.662
+],
+"rotY": 1.5708,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 9217,
+"static": 4284,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.325
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-6645.814,
+31.295,
+4389.062
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao02_01.bsr",
+"part": null,
+"region": [
+111,
+107
+],
+"uid": 13314,
+"static": 4287,
+"modelKey": "bld_centerasia_pao02_01",
+"heightAboveGround": 10.315
+},
+{
+"efp": "map/minga_smoke_b.efp",
+"fx": "effects/map/minga_smoke_b.json",
+"pos": [
+-8373.823,
+65.041,
+4722.324
+],
+"rotY": 2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/center asia_field_ob04_01.bsr",
+"part": null,
+"region": [
+105,
+108
+],
+"uid": 21505,
+"static": 4809,
+"modelKey": "bld_center_asia_field_ob04_01",
+"heightAboveGround": 19.601
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7416.379,
+37.821,
+4671.133
+],
+"rotY": -1.0996,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+109,
+108
+],
+"uid": 9217,
+"static": 4836,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.821
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7378.127,
+37.729,
+4744.335
+],
+"rotY": -1.7279,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao06_01.bsr",
+"part": null,
+"region": [
+109,
+108
+],
+"uid": 18433,
+"static": 4845,
+"modelKey": "bld_centerasia_pao06_01",
+"heightAboveGround": 10.537
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7461.049,
+37.76,
+4783.649
+],
+"rotY": 2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao09_01.bsr",
+"part": null,
+"region": [
+109,
+108
+],
+"uid": 24577,
+"static": 4847,
+"modelKey": "bld_centerasia_pao09_01",
+"heightAboveGround": 10.764
+},
+{
+"efp": "map/minga_smoke_s.efp",
+"fx": "effects/map/minga_smoke_s.json",
+"pos": [
+-7411.9,
+37.816,
+4821.303
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/central asia/pao/centerasia_pao07_01.bsr",
+"part": null,
+"region": [
+109,
+108
+],
+"uid": 33793,
+"static": 4853,
+"modelKey": "bld_centerasia_pao07_01",
+"heightAboveGround": 10.816
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9294.226,
+102.197,
+1481.698
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.717
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9161.471,
+117.85,
+1430.437
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 28.072
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9269.651,
+97.687,
+1413.118
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 8.043
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9293.177,
+97.633,
+1420.76
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 8.153
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9238.409,
+108.743,
+1401.294
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 19.174
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9268.193,
+97.585,
+1482.866
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 8.095
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9218.078,
+97.585,
+1466.903
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 7.816
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9227.617,
+108.743,
+1434.421
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 16.727
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9277.272,
+102.568,
+1484.869
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 13.078
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9232.8,
+102.568,
+1482.584
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.706
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9217.554,
+102.568,
+1476.147
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.873
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9209.882,
+102.568,
+1459.589
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 12.778
+},
+{
+"efp": "map/frame6.efp",
+"fx": "effects/map/frame6.json",
+"pos": [
+-9168.646,
+117.85,
+1438.222
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/west asia/rock mt/ferry/rock_mt_capture01.bsr",
+"part": null,
+"region": [
+102,
+96
+],
+"uid": 46081,
+"static": 28,
+"modelKey": "bld_rock_mt_capture01",
+"heightAboveGround": 28.07
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11297.398,
+-3.763,
+1628.806
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+97
+],
+"uid": 28673,
+"static": 86,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.205
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11281.504,
+-3.475,
+1660.375
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+97
+],
+"uid": 36865,
+"static": 105,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.499
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11249.449,
+-2.272,
+1709.179
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+97
+],
+"uid": 46081,
+"static": 154,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.194
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11561.522,
+-5.197,
+1804.807
+],
+"rotY": -2.3562,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+94,
+98
+],
+"uid": 13313,
+"static": 344,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 17.85
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11639.879,
+19.352,
+1902.8
+],
+"rotY": 0.3142,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+94,
+98
+],
+"uid": 27649,
+"static": 350,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.209
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11660.052,
+19.358,
+1924.515
+],
+"rotY": -2.5133,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+94,
+98
+],
+"uid": 35842,
+"static": 363,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 17.408
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11614.937,
+19.14,
+1937.158
+],
+"rotY": -2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+94,
+98
+],
+"uid": 36865,
+"static": 364,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.214
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11494.302,
+-6.196,
+1770.382
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+98
+],
+"uid": 1,
+"static": 396,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 17.944
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11291.935,
+-25.009,
+1848.247
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+95,
+98
+],
+"uid": 20484,
+"static": 463,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.306
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11249.591,
+-6.75,
+1859.707
+],
+"rotY": -2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+98
+],
+"uid": 21507,
+"static": 471,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.21
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11266.842,
+-24.944,
+1866.31
+],
+"rotY": 3.1416,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/artifact/ruins/tent/ruin_takla_tent04_01.bsr",
+"part": null,
+"region": [
+95,
+98
+],
+"uid": 21505,
+"static": 472,
+"modelKey": "prop_ruin_takla_tent04_01",
+"heightAboveGround": 0.246
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11286.615,
+-7.944,
+1937.626
+],
+"rotY": -2.9845,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+95,
+98
+],
+"uid": 36865,
+"static": 541,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.206
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11141.709,
+-5.68,
+1796.469
+],
+"rotY": -2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+96,
+98
+],
+"uid": 9217,
+"static": 584,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.247
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11054.153,
+-8.04,
+1871.034
+],
+"rotY": 2.8274,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+96,
+98
+],
+"uid": 19457,
+"static": 604,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 17.444
+},
+{
+"efp": "map/frame2.efp",
+"fx": "effects/map/frame2.json",
+"pos": [
+-11136.179,
+-7.794,
+1918.89
+],
+"rotY": -1.4137,
+"night": false,
+"birthMs": 0,
+"rotation": null,
+"bone": null,
+"object": "res/bldg/asia minor/evil_order/asiaminor_evil_lamp01_01.bsr",
+"part": null,
+"region": [
+96,
+98
+],
+"uid": 25602,
+"static": 615,
+"modelKey": "bld_asiaminor_evil_lamp01_01",
+"heightAboveGround": 18.209
+}
+],
+"statics_add": [
+{
+"modelKey": "prop_oas_kara_fire",
+"x": -8146.821,
+"z": 3901.872,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": 0.004,
+"source": "res/artifact/oasis/karakorm/oas_kara_fire.bsr"
+},
+{
+"modelKey": "prop_oas_kara_fire",
+"x": -8216.325,
+"z": 4541.325,
+"rotY": 3.142,
+"scale": [
+0.15,
+0.15,
+0.15
+],
+"yOffset": -0.017,
+"source": "res/artifact/oasis/karakorm/oas_kara_fire.bsr"
+}
+],
+"uv_scroll": {},
+"uv_scroll_$status": "record 0x10000 float 14 read as V scroll speed; unit (UV/s) and sign NOT proven (see JANGAN_WORLD_FX README)",
+"night_$status": "nocturne byte of the particle record; switching rule NOT proven (JANGAN_WORLD_FX C_daynight day_night.json nightRule)",
+"assets": {
+"effects": {
+"map/cj_pal_lamp_orange.efp": "client",
+"map/cj_pal_potal_blue.efp": "client",
+"map/frame2.efp": "client",
+"map/frame6.efp": "client",
+"map/minga_smoke_b.efp": "client",
+"map/minga_smoke_s.efp": "client"
+},
+"textures": {},
+"fxMeshes": {},
+"staticGlbs": {
+"prop_oas_kara_fire": "client",
+"prop_samarkand_center_01": "NEW"
+}
+}
+}

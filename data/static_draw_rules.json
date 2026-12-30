@@ -1,0 +1,344 @@
+{
+ "$source": "WATERFALL_DRAW_RULES.zip (VSRO FILE NEW 2026-10-17, client code FUN_00c626c0 / FUN_00c821f0 / FUN_00bf0890): ModPalette material record per part; no alpha test on record parts; colour = tex x lit diffuse x (2 MODULATE2X | 1 MODULATE); alphaSq parts have the texture alpha squared in the PNG (ALPHAOP MODULATE TEXTURE,TEXTURE)",
+ "skipped_alpha_test_plus_blend": [],
+ "rules": {
+  "prop_air_garden8_water|air_garden8_water01": {
+   "blend": "add",
+   "color": 1.16,
+   "zwrite": true,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE2X SELECTARG1(TEXTURE,TEXTURE)"
+  },
+  "prop_air_garden8_water|air_garden8_water02": {
+   "blend": "add",
+   "color": 1.16,
+   "zwrite": true,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE2X SELECTARG1(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall02|cj_waterfall02_01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall02|cj_waterfall02_02": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall02|cj_waterfall02_03": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall02|cj_waterfall02_04": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall02|cj_waterfall02_05": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_wf_dr|cj_wf_dr_01": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_wf_dr|cj_wf_dr_02": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_wf_dr|cj_wf_dr_03": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_wf_dr|cj_wf_dr_04": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_wf_dr|cj_wf_dr_05": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small01|dun_waterfall_s01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": true,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small01|dun_waterfall_s03": {
+   "blend": "add",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": true,
+   "src": "SRCALPHA/ONE MODULATE2X MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small03|dun_waterfall_s04": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": true,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small03|dun_waterfall_s05": {
+   "blend": "add",
+   "color": 0.58,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": true,
+   "src": "SRCALPHA/ONE MODULATE MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small04|dun_waterfall_s06": {
+   "blend": "add",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": true,
+   "src": "SRCALPHA/ONE MODULATE2X MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_dun_waterfall_small04|dun_waterfall_s07": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": true,
+   "cullNone": false,
+   "alphaSq": true,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X MODULATE(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall01|oa_ho_waterfall01_01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall01|oa_ho_waterfall01_01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall01|oa_ho_waterfall01_02": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall01|oa_ho_waterfall01_02": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall01|oa_ho_waterfall01_03": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall01|oa_ho_waterfall01_03": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall01|oa_ho_waterfall01_04": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall01|oa_ho_waterfall01_04": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_cj_waterfall01|oa_ho_waterfall01_05": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall01|oa_ho_waterfall01_05": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall02|oa_ho_waterfall02_01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall02|oa_ho_waterfall02_02": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall02|oa_ho_waterfall02_03": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall02|oa_ho_waterfall02_04": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_oa_ho_waterfall02|oa_ho_waterfall02_05": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": true,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle01|waterfall01": {
+   "blend": "mix",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle01|waterfall02-2": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle01|waterfall02": {
+   "blend": "mix",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle01|waterfall03": {
+   "blend": "add",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle02|waterfall01-1": {
+   "blend": "mix",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle02|waterfall02-2-1": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle02|waterfall02-1": {
+   "blend": "mix",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_waterfall_turtle02|waterfall04-1": {
+   "blend": "add",
+   "color": 2.0,
+   "zwrite": false,
+   "cullNone": false,
+   "alphaSq": false,
+   "src": "SRCALPHA/ONE MODULATE2X SELECTARG2(TEXTURE,TEXTURE)"
+  },
+  "prop_euro_esteuro_fountain01|euro_esteuro_fountain01": {
+   "blend": "mix",
+   "color": 1.16,
+   "zwrite": true,
+   "cullNone": true,
+   "alphaSq": false,
+   "shader": "alpha_test_blend",
+   "alphaRef": 128,
+   "src": "SRCALPHA/INVSRCALPHA MODULATE2X SELECTARG1(TEXTURE,TEXTURE) + ALPHATEST ref 128 GREATEREQUAL (record +0x50)"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "$source": "CONSTANTINOPLE_WORLD_FX MAPPING.json numbers.A.perEfp, copied as is",
+ "perEfp": {
+  "effects/map/bigx-mastree-star_big.json": {
+   "attachments": 9,
+   "night": 0,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_light.json": {
+   "attachments": 155,
+   "night": 155,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_orange.json": {
+   "attachments": 189,
+   "night": 189,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/cj_pal_lamp_orange_s.json": {
+   "attachments": 30,
+   "night": 30,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/euro_constan_center.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 25,
+   "meshTrisEach": 0,
+   "where": "NEW"
+  },
+  "effects/map/frame.json": {
+   "attachments": 28,
+   "night": 0,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/frame2.json": {
+   "attachments": 19,
+   "night": 0,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "where": "client"
+  },
+  "effects/map/light.json": {
+   "attachments": 8,
+   "night": 8,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/minga_smoke_b.json": {
+   "attachments": 37,
+   "night": 0,
+   "liveParticlesEach": 60,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/multugu-b.json": {
+   "attachments": 61,
+   "night": 0,
+   "liveParticlesEach": 60,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/pajang-b.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 4,
+   "where": "HOTAN_WORLD_FX/A_ambient/client/assets/fx/effects/map/pajang-b.json"
+  },
+  "effects/map/pokpomulbangul-m.json": {
+   "attachments": 3,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/pokpomulbangul.json": {
+   "attachments": 58,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "where": "client"
+  },
+  "effects/map/rock_mt_portal.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 28,
+   "meshTrisEach": 12,
+   "where": "NEW"
+  }
+ }
+}

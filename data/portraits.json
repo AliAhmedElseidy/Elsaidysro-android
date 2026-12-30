@@ -1,0 +1,18 @@
+{
+"chinaman_bogy": "char_ch_man2",
+"chinaman_fighter": "char_ch_man3",
+"chinaman_warrior": "char_ch_man13",
+"chinaman_adventurer": "char_ch_man1",
+"europeman_knight": "char_eu_man6",
+"europeman_warrior": "char_eu_man7",
+"europeman_gladiator": "char_eu_man8",
+"europeman_adventurer": "char_eu_man10",
+"chinawoman_fighter": "char_ch_woman4",
+"chinawoman_warrior": "char_ch_woman13",
+"chinawoman_adventurer": "char_ch_woman1",
+"chinawoman_kisaeng": "char_ch_woman7",
+"europewoman_knight": "char_eu_woman8",
+"europewoman_amazoness": "char_eu_woman7",
+"europewoman_gladiator": "char_eu_woman10",
+"europewoman_adventurer": "char_eu_woman9"
+}

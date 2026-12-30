@@ -1,0 +1,2833 @@
+{
+ "$source": "SKILL_WINDOW_AND_MOVES 2026-10-10 layout/masteries.json (1.188 skillmasterydata / skillgroup / _RefSkill UI_SkillColumn / UI_SkillRow)",
+ "tabs": {
+  "chinese": [
+   "Weapon",
+   "Force"
+  ],
+  "european": [
+   "Melee",
+   "Caster",
+   "Buff"
+  ]
+ },
+ "masteries": [
+  {
+   "id": "bicheon",
+   "name": "Bicheon",
+   "race": "chinese",
+   "tab": "Weapon",
+   "icon": "china/mastery_sword",
+   "groups": [
+    {
+     "name": "Smashing Sword Series",
+     "icon": "china/pack_sword_smash",
+     "cols": {
+      "0": {
+       "g": "sword_smash_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_smash_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_smash_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_smash_d",
+       "ours": true
+      },
+      "4": {
+       "g": "sword_smash_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Chain Sword Attack Series",
+     "icon": "china/pack_sword_chain",
+     "cols": {
+      "0": {
+       "g": "sword_chain_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_chain_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_chain_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_chain_d",
+       "ours": true
+      },
+      "4": {
+       "g": "sword_chain_e",
+       "ours": true
+      },
+      "5": {
+       "g": "sword_chain_f",
+       "ours": true
+      },
+      "6": {
+       "g": "sword_chain_g",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Shield Technique Series",
+     "icon": "china/pack_sword_shield",
+     "cols": {
+      "0": {
+       "g": "sword_shield_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_shield_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_shield_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_shield_d",
+       "ours": true
+      },
+      "4": {
+       "g": "sword_shield_e",
+       "ours": false
+      },
+      "5": {
+       "g": "sword_shield_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Blade Force Series",
+     "icon": "china/pack_sword_geomgi",
+     "cols": {
+      "0": {
+       "g": "sword_geomgi_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_geomgi_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_geomgi_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_geomgi_d",
+       "ours": true
+      },
+      "4": {
+       "g": "sword_geomgi_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Hidden Blade Series",
+     "icon": "china/pack_sword_knockdown",
+     "cols": {
+      "0": {
+       "g": "sword_knockdown_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_knockdown_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_knockdown_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_knockdown_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Killing Heaven Blade Series",
+     "icon": "china/pack_sword_downattack",
+     "cols": {
+      "0": {
+       "g": "sword_downattack_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_downattack_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_downattack_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_downattack_d",
+       "ours": false
+      },
+      "4": {
+       "g": "sword_downattack_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Sword Dance Series",
+     "icon": "china/pack_sword_special",
+     "cols": {
+      "0": {
+       "g": "sword_special_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_special_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_special_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_special_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Bicheon Force Series",
+     "icon": "china/pack_sword_shieldpd",
+     "cols": {
+      "0": {
+       "g": "sword_shieldpd_a",
+       "ours": true
+      },
+      "1": {
+       "g": "sword_shieldpd_b",
+       "ours": true
+      },
+      "2": {
+       "g": "sword_shieldpd_c",
+       "ours": true
+      },
+      "3": {
+       "g": "sword_shieldpd_d",
+       "ours": true
+      },
+      "4": {
+       "g": "sword_shieldpd_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Shield Protection Series (Passive)",
+     "icon": "china/pack_sword_passive",
+     "cols": {
+      "0": {
+       "g": "sword_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "heuksal",
+   "name": "Heuksal",
+   "race": "chinese",
+   "tab": "Weapon",
+   "icon": "china/mastery_spear",
+   "groups": [
+    {
+     "name": "Annihilating Blade Series",
+     "icon": "china/pack_spear_pierce",
+     "cols": {
+      "0": {
+       "g": "spear_pierce_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_pierce_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_pierce_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_pierce_d",
+       "ours": true
+      },
+      "4": {
+       "g": "spear_pierce_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Fanning Spear Series",
+     "icon": "china/pack_spear_spin",
+     "cols": {
+      "0": {
+       "g": "spear_spin_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_spin_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_spin_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_spin_d",
+       "ours": true
+      },
+      "4": {
+       "g": "spear_spin_e",
+       "ours": false
+      },
+      "5": {
+       "g": "spear_spin_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Heuksal Spear Series",
+     "icon": "china/pack_spear_frontarea",
+     "cols": {
+      "0": {
+       "g": "spear_frontarea_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_frontarea_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_frontarea_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_frontarea_d",
+       "ours": true
+      },
+      "4": {
+       "g": "spear_frontarea_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Soul Departs Spear Series",
+     "icon": "china/pack_spear_stun",
+     "cols": {
+      "0": {
+       "g": "spear_stun_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_stun_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_stun_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_stun_d",
+       "ours": true
+      },
+      "4": {
+       "g": "spear_stun_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Ghost Spear Attack Series",
+     "icon": "china/pack_spear_roundarea",
+     "cols": {
+      "0": {
+       "g": "spear_roundarea_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_roundarea_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_roundarea_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_roundarea_d",
+       "ours": false
+      },
+      "4": {
+       "g": "spear_roundarea_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Chain Spear Attack Series",
+     "icon": "china/pack_spear_chain",
+     "cols": {
+      "0": {
+       "g": "spear_chain_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_chain_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_chain_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_chain_d",
+       "ours": true
+      },
+      "4": {
+       "g": "spear_chain_e",
+       "ours": true
+      },
+      "5": {
+       "g": "spear_chain_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Flying Dragon Spear Series",
+     "icon": "china/pack_spear_shoot",
+     "cols": {
+      "0": {
+       "g": "spear_shoot_a",
+       "ours": true
+      },
+      "1": {
+       "g": "spear_shoot_b",
+       "ours": true
+      },
+      "2": {
+       "g": "spear_shoot_c",
+       "ours": true
+      },
+      "3": {
+       "g": "spear_shoot_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Cheolsam Force Series (Passive)",
+     "icon": "china/pack_spear_passive",
+     "cols": {
+      "0": {
+       "g": "spear_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "pacheon",
+   "name": "Pacheon",
+   "race": "chinese",
+   "tab": "Weapon",
+   "icon": "china/mastery_bow",
+   "groups": [
+    {
+     "name": "Anti Devil Bow Series",
+     "icon": "china/pack_bow_critical",
+     "cols": {
+      "0": {
+       "g": "bow_critical_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_critical_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_critical_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_critical_d",
+       "ours": true
+      },
+      "4": {
+       "g": "bow_critical_e",
+       "ours": false
+      },
+      "5": {
+       "g": "bow_critical_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Arrow Combo Attack Series",
+     "icon": "china/pack_bow_chain",
+     "cols": {
+      "0": {
+       "g": "bow_chain_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_chain_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_chain_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_chain_d",
+       "ours": true
+      },
+      "4": {
+       "g": "bow_chain_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Hawk Training Series",
+     "icon": "china/pack_bow_call",
+     "cols": {
+      "0": {
+       "g": "bow_call_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_call_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_call_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_call_d",
+       "ours": true
+      },
+      "4": {
+       "g": "bow_call_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Autumn Wind Arrow Series",
+     "icon": "china/pack_bow_pierce",
+     "cols": {
+      "0": {
+       "g": "bow_pierce_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_pierce_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_pierce_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_pierce_d",
+       "ours": true
+      },
+      "4": {
+       "g": "bow_pierce_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Pacheon Arrow Series",
+     "icon": "china/pack_bow_normal",
+     "cols": {
+      "0": {
+       "g": "bow_normal_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_normal_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_normal_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_normal_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Explosion Arrow Series",
+     "icon": "china/pack_bow_area",
+     "cols": {
+      "0": {
+       "g": "bow_area_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_area_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_area_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_area_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Strong Bow Series",
+     "icon": "china/pack_bow_power",
+     "cols": {
+      "0": {
+       "g": "bow_power_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_power_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_power_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_power_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Mind Bow Series",
+     "icon": "china/pack_bow_flow",
+     "cols": {
+      "0": {
+       "g": "bow_special_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bow_special_b",
+       "ours": true
+      },
+      "2": {
+       "g": "bow_special_c",
+       "ours": true
+      },
+      "3": {
+       "g": "bow_special_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Mind Concentration Series (Passive)",
+     "icon": "china/pack_bow_passive",
+     "cols": {
+      "0": {
+       "g": "bow_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cold",
+   "name": "Cold",
+   "race": "chinese",
+   "tab": "Force",
+   "icon": "china/mastery_cold",
+   "groups": [
+    {
+     "name": "Cold Force Series",
+     "icon": "china/pack_cold_gigongta",
+     "cols": {
+      "0": {
+       "g": "cold_gigongta_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_gigongta_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_gigongta_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_gigongta_d",
+       "ours": true
+      },
+      "4": {
+       "g": "cold_gigongta_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Frost Guard Series",
+     "icon": "china/pack_cold_ganggi",
+     "cols": {
+      "0": {
+       "g": "cold_ganggi_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_ganggi_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_ganggi_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_ganggi_d",
+       "ours": true
+      },
+      "4": {
+       "g": "cold_ganggi_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Cold Wave Attack Series",
+     "icon": "china/pack_cold_gigongjang",
+     "cols": {
+      "0": {
+       "g": "cold_gigongjang_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_gigongjang_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_gigongjang_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_gigongjang_d",
+       "ours": true
+      },
+      "4": {
+       "g": "cold_gigongjang_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Frost Wall Series",
+     "icon": "china/pack_cold_bingbyeok",
+     "cols": {
+      "0": {
+       "g": "cold_bingbyeok_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_bingbyeok_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_bingbyeok_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_bingbyeok_d",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Frost Nova Series",
+     "icon": "china/pack_cold_bingpan",
+     "cols": {
+      "0": {
+       "g": "cold_bingpan_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_bingpan_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_bingpan_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_bingpan_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Snow Storm Series",
+     "icon": "china/pack_cold_gigongsul",
+     "cols": {
+      "0": {
+       "g": "cold_gigongsul_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_gigongsul_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_gigongsul_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_gigongsul_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Snow Shield Series",
+     "icon": "china/pack_cold_subsul",
+     "cols": {
+      "0": {
+       "g": "cold_shield_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cold_shield_b",
+       "ours": true
+      },
+      "2": {
+       "g": "cold_shield_c",
+       "ours": true
+      },
+      "3": {
+       "g": "cold_shield_d",
+       "ours": true
+      },
+      "4": {
+       "g": "cold_shield_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Cold Armor Series (Passive)",
+     "icon": "china/pack_cold_passive",
+     "cols": {
+      "0": {
+       "g": "cold_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning",
+   "race": "chinese",
+   "tab": "Force",
+   "icon": "china/mastery_lightning",
+   "groups": [
+    {
+     "name": "Thunder Force Series",
+     "icon": "china/pack_lightning_gigongta",
+     "cols": {
+      "0": {
+       "g": "lightning_gigongta_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_gigongta_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_gigongta_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_gigongta_d",
+       "ours": true
+      },
+      "4": {
+       "g": "lightning_gigongta_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Piercing Force Series",
+     "icon": "china/pack_lightning_gwantong",
+     "cols": {
+      "0": {
+       "g": "lightning_gwantong_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_gwantong_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_gwantong_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_gwantong_d",
+       "ours": true
+      },
+      "4": {
+       "g": "lightning_gwantong_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Thunder Walk Series",
+     "icon": "china/pack_lightning_gyeonggong",
+     "cols": {
+      "0": {
+       "g": "lightning_gyeonggong_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_gyeonggong_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_gyeonggong_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_gyeonggong_d",
+       "ours": true
+      },
+      "4": {
+       "g": "lightning_gyeonggong_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Lion Shout Series",
+     "icon": "china/pack_lightning_chundung",
+     "cols": {
+      "0": {
+       "g": "lightning_chundung_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_chundung_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_chundung_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_chundung_d",
+       "ours": true
+      },
+      "4": {
+       "g": "lightning_chundung_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Concentration Series",
+     "icon": "china/pack_lightning_jipjung",
+     "cols": {
+      "0": {
+       "g": "lightning_jipjung_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_jipjung_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_jipjung_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_jipjung_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Thunderbolt Force Series",
+     "icon": "china/pack_lightning_storm",
+     "cols": {
+      "0": {
+       "g": "lightning_storm_a",
+       "ours": true
+      },
+      "1": {
+       "g": "lightning_storm_b",
+       "ours": true
+      },
+      "2": {
+       "g": "lightning_storm_c",
+       "ours": true
+      },
+      "3": {
+       "g": "lightning_storm_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Heaven's Force Series",
+     "icon": "china/pack_lightning_passive",
+     "cols": {
+      "0": {
+       "g": "lightning_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "race": "chinese",
+   "tab": "Force",
+   "icon": "china/mastery_fire",
+   "groups": [
+    {
+     "name": "Fire Force Series",
+     "icon": "china/pack_fire_gigongta",
+     "cols": {
+      "0": {
+       "g": "fire_gigongta_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_gigongta_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_gigongta_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_gigongta_d",
+       "ours": true
+      },
+      "4": {
+       "g": "fire_gigongta_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Fire Shield Series",
+     "icon": "china/pack_fire_shield",
+     "cols": {
+      "0": {
+       "g": "fire_shield_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_shield_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_shield_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_shield_d",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Flame Body Series",
+     "icon": "china/pack_fire_gongup",
+     "cols": {
+      "0": {
+       "g": "fire_gongup_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_gongup_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_gongup_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_gongup_d",
+       "ours": true
+      },
+      "4": {
+       "g": "fire_gongup_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Fire Protection Series",
+     "icon": "china/pack_fire_ganggi",
+     "cols": {
+      "0": {
+       "g": "fire_ganggi_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_ganggi_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_ganggi_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_ganggi_d",
+       "ours": true
+      },
+      "4": {
+       "g": "fire_ganggi_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Fire Wall Series",
+     "icon": "china/pack_fire_hwabyeok",
+     "cols": {
+      "0": {
+       "g": "fire_hwabyeok_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_hwabyeok_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_hwabyeok_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_hwabyeok_d",
+       "ours": false
+      },
+      "4": {
+       "g": "fire_hwabyeok_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Flame Wave Series",
+     "icon": "china/pack_fire_gigongsul",
+     "cols": {
+      "0": {
+       "g": "fire_gigongsul_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_gigongsul_b",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_gigongsul_c",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_gigongsul_d",
+       "ours": true
+      },
+      "4": {
+       "g": "fire_gigongsul_e",
+       "ours": false
+      },
+      "5": {
+       "g": "fire_gigongsul_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Fire Combustion Series.",
+     "icon": "china/pack_fire_balhwa",
+     "cols": {
+      "0": {
+       "g": "fire_descry_a",
+       "ours": true
+      },
+      "1": {
+       "g": "fire_detect_a",
+       "ours": true
+      },
+      "2": {
+       "g": "fire_descry_b",
+       "ours": true
+      },
+      "3": {
+       "g": "fire_detect_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Flame Devil Force Series (Passive)",
+     "icon": "china/pack_fire_passive",
+     "cols": {
+      "0": {
+       "g": "fire_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "force",
+   "name": "Force",
+   "race": "chinese",
+   "tab": "Force",
+   "icon": "china/mastery_water",
+   "groups": [
+    {
+     "name": "Self Heal Series",
+     "icon": "china/pack_water_selfheal",
+     "cols": {
+      "0": {
+       "g": "water_selfheal_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_selfheal_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_selfheal_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_selfheal_d",
+       "ours": true
+      },
+      "4": {
+       "g": "water_selfheal_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Force Cure Series",
+     "icon": "china/pack_water_cure",
+     "cols": {
+      "0": {
+       "g": "water_cure_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_cure_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_cure_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_cure_d",
+       "ours": true
+      },
+      "4": {
+       "g": "water_cure_e",
+       "ours": false
+      },
+      "5": {
+       "g": "water_cure_f",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Cure Therapy Series",
+     "icon": "china/pack_water_allcure",
+     "cols": {
+      "0": {
+       "g": "water_curearea_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_curearea_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_curearea_c",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Heal Series",
+     "icon": "china/pack_water_heal",
+     "cols": {
+      "0": {
+       "g": "water_heal_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_heal_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_heal_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_heal_d",
+       "ours": true
+      },
+      "4": {
+       "g": "water_heal_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Rebirth Art Series",
+     "icon": "china/pack_water_resurrection",
+     "cols": {
+      "0": {
+       "g": "water_resurrection_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_resurrection_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_resurrection_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_resurrection_d",
+       "ours": true
+      },
+      "4": {
+       "g": "water_resurrection_e",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Natural Therapy Series",
+     "icon": "china/pack_water_harmony",
+     "cols": {
+      "0": {
+       "g": "water_harmony_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_harmony_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_harmony_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_harmony_d",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Vital Spot Attack Series",
+     "icon": "china/pack_water_cancel",
+     "cols": {
+      "0": {
+       "g": "water_cancel_a",
+       "ours": true
+      },
+      "1": {
+       "g": "water_cancel_b",
+       "ours": true
+      },
+      "2": {
+       "g": "water_cancel_c",
+       "ours": true
+      },
+      "3": {
+       "g": "water_cancel_d",
+       "ours": true
+      },
+      "4": {
+       "g": "water_cancel_e",
+       "ours": true
+      },
+      "5": {
+       "g": "water_cancel_f",
+       "ours": false
+      },
+      "6": {
+       "g": "water_cancel_g",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Force Increasing Series(Passive)",
+     "icon": "china/pack_water_passive",
+     "cols": {
+      "0": {
+       "g": "water_passive_a",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "race": "european",
+   "tab": "Melee",
+   "icon": "europe/eu_warrior",
+   "groups": [
+    {
+     "name": "Frenzy Buster",
+     "icon": "europe/pack_frenzy",
+     "cols": {
+      "0": {
+       "g": "warrior_frenzya_tount_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_frenzya_health_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_frenzya_detect_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_frenzya_tount_sprint_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warrior_frenzya_physical_block_a",
+       "ours": true
+      },
+      "5": {
+       "g": "warrior_frenzya_tount_area_a",
+       "ours": true
+      },
+      "6": {
+       "g": "warrior_frenzya_masical_block_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Guard Barrier",
+     "icon": "europe/pack_guard",
+     "cols": {
+      "0": {
+       "g": "warrior_guarda_divide_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_guarda_physical_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_guarda_magic_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_guarda_aggro_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warrior_guarda_intercept_a",
+       "ours": true
+      },
+      "5": {
+       "g": "warrior_guarda_magic_block_a",
+       "ours": true
+      },
+      "6": {
+       "g": "warrior_guarda_all_block_a",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "One-handed Lord",
+     "icon": "europe/pack_onehand_lord",
+     "cols": {
+      "0": {
+       "g": "warrior_shieldp_attack_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_shieldp_defense_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_shieldp_block_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_shieldp_criticaldown_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "One-handed Sword",
+     "icon": "europe/pack_onehand",
+     "cols": {
+      "0": {
+       "g": "warrior_onehanda_strike_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_onehanda_shield_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_onehanda_pierce_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_onehanda_critical_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warrior_onehanda_shield_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warrior_onehanda_pierce_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warrior_onehanda_critical_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Two-handed Lord",
+     "icon": "europe/pack_twohand_lord",
+     "cols": {
+      "0": {
+       "g": "warrior_twohandp_attack_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_twohandp_criticalup_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_twohandp_return_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Two-handed Sword",
+     "icon": "europe/pack_twohand",
+     "cols": {
+      "0": {
+       "g": "warrior_twohanda_dash_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_twohanda_rising_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_frenzya_damage_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_twohanda_charge_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warrior_twohanda_cry_a",
+       "ours": true
+      },
+      "5": {
+       "g": "warrior_twohanda_charge_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warrior_twohanda_cry_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dual Lord",
+     "icon": "europe/pack_dual_lord",
+     "cols": {
+      "0": {
+       "g": "warrior_dualp_attack_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_dualp_hitrate_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_dualp_abnormal_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_frenzya_defense_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dual Axe",
+     "icon": "europe/pack_dual",
+     "cols": {
+      "0": {
+       "g": "warrior_duala_cross_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warrior_duala_twist_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warrior_duala_stun_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warrior_duala_counter_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warrior_duala_whirlwind_a",
+       "ours": true
+      },
+      "5": {
+       "g": "warrior_duala_twist_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warrior_duala_counter_b",
+       "ours": true
+      },
+      "7": {
+       "g": "warrior_duala_whirlwind_b",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "race": "european",
+   "tab": "Melee",
+   "icon": "europe/eu_rog",
+   "groups": [
+    {
+     "name": "Stealth Expert",
+     "icon": "europe/pack_stealth_expert",
+     "cols": {
+      "0": {
+       "g": "rog_stealthp_time_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Stealth",
+     "icon": "europe/pack_stealth",
+     "cols": {
+      "0": {
+       "g": "rog_stealtha_change_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_stealtha_hiding_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_stealtha_detect_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_stealtha_point_a",
+       "ours": true
+      },
+      "4": {
+       "g": "rog_stealtha_change_b",
+       "ours": true
+      },
+      "5": {
+       "g": "rog_stealtha_hiding_b",
+       "ours": true
+      },
+      "6": {
+       "g": "rog_stealtha_detect_b",
+       "ours": true
+      },
+      "7": {
+       "g": "rog_stealtha_point_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Poison",
+     "icon": "europe/pack_poison",
+     "cols": {
+      "0": {
+       "g": "rog_poisona_blade_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_poisona_guard_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_poisona_round_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_poisona_field_a",
+       "ours": true
+      },
+      "4": {
+       "g": "rog_poisona_blade_b",
+       "ours": true
+      },
+      "5": {
+       "g": "rog_poisona_guard_b",
+       "ours": true
+      },
+      "6": {
+       "g": "rog_poisona_round_b",
+       "ours": false
+      },
+      "7": {
+       "g": "rog_poisona_field_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Mask Change",
+     "icon": "europe/pack_mask",
+     "cols": {
+      "0": {
+       "g": "rog_transforma_mask_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_transforma_duple_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_transforma_mask_b",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_transforma_duple_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Crossbow Expert",
+     "icon": "europe/pack_cross_expert",
+     "cols": {
+      "0": {
+       "g": "rog_bowp_damage_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_bowp_range_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_bowp_absorb_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_bowp_mad_bow_up_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Crossbow",
+     "icon": "europe/pack_crossbow",
+     "cols": {
+      "0": {
+       "g": "rog_bowa_power_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_bowa_fast_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_bowa_range_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_bowa_knock_a",
+       "ours": true
+      },
+      "4": {
+       "g": "rog_bowa_power_b",
+       "ours": true
+      },
+      "5": {
+       "g": "rog_bowa_fast_b",
+       "ours": true
+      },
+      "6": {
+       "g": "rog_bowa_range_b",
+       "ours": true
+      },
+      "7": {
+       "g": "rog_bowa_knock_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Silent Expert",
+     "icon": "europe/pack_silent",
+     "cols": {
+      "0": {
+       "g": "rog_pois_dagp_damage_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_pois_dagp_hitrate_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_pois_dagp_poison_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_pois_dagp_maintain_a",
+       "ours": true
+      },
+      "4": {
+       "g": "rog_stealthp_damage_a",
+       "ours": true
+      },
+      "5": {
+       "g": "rog_stealthp_mspeed_a",
+       "ours": true
+      },
+      "6": {
+       "g": "rog_pois_dagp_daggar_up_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dagger Charge",
+     "icon": "europe/pack_dagger",
+     "cols": {
+      "0": {
+       "g": "rog_daggera_chain_a",
+       "ours": true
+      },
+      "1": {
+       "g": "rog_daggera_wound_a",
+       "ours": true
+      },
+      "2": {
+       "g": "rog_daggera_speed_a",
+       "ours": true
+      },
+      "3": {
+       "g": "rog_daggera_screw_a",
+       "ours": true
+      },
+      "4": {
+       "g": "rog_daggera_slash_a",
+       "ours": true
+      },
+      "5": {
+       "g": "rog_stealtha_attack_a",
+       "ours": true
+      },
+      "6": {
+       "g": "rog_daggera_wound_b",
+       "ours": true
+      },
+      "7": {
+       "g": "rog_daggera_slash_b",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "wizard",
+   "name": "Wizard",
+   "race": "european",
+   "tab": "Caster",
+   "icon": "europe/eu_wizard",
+   "groups": [
+    {
+     "name": "Natural Spirit",
+     "icon": "europe/pack_natural",
+     "cols": {
+      "0": {
+       "g": "wizard_spiritp_earth_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_spiritp_cold_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_spiritp_fire_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_spiritp_psychic_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Force Mental",
+     "icon": "europe/pack_force",
+     "cols": {
+      "0": {
+       "g": "wizard_manap_decrease_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_mentala_damageup_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_manap_range_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_mentala_damageup_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Earth Mentalist",
+     "icon": "europe/pack_earth",
+     "cols": {
+      "0": {
+       "g": "wizard_eartha_point_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_eartha_abnormal_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_eartha_area_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_eartha_guard_a",
+       "ours": true
+      },
+      "4": {
+       "g": "wizard_eartha_point_b",
+       "ours": true
+      },
+      "5": {
+       "g": "wizard_eartha_abnormal_b",
+       "ours": true
+      },
+      "6": {
+       "g": "wizard_eartha_area_b",
+       "ours": true
+      },
+      "7": {
+       "g": "wizard_eartha_guard_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Cold Mentalist",
+     "icon": "europe/pack_cold",
+     "cols": {
+      "0": {
+       "g": "wizard_colda_point_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_colda_manadry_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_colda_area_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_colda_invisible_a",
+       "ours": true
+      },
+      "4": {
+       "g": "wizard_colda_point_b",
+       "ours": true
+      },
+      "5": {
+       "g": "wizard_colda_manadry_b",
+       "ours": true
+      },
+      "6": {
+       "g": "wizard_colda_area_b",
+       "ours": true
+      },
+      "7": {
+       "g": "wizard_colda_invisible_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Fire Mentalist",
+     "icon": "europe/pack_fire",
+     "cols": {
+      "0": {
+       "g": "wizard_firea_point_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_firea_trap_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_firea_spray_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_firea_detect_a",
+       "ours": true
+      },
+      "4": {
+       "g": "wizard_firea_point_b",
+       "ours": true
+      },
+      "5": {
+       "g": "wizard_firea_trap_b",
+       "ours": true
+      },
+      "6": {
+       "g": "wizard_firea_spray_b",
+       "ours": true
+      },
+      "7": {
+       "g": "wizard_firea_detect_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Lightning Mentalist",
+     "icon": "europe/pack_light",
+     "cols": {
+      "0": {
+       "g": "wizard_psychica_light_a",
+       "ours": true
+      },
+      "1": {
+       "g": "wizard_psychica_untouch_a",
+       "ours": true
+      },
+      "2": {
+       "g": "wizard_psychica_area_a",
+       "ours": true
+      },
+      "3": {
+       "g": "wizard_psychica_teleport_a",
+       "ours": true
+      },
+      "4": {
+       "g": "wizard_psychica_light_b",
+       "ours": true
+      },
+      "5": {
+       "g": "wizard_psychica_untouch_b",
+       "ours": true
+      },
+      "6": {
+       "g": "wizard_psychica_area_b",
+       "ours": true
+      },
+      "7": {
+       "g": "wizard_psychica_teleport_b",
+       "ours": true
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "race": "european",
+   "tab": "Caster",
+   "icon": "europe/eu_warlock",
+   "groups": [
+    {
+     "name": "Mind Control",
+     "icon": "europe/pack_mind",
+     "cols": {
+      "0": {
+       "g": "warlock_mindp_damage_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_mindp_maintain_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dark Mentalist",
+     "icon": "europe/pack_mental",
+     "cols": {
+      "0": {
+       "g": "warlock_dota_burn_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_dota_poison_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_dota_blooding_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_dota_disease_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warlock_dota_burn_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warlock_dota_poison_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warlock_dota_blooding_b",
+       "ours": true
+      },
+      "7": {
+       "g": "warlock_dota_disease_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Raze",
+     "icon": "europe/pack_raze",
+     "cols": {
+      "0": {
+       "g": "warlock_razea_physical_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_razea_magical_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_razea_str_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_razea_int_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warlock_razea_physical_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warlock_razea_magical_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warlock_razea_str_b",
+       "ours": false
+      },
+      "7": {
+       "g": "warlock_razea_int_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Bloody Swarm",
+     "icon": "europe/pack_dark",
+     "cols": {
+      "0": {
+       "g": "warlock_bloodp_damage_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_bloodp_trapdamage_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Blood",
+     "icon": "europe/pack_blood",
+     "cols": {
+      "0": {
+       "g": "warlock_blooda_point_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_blooda_explosion_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_blooda_point_b",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_blooda_explosion_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Soul Pressure",
+     "icon": "europe/pack_soul",
+     "cols": {
+      "0": {
+       "g": "warlock_soula_stun_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_confusiona_range_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_confusiona_illusion_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_soula_stun_b",
+       "ours": true
+      },
+      "4": {
+       "g": "warlock_confusiona_illusion_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warlock_confusiona_range_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Evil Swell",
+     "icon": "europe/pack_steelp",
+     "cols": {
+      "0": {
+       "g": "warlock_bloodp_increase_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Cruel Spell",
+     "icon": "europe/pack_steela",
+     "cols": {
+      "0": {
+       "g": "warlock_blooda_lifedrain_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_soula_chaos_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_soula_stunlink_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_soula_return_a",
+       "ours": true
+      },
+      "4": {
+       "g": "warlock_blooda_lifedrain_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warlock_soula_chaos_b",
+       "ours": true
+      },
+      "6": {
+       "g": "warlock_soula_return_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dim Haze",
+     "icon": "europe/pack_cruel",
+     "cols": {
+      "0": {
+       "g": "warlock_soula_mez_a",
+       "ours": true
+      },
+      "1": {
+       "g": "warlock_confusiona_heal_a",
+       "ours": true
+      },
+      "2": {
+       "g": "warlock_confusiona_aggrolow_a",
+       "ours": true
+      },
+      "3": {
+       "g": "warlock_soula_mez_b",
+       "ours": true
+      },
+      "4": {
+       "g": "warlock_confusiona_aggrolow_b",
+       "ours": true
+      },
+      "5": {
+       "g": "warlock_confusiona_heal_b",
+       "ours": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "bard",
+   "name": "Bard",
+   "race": "european",
+   "tab": "Buff",
+   "icon": "europe/eu_bard",
+   "groups": [
+    {
+     "name": "Bards Dream",
+     "icon": "europe/pack_dream",
+     "cols": {
+      "0": {
+       "g": "bard_musicp_attpoint_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_musicp_range_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_danacep_mana_a",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_musicp_reinforce_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Battle Chord",
+     "icon": "europe/pack_battle",
+     "cols": {
+      "0": {
+       "g": "bard_battlaa_damage_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_battlaa_explosion_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_battlaa_mpsteal_a",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_battlaa_damage_b",
+       "ours": true
+      },
+      "4": {
+       "g": "bard_battlaa_explosion_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Music Pleasure",
+     "icon": "europe/pack_music",
+     "cols": {
+      "0": {
+       "g": "bard_speedupa_mspeed_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_battlaa_guard_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_battlaa_guard_b",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_speedupa_hitrate_a",
+       "ours": true
+      },
+      "4": {
+       "g": "bard_speedupa_mspeed_b",
+       "ours": true
+      },
+      "5": {
+       "g": "bard_speedupa_hitrate_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Melody",
+     "icon": "europe/pack_melody",
+     "cols": {
+      "0": {
+       "g": "bard_battlaa_root_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_recovera_abnormal_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_forgeta_target_a",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_recovera_abnormaltime_a",
+       "ours": true
+      },
+      "4": {
+       "g": "bard_battlaa_root_b",
+       "ours": true
+      },
+      "5": {
+       "g": "bard_forgeta_target_b",
+       "ours": false
+      },
+      "6": {
+       "g": "bard_recovera_abnormal_b",
+       "ours": false
+      },
+      "7": {
+       "g": "bard_recovera_abnormaltime_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Sound",
+     "icon": "europe/pack_sound",
+     "cols": {
+      "0": {
+       "g": "bard_forgeta_mpabsorb_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_recovera_mpheal_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_forgeta_attack_a",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_recovera_manatrans_a",
+       "ours": true
+      },
+      "4": {
+       "g": "bard_forgeta_aggro_a",
+       "ours": true
+      },
+      "5": {
+       "g": "bard_forgeta_mpabsorb_b",
+       "ours": true
+      },
+      "6": {
+       "g": "bard_recovera_manatrans_b",
+       "ours": true
+      },
+      "7": {
+       "g": "bard_recovera_mpheal_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Beautiful Life",
+     "icon": "europe/pack_beautiful",
+     "cols": {
+      "0": {
+       "g": "bard_danacep_range_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_danacep_defense_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Dancing Concert",
+     "icon": "europe/pack_dance",
+     "cols": {
+      "0": {
+       "g": "bard_dancea_warrior_a",
+       "ours": true
+      },
+      "1": {
+       "g": "bard_dancea_caster_a",
+       "ours": true
+      },
+      "2": {
+       "g": "bard_dancea_cleric_a",
+       "ours": true
+      },
+      "3": {
+       "g": "bard_dancea_rog_a",
+       "ours": true
+      },
+      "4": {
+       "g": "bard_dancea_warrior_b",
+       "ours": true
+      },
+      "5": {
+       "g": "bard_dancea_caster_b",
+       "ours": true
+      },
+      "6": {
+       "g": "bard_dancea_cleric_b",
+       "ours": false
+      },
+      "7": {
+       "g": "bard_dancea_rog_b",
+       "ours": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cleric",
+   "name": "Cleric",
+   "race": "european",
+   "tab": "Buff",
+   "icon": "europe/eu_cleric",
+   "groups": [
+    {
+     "name": "Divine Creed",
+     "icon": "europe/pack_attack",
+     "cols": {
+      "0": {
+       "g": "cleric_praisep_damage_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Cardinal Praise",
+     "icon": "europe/pack_common",
+     "cols": {
+      "0": {
+       "g": "cleric_battlea_cross_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_heala_target_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_rebirtha_target_a",
+       "ours": true
+      },
+      "3": {
+       "g": "cleric_sainta_innocent_a",
+       "ours": true
+      },
+      "4": {
+       "g": "cleric_battlea_cross_b",
+       "ours": true
+      },
+      "5": {
+       "g": "cleric_heala_target_b",
+       "ours": true
+      },
+      "6": {
+       "g": "cleric_rebirtha_target_b",
+       "ours": true
+      },
+      "7": {
+       "g": "cleric_sainta_innocent_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Mental Culture",
+     "icon": "europe/pack_divine",
+     "cols": {
+      "0": {
+       "g": "cleric_praisep_heal_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Mortal Recovery",
+     "icon": "europe/pack_over",
+     "cols": {
+      "0": {
+       "g": "cleric_battlea_overheal_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_battlea_overheal_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Recovery",
+     "icon": "europe/pack_recover",
+     "cols": {
+      "0": {
+       "g": "cleric_heala_group_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_heala_divide_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_heala_cycle_a",
+       "ours": true
+      },
+      "3": {
+       "g": "cleric_heala_group_b",
+       "ours": true
+      },
+      "4": {
+       "g": "cleric_heala_divide_b",
+       "ours": true
+      },
+      "5": {
+       "g": "cleric_heala_cycle_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Blessed Recovery",
+     "icon": "europe/pack_holy",
+     "cols": {
+      "0": {
+       "g": "cleric_recoverya_healshield_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_recoverya_target_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_recoverya_group_a",
+       "ours": true
+      },
+      "3": {
+       "g": "cleric_recoverya_quick_a",
+       "ours": true
+      },
+      "4": {
+       "g": "cleric_recoverya_target_b",
+       "ours": true
+      },
+      "5": {
+       "g": "cleric_recoverya_group_b",
+       "ours": false
+      },
+      "6": {
+       "g": "cleric_recoverya_quick_b",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Resurrection",
+     "icon": "europe/pack_resuscitation",
+     "cols": {
+      "0": {
+       "g": "cleric_rebirtha_group_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_rebirtha_special_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_rebirtha_group_b",
+       "ours": false
+      },
+      "3": {
+       "g": "cleric_rebirtha_special_a_buff",
+       "ours": false
+      }
+     }
+    },
+    {
+     "name": "Glory",
+     "icon": "europe/pack_glory",
+     "cols": {
+      "0": {
+       "g": "cleric_praisep_ability_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_gloryp_physical_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_gloryp_magical_a",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Sacrifice",
+     "icon": "europe/pack_cross",
+     "cols": {
+      "0": {
+       "g": "cleric_battlea_sacrifice_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_battlea_sacrifice_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Saint Prayer",
+     "icon": "europe/pack_saint",
+     "cols": {
+      "0": {
+       "g": "cleric_sainta_abnormal_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_battlea_root_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_sainta_abnormal_b",
+       "ours": true
+      },
+      "3": {
+       "g": "cleric_battlea_root_b",
+       "ours": true
+      }
+     }
+    },
+    {
+     "name": "Blessing",
+     "icon": "europe/pack_bless",
+     "cols": {
+      "0": {
+       "g": "cleric_blessa_str_a",
+       "ours": true
+      },
+      "1": {
+       "g": "cleric_blessa_int_a",
+       "ours": true
+      },
+      "2": {
+       "g": "cleric_blessa_physical_a",
+       "ours": true
+      },
+      "3": {
+       "g": "cleric_blessa_magical_a",
+       "ours": true
+      },
+      "4": {
+       "g": "cleric_blessa_str_b",
+       "ours": true
+      },
+      "5": {
+       "g": "cleric_blessa_int_b",
+       "ours": true
+      },
+      "6": {
+       "g": "cleric_blessa_physical_b",
+       "ours": true
+      },
+      "7": {
+       "g": "cleric_blessa_magical_b",
+       "ours": false
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

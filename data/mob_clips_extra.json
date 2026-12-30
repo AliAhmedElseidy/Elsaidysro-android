@@ -1,0 +1,409 @@
+{
+ "_meta": {
+  "source": "MOBS_5ZONES / MOBS_JANGAN_SPOTS (clean vSRO 1.188): clips our models lack or carry a wrong motion for; file = assets/anims/mobs/mob_<glb>.glb (plain bone nodes, retargeted by name)"
+ },
+ "ong": {
+  "file": "res://assets/anims/mobs/mob_ong.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   },
+   {
+    "name": "wakeup",
+    "clip": "default_65"
+   }
+  ]
+ },
+ "ong_clon": {
+  "file": "res://assets/anims/mobs/mob_ong.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   },
+   {
+    "name": "wakeup",
+    "clip": "default_65"
+   }
+  ]
+ },
+ "ong_clon2": {
+  "file": "res://assets/anims/mobs/mob_ong.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   },
+   {
+    "name": "wakeup",
+    "clip": "default_65"
+   }
+  ]
+ },
+ "stoneghost": {
+  "file": "res://assets/anims/mobs/mob_stoneghost.glb",
+  "clips": [
+   {
+    "name": "attack03",
+    "clip": "default_16"
+   },
+   {
+    "name": "attack04",
+    "clip": "default_17"
+   },
+   {
+    "name": "attack05",
+    "clip": "default_183"
+   },
+   {
+    "name": "attack06",
+    "clip": "default_184"
+   }
+  ]
+ },
+ "stoneghost_clon": {
+  "file": "res://assets/anims/mobs/mob_stoneghost.glb",
+  "clips": [
+   {
+    "name": "attack03",
+    "clip": "default_16"
+   },
+   {
+    "name": "attack04",
+    "clip": "default_17"
+   },
+   {
+    "name": "attack05",
+    "clip": "default_183"
+   },
+   {
+    "name": "attack06",
+    "clip": "default_184"
+   }
+  ]
+ },
+ "tombstone": {
+  "file": "res://assets/anims/mobs/mob_tombstone.glb",
+  "clips": [
+   {
+    "name": "stand01",
+    "clip": "default_0"
+   },
+   {
+    "name": "walk",
+    "clip": "default_1"
+   },
+   {
+    "name": "run",
+    "clip": "default_7"
+   },
+   {
+    "name": "stun",
+    "clip": "default_79"
+   }
+  ]
+ },
+ "tombstone_clon": {
+  "file": "res://assets/anims/mobs/mob_tombstone.glb",
+  "clips": [
+   {
+    "name": "stand01",
+    "clip": "default_0"
+   },
+   {
+    "name": "walk",
+    "clip": "default_1"
+   },
+   {
+    "name": "run",
+    "clip": "default_7"
+   },
+   {
+    "name": "stun",
+    "clip": "default_79"
+   }
+  ]
+ },
+ "waterghost": {
+  "file": "res://assets/anims/mobs/mob_waterghost.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   }
+  ]
+ },
+ "waterghost_clon": {
+  "file": "res://assets/anims/mobs/mob_waterghost.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   }
+  ]
+ },
+ "lion": {
+  "file": "res://assets/anims/mobs/mob_lion.glb",
+  "clips": [
+   {
+    "name": "die",
+    "clip": "default_4"
+   },
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   },
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "lion_clon": {
+  "file": "res://assets/anims/mobs/mob_lion.glb",
+  "clips": [
+   {
+    "name": "die",
+    "clip": "default_4"
+   },
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   },
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "siren": {
+  "file": "res://assets/anims/mobs/mob_siren.glb",
+  "clips": [
+   {
+    "name": "down",
+    "clip": "default_62"
+   },
+   {
+    "name": "down_die",
+    "clip": "default_66"
+   }
+  ]
+ },
+ "siren_clon": {
+  "file": "res://assets/anims/mobs/mob_siren.glb",
+  "clips": [
+   {
+    "name": "down",
+    "clip": "default_62"
+   },
+   {
+    "name": "down_die",
+    "clip": "default_66"
+   }
+  ]
+ },
+ "isyutaru": {
+  "file": "res://assets/anims/mobs/mob_isyutaru.glb",
+  "clips": [
+   {
+    "name": "damage02",
+    "clip": "default_9",
+    "hard": true
+   }
+  ]
+ },
+ "penon_f": {
+  "file": "res://assets/anims/mobs/mob_penon_f.glb",
+  "clips": [
+   {
+    "name": "attack01",
+    "clip": "default_2"
+   },
+   {
+    "name": "wakeup",
+    "clip": "default_65"
+   }
+  ]
+ },
+ "penon_w": {
+  "file": "res://assets/anims/mobs/mob_penon_w.glb",
+  "clips": [
+   {
+    "name": "wakeup",
+    "clip": "default_65"
+   }
+  ]
+ },
+ "yeti": {
+  "file": "res://assets/anims/mobs/mob_yeti.glb",
+  "clips": [
+   {
+    "name": "downwait",
+    "clip": "default_63"
+   },
+   {
+    "name": "downdamage",
+    "clip": "default_64"
+   }
+  ]
+ },
+ "yeti_clon": {
+  "file": "res://assets/anims/mobs/mob_yeti.glb",
+  "clips": [
+   {
+    "name": "downwait",
+    "clip": "default_63"
+   },
+   {
+    "name": "downdamage",
+    "clip": "default_64"
+   }
+  ]
+ },
+ "uruchi": {
+  "file": "res://assets/anims/mobs/mob_uruchi.glb",
+  "clips": [
+   {
+    "name": "attack03",
+    "clip": "default_16"
+   }
+  ]
+ },
+ "bonehunter": {
+  "file": "res://assets/anims/mobs/mob_bonehunter.glb",
+  "clips": [
+   {
+    "name": "attack03",
+    "clip": "default_16"
+   }
+  ]
+ },
+ "bonehunter_clon": {
+  "file": "res://assets/anims/mobs/mob_bonehunter.glb",
+  "clips": [
+   {
+    "name": "attack03",
+    "clip": "default_16"
+   }
+  ]
+ },
+ "planar_die": {
+  "file": "res://assets/anims/mobs/mob_planar_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "planar_die_clon": {
+  "file": "res://assets/anims/mobs/mob_planar_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "planar_die_champ": {
+  "file": "res://assets/anims/mobs/mob_planar_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "bonehunter_die": {
+  "file": "res://assets/anims/mobs/mob_bonehunter_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "bonemage_die": {
+  "file": "res://assets/anims/mobs/mob_bonemage_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "bonesoldier_die": {
+  "file": "res://assets/anims/mobs/mob_bonesoldier_die.glb",
+  "clips": [
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "mangnyang_die": {
+  "file": "res://assets/anims/mobs/mob_mangnyang_die.glb",
+  "clips": [
+   {
+    "name": "die",
+    "clip": "default_4"
+   },
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "hyungno_die": {
+  "file": "res://assets/anims/mobs/mob_hyungno_die.glb",
+  "clips": [
+   {
+    "name": "die",
+    "clip": "default_4"
+   },
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "hyungno_die_clon": {
+  "file": "res://assets/anims/mobs/mob_hyungno_die.glb",
+  "clips": [
+   {
+    "name": "die",
+    "clip": "default_4"
+   },
+   {
+    "name": "die_loop",
+    "clip": "default_36"
+   }
+  ]
+ },
+ "deathkara": {
+  "file": "res://assets/anims/mobs/mob_deathkara.glb",
+  "clips": [
+   {
+    "name": "downdie",
+    "clip": "default_66"
+   }
+  ]
+ },
+ "deathkara_clon": {
+  "file": "res://assets/anims/mobs/mob_deathkara.glb",
+  "clips": [
+   {
+    "name": "downdie",
+    "clip": "default_66"
+   }
+  ]
+ }
+}

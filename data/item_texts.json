@@ -1,0 +1,560 @@
+{
+ "$source": "vSRO 1.188 textdata names / descriptions (VSRO FILE NEW ITEM_TEXTS.json 2026-10-14)",
+ "items": {
+  "avatar_pirate_dress": {
+   "name": "Pirate Dress (M)",
+   "nameF": "Pirate Dress (F)",
+   "desc": [
+    "Dress worn by the pirates"
+   ],
+   "descF": [
+    "Dress worn by the pirates"
+   ]
+  },
+  "avatar_pirate_hat": {
+   "name": "Pirate Hat (M)",
+   "nameF": "Pirate Hat (F)",
+   "desc": [
+    "Hat worn by the pirates"
+   ],
+   "descF": [
+    "Hat worn by the pirates"
+   ]
+  },
+  "avatar_pirate_hat2": {
+   "name": "Pirate Hat (M)",
+   "nameF": "Pirate Hat (F)",
+   "desc": [
+    "Hat worn by the pirates"
+   ],
+   "descF": [
+    "Hat worn by the pirates"
+   ]
+  },
+  "avatar_pirate_attach": {
+   "name": "Pirate Accessory (M)",
+   "nameF": "Pirate Accessory (F)",
+   "desc": [
+    "Accessory for Pirate dress"
+   ],
+   "descF": [
+    "Accessory for Pirate dress"
+   ]
+  },
+  "avatar_admiral_dress": {
+   "name": "Admiral Dress (M)",
+   "nameF": "Admiral Dress (F)",
+   "desc": [
+    "Dress worn by Fleet Commander"
+   ],
+   "descF": [
+    "Dress worn by Fleet Commander"
+   ]
+  },
+  "avatar_admiral_hat": {
+   "name": "Admiral Hat (M)",
+   "nameF": "Admiral Hat (F)",
+   "desc": [
+    "Hat worn by Fleet Commander"
+   ],
+   "descF": [
+    "Hat worn by Fleet Commander"
+   ]
+  },
+  "avatar_admiral_attach": {
+   "name": "Admiral Accessory (M)",
+   "nameF": "Admiral Accessory (F)",
+   "desc": [
+    "Accessory to go with admiral dress"
+   ],
+   "descF": [
+    "Accessory to go with admiral dress"
+   ]
+  },
+  "avatar_halloween_dress": {
+   "name": "Wizard's Costume (M)",
+   "nameF": "Witch's Costume (F)",
+   "desc": [
+    "Wizard's Costume used for Halloween Party"
+   ],
+   "descF": [
+    "Witch's Costume used for Halloween Party"
+   ]
+  },
+  "avatar_halloween_hat": {
+   "name": "Wizard's Hat (M)",
+   "nameF": "Witch's Hat (F)",
+   "desc": [
+    "Wizard's Hat used for Halloween Party"
+   ],
+   "descF": [
+    "Witch's Hat used for Halloween Party"
+   ]
+  },
+  "avatar_halloween_attach": {
+   "name": "Wizard's Broomstick (M)",
+   "nameF": "Witch's Broomstick (F)",
+   "desc": [
+    "Wizard's Broomstick used for Halloween Party"
+   ],
+   "descF": [
+    "Witch's Broomstick used for Halloween Party"
+   ]
+  },
+  "avatar_carnival_dress": {
+   "name": "Carnival Dress (M)",
+   "nameF": "Carnival Dress (F)",
+   "desc": [
+    "Carnival dress"
+   ],
+   "descF": [
+    "Carnival dress"
+   ]
+  },
+  "avatar_carnival_hat": {
+   "name": "Carnival Hat (M)",
+   "nameF": "Carnival Hat (F)",
+   "desc": [
+    "Carnival hat"
+   ],
+   "descF": [
+    "Carnival hat"
+   ]
+  },
+  "avatar_carnival_hat2": {
+   "name": "Carnival Hat (M)",
+   "nameF": "Carnival Hat (F)",
+   "desc": [
+    "Carnival hat"
+   ],
+   "descF": [
+    "Carnival hat"
+   ]
+  },
+  "avatar_carnival_attach": {
+   "name": "Carnival Accessory (M)",
+   "nameF": "Carnival Accessory (F)",
+   "desc": [
+    "Accessory for carnival dress"
+   ],
+   "descF": [
+    "Accessory for carnival dress"
+   ]
+  },
+  "avatar_ch_wedding_dress": {
+   "name": "Imperial Twelve-Symbol Robe (M)",
+   "nameF": "Empress Golden Robe (F)",
+   "desc": [
+    "Wedding dress worn by Chinese emperors and feudal lords."
+   ],
+   "descF": [
+    "Wedding dress that Chinese empress wear."
+   ]
+  },
+  "avatar_ch_wedding_hat": {
+   "name": "Imperial Twelve-Symbol Crown (M)",
+   "nameF": "Empress Golden Coronet (F)",
+   "desc": [
+    "A crown  that Chinese emperors and feudal lords use for ceremony."
+   ],
+   "descF": [
+    "A crown  that Chinese empress use."
+   ]
+  },
+  "avatar_eu_wedding_dress": {
+   "name": "Tuxedo (M)",
+   "nameF": "Wedding Dress (F)",
+   "desc": [
+    "Dress for males made of white silk and fabric.",
+    "Usually worn by nobles of Europe for formal parties."
+   ],
+   "descF": [
+    "Dress for brides at a wedding.",
+    "Classy dress, worn only on special occasions."
+   ]
+  },
+  "avatar_eu_wedding_hat": {
+   "name": "Glengarry (M)",
+   "nameF": "Wedding Veil (F)",
+   "desc": [
+    "Hat made in Europe.",
+    "Value differs from the quality of the material, but widely used regardless of social position."
+   ],
+   "descF": [
+    "Ornament for the bride used at a wedding."
+   ]
+  },
+  "avatar_turkey_dress": {
+   "name": "Turkey Traditional Dress(M)",
+   "nameF": "Turkey Traditional Dress(F)",
+   "desc": [
+    "Turkey Traditional Dress"
+   ],
+   "descF": [
+    "Turkey Traditional Dress"
+   ]
+  },
+  "avatar_turkey_hat": {
+   "name": "Turkey Traditional Hat(M)",
+   "nameF": "Turkey Traditional Hat(F)",
+   "desc": [
+    "Turkey Traditional Hat"
+   ],
+   "descF": [
+    "Turkey Traditional Hat"
+   ]
+  },
+  "avatar_angel_wing_dress_dress": {
+   "name": "Angel Wing Dress (M)",
+   "nameF": "Angel Wing Dress (F)",
+   "desc": [
+    "Dress worn by the male archangel"
+   ],
+   "descF": [
+    "Dress worn by the female archangel"
+   ]
+  },
+  "avatar_devil_wing_dress_dress": {
+   "name": "Devil Wing Dress (M)",
+   "nameF": "Devil Wing Dress (F)",
+   "desc": [
+    "Dress worn when battling against the angels, by those who worshipped the devil"
+   ],
+   "descF": [
+    "Dress worn when battling against the angels, by females who lost their souls to the devil"
+   ]
+  },
+  "pet_rabbit_scroll": {
+   "name": "Rabbit Summon Scroll",
+   "desc": [
+    "A scroll that summons the holy animal, Toto, for 4 weeks. Toto is a holy animal that only lives in the area where gods live, Yeomju. They look like rabbits but have intelligence higher than that of humans, and are very obedient.",
+    "They are also very emotional, and give help to intimate humans with mysterious power.",
+    "How To Use",
+    "The time is applied when the scroll is used, and player must be level 5 or higher to be able to use.",
+    "Restriction",
+    "Cannot be summoned simultaneously with other Silk pets."
+   ]
+  },
+  "pet_cat_scroll": {
+   "name": "Cat Summon Scroll",
+   "desc": [
+    "Close animal of human beings. Have been loved for a long time for their cuteness.",
+    "How To Use",
+    "The time is applied when the scroll is used, and player must be level 5 or higher to be able to use.",
+    "Restriction",
+    "Cannot be summoned simultaneously with other Silk pets."
+   ]
+  },
+  "pet_monkey_scroll": {
+   "name": "Monkey Summon Scroll",
+   "desc": [
+    "A scroll that summons the holy animal, Myowon, for 4 weeks. Myowon is a holy animal that only lives in the area where gods live, Yeomju. They look like monkeys but have intelligence higher than that of humans, and are very obedient.",
+    "They are also very emotional, and give help to intimate humans with mysterious power.",
+    "How To Use",
+    "The time is applied when the scroll is used, and player must be level 5 or higher to be able to use.",
+    "Restriction",
+    "Cannot be summoned simultaneously with other Silk pets."
+   ]
+  },
+  "pet_goldpig_scroll": {
+   "name": "Gold Pig Summon Scroll",
+   "desc": [
+    "Legendary pig that is said to be born only once every 600 years. The color of the hair shines brightly in gold.",
+    "How To Use",
+    "The time is applied when the scroll is used, and player must be level 5 or higher to be able to use.",
+    "Restriction",
+    "Cannot be summoned simultaneously with other Silk pets."
+   ]
+  },
+  "pet_wolf_white_flute": {
+   "name": "White Wolf Summon Scroll",
+   "desc": [
+    "A scroll that summons the white wolf. The wolf of the Barbar tribe resembles the leopard and has strength close to the white tiger.",
+    "These wolves are captured by lucky traders crossing the Silkroad and are sold at high price."
+   ]
+  },
+  "stat_reset_scroll": {
+   "name": "Resets stats",
+   "desc": [
+    "Restore all stat points"
+   ]
+  },
+  "mastery_reset_scroll": {
+   "name": "Scroll of Skill Restore(no limitaion on level)",
+   "desc": [
+    "Restore all skill points and mastery level (no limitation on level)"
+   ]
+  },
+  "repair_hammer": {
+   "name": "Repair Hammer",
+   "desc": [
+    "A portable repair hammer. Can repair equipment. The resistance of all items in the inventory and equip windows will be recovered when used.",
+    "How To Use",
+    "When the hammer is clicked, the repair window will appear. Press the ok button and all items will be repaired.",
+    "Restriction",
+    "None"
+   ]
+  },
+  "inventory_expansion": {
+   "name": "Inventory expansion item",
+   "desc": [
+    "This item will add 32 slots into your inventory permanently",
+    "Limitation",
+    "Limited to one time only per character."
+   ]
+  },
+  "storage_expansion": {
+   "name": "Storage expansion item",
+   "desc": [
+    "This item will add 30 slots into your Storage permanently",
+    "Limitation",
+    "Limited to 2 times only per account."
+   ]
+  },
+  "carrier_expansion": {
+   "name": "Carrier Expansion"
+  },
+  "hp_potion_05": {
+   "name": "HP Recovery Potion (X-large)",
+   "desc": [
+    "A bag of 1,000 potions that can heal 820 HP pts. each.",
+    "How To Use",
+    "Similar to the ordinary potion.",
+    "Restriction",
+    "None"
+   ]
+  },
+  "mp_potion_05": {
+   "name": "MP Recovery Potion (X-large)",
+   "desc": [
+    "A bag of 1,000 potions that can restore 820 MP pts. each.",
+    "How To Use",
+    "Similar to the ordinary potion.",
+    "Restriction",
+    "None"
+   ]
+  },
+  "pill_universal_05": {
+   "name": "Special Universal Pill (medium)"
+  },
+  "auctioneer": {
+   "name": "Auctioneer"
+  },
+  "devil_spirit_m_red_7d": {
+   "name": "Devil's Spirit B Grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ]
+  },
+  "devil_spirit_m_red_28d": {
+   "name": "Devil's Spirit A Grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_m_yellow_7d": {
+   "name": "Devil's Spirit A Grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_m_yellow_28d": {
+   "name": "Devil's Spirit A Grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_m_blue_7d": {
+   "name": "Devil's Spirit A grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_m_blue_28d": {
+   "name": "Devil's Spirit A grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_red_7d": {
+   "name": "Devil's Spirit B Grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ]
+  },
+  "devil_spirit_w_red_28d": {
+   "name": "Devil's Spirit A Grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_yellow_7d": {
+   "name": "Devil's Spirit A Grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_yellow_28d": {
+   "name": "Devil's Spirit A Grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_blue_7d": {
+   "name": "Devil's Spirit A grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_blue_28d": {
+   "name": "Devil's Spirit A grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_extension": {
+   "name": "Extension Gear",
+   "desc": [
+    "Extension Gear will extend awaken time period of Devil's Spirit for 4weeks."
+   ]
+  },
+  "devil_spirit_m_premium": {
+   "name": "Devil's Spirit S Grade(M)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_spirit_w_premium": {
+   "name": "Devil's Spirit S Grade(F)",
+   "desc": [
+    "When you equip this Devil's spirit, you will gain basic options(HP/MP) of your character. If you use its power, you can transform and able to use devil's power for limited time."
+   ],
+   "descAtPlus3": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Eminent Devil's Spirit. Eminent Devil's Spirit gives more power and ability to owner."
+   ],
+   "descAtPlus6": [
+    "When owner of devil's spirit can control Devil's power, owner can upgrade Devil's Spirit into Overwhelming Devil's Spirit. Overwhelming Devil's Spirit gives more power and ability to owner."
+   ]
+  },
+  "devil_jewel": {
+   "name": "Sabakun's Jewel",
+   "desc": [
+    "Sabakun's jewel. You can use it on Devil's Spirit to upgrade"
+   ]
+  },
+  "devil_magicstone_umdu": {
+   "name": "Devil's Spirit Magicstone",
+   "desc": [
+    "Magicstone for Devil's Spirit only. It will grant extra damage on unique monsters"
+   ]
+  },
+  "lucky_powder_01": {
+   "name": "Lucky Powder(1st)"
+  },
+  "lucky_powder_02": {
+   "name": "Lucky Powder(2nd)"
+  },
+  "lucky_powder_03": {
+   "name": "Lucky Powder(3rd)"
+  },
+  "lucky_powder_04": {
+   "name": "Lucky Powder(4th)"
+  },
+  "lucky_powder_05": {
+   "name": "Lucky Powder(5th)"
+  },
+  "premium_28d": {
+   "name": "Premium",
+   "desc": [
+    "For 3 hours a day, you can get additional 100% EXP and Skill EXP (Gold Time).",
+    "Phy. damage/mag. damage 10% increase",
+    "Phy. damage/mag. damage 10% absorption",
+    "Hit ratio 10% increase",
+    "Parry ratio 10% increase",
+    "When enhancing items, chance of enhance success rate 5% increase",
+    "When using magic stones, chance of success rate 5% increase",
+    "** Lasts 28 days from the moment the item is used; using another one extends it.",
+    "** Bonus experience time passes by only during battle. (Battle time refers to the 20 seconds from either attacking or being attacked by a monster.)",
+    "** Gold Time can be paused and started again from its icon."
+   ]
+  },
+  "avatar_sultan_dress": {
+   "name": "White Sultan (M)",
+   "nameF": "White Sultan (F)",
+   "desc": [],
+   "descF": []
+  },
+  "avatar_sultan_hat": {
+   "name": "White Sultan Hat (M)",
+   "nameF": "White Sultan Hat (F)",
+   "desc": [],
+   "descF": []
+  }
+ }
+}

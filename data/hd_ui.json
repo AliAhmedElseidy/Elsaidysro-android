@@ -1,0 +1,1975 @@
+{
+ "_doc": "HD_UI_PACK: our orig_skin key -> pack file (scale 0.5 = @2x drawn at the 1x layout size)",
+ "keys": {
+  "common/com_button": {
+   "path": "res://assets/ui/hd/hd/ui/stall/ifcommon/com_button@2x.png",
+   "scale": 0.5
+  },
+  "common/com_button_disable": {
+   "path": "res://assets/ui/hd/hd/ui/stall/ifcommon/com_button_disable@2x.png",
+   "scale": 0.5
+  },
+  "common/com_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/stall/ifcommon/com_button_press@2x.png",
+   "scale": 0.5
+  },
+  "common/com_item_select": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/slot/com_item_select@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_left_down@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_left_up@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_right_down@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_right_up@2x.png",
+   "scale": 0.5
+  },
+  "common/com_moneybutton": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/buttons/com_moneybutton@2x.png",
+   "scale": 0.5
+  },
+  "common/com_moneybutton_disable": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/buttons/com_moneybutton_disable@2x.png",
+   "scale": 0.5
+  },
+  "common/com_moneybutton_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/buttons/com_moneybutton_press@2x.png",
+   "scale": 0.5
+  },
+  "common/com_short_tab_off": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/tabs_common/com_short_tab_off@2x.png",
+   "scale": 0.5
+  },
+  "common/com_short_tab_on": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/tabs_common/com_short_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "common/com_windowclose": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/buttons/com_windowclose@2x.png",
+   "scale": 0.5
+  },
+  "common/com_windowclose_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/buttons/com_windowclose_press@2x.png",
+   "scale": 0.5
+  },
+  "common/msgbox_gold_icon": {
+   "path": "res://assets/ui/hd/hd/ui/stall/messagebox/msgbox_gold_icon@2x.png",
+   "scale": 0.5
+  },
+  "common/msgbox_itemwindow": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox_itemwindow.png",
+   "scale": 1.0
+  },
+  "equip/equip_rotate_left_button": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_left_button@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_rotate_left_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_left_button_press@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_rotate_reset_button": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_reset_button@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_rotate_reset_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_reset_button_press@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_rotate_right_button": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_right_button@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_rotate_right_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_rotate_right_button_press@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_cloth": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_cloth@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_extraneous": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_extraneous@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_extraneous01": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_extraneous01@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_specialdress": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_specialdress@2x.png",
+   "scale": 0.5
+  },
+  "exchange/exc_box": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/exchange/exc_box.png",
+   "scale": 1.0
+  },
+  "exchange/exc_sub_window_line": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/exchange/exc_sub_window_line.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_left_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_left_down.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_left_side.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_left_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_left_up.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_right_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_right_down.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_right_side.png",
+   "scale": 1.0
+  },
+  "frame/com_blacksquare_right_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/ifcommon/com_blacksquare_right_up.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_left_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_left_down.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_left_side.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_left_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_left_up.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_right_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_right_down.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_right_side.png",
+   "scale": 1.0
+  },
+  "frame/equip_window_right_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/equipment/equip_window_right_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_left_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_left_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_left_side.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_left_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_left_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_right_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_right_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_right_side.png",
+   "scale": 1.0
+  },
+  "frame/frame_msg_right_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/frame/frame_msg_right_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_left_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_left_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_left_side.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_left_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_left_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_right_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_right_down.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_right_side.png",
+   "scale": 1.0
+  },
+  "frame/frame_tooltip_right_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_tooltip/frame_tooltip_right_up.png",
+   "scale": 1.0
+  },
+  "frame/int_window_downbox": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/inventory/int_window_downbox@2x.png",
+   "scale": 0.5
+  },
+  "frame/int_window_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/inventory/int_window_left_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/int_window_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/inventory/int_window_left_side.png",
+   "scale": 1.0
+  },
+  "frame/int_window_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/inventory/int_window_left_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/int_window_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/inventory/int_window_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/int_window_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/inventory/int_window_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/int_window_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/inventory/int_window_right_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/int_window_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/inventory/int_window_right_side.png",
+   "scale": 1.0
+  },
+  "frame/int_window_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/inventory/int_window_right_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/mframe_wnd_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/frame_mainpopup/mframe_wnd_left_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/mframe_wnd_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_mainpopup/mframe_wnd_left_side.png",
+   "scale": 1.0
+  },
+  "frame/mframe_wnd_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/frame_mainpopup/mframe_wnd_left_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/mframe_wnd_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_mainpopup/mframe_wnd_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/mframe_wnd_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_mainpopup/mframe_wnd_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/mframe_wnd_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/frame_mainpopup/mframe_wnd_right_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/mframe_wnd_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/inventory/frame_mainpopup/mframe_wnd_right_side.png",
+   "scale": 1.0
+  },
+  "frame/mframe_wnd_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/frame_mainpopup/mframe_wnd_right_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox_window_left_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox_window_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/msgbox_window_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox_window_right_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/sframe_wnd_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/exchange/frame/sframe_wnd_left_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/sframe_wnd_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/frame/sframe_wnd_left_side.png",
+   "scale": 1.0
+  },
+  "frame/sframe_wnd_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/exchange/frame/sframe_wnd_left_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/sframe_wnd_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/frame/sframe_wnd_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/sframe_wnd_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/frame/sframe_wnd_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/sframe_wnd_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/exchange/frame/sframe_wnd_right_side.png",
+   "scale": 1.0
+  },
+  "frame/sframe_wnd_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/exchange/frame/sframe_wnd_right_up@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign_magic": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign_magic@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign_plus": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign_plus@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign_rare": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign_rare@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign_skill": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign_skill@2x.png",
+   "scale": 0.5
+  },
+  "item/com_itemsign_unipue": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/rarity_signs/com_itemsign_unipue@2x.png",
+   "scale": 0.5
+  },
+  "item/icon_disable": {
+   "path": "res://assets/ui/hd/hd/ui/item_look/icon_states/icon_disable@2x.png",
+   "scale": 0.5
+  },
+  "item/icon_item_broken": {
+   "path": "res://assets/ui/hd/hd/ui/item_look/icon_states/icon_item_broken@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_0": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_0@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_1": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_1@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_2": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_2@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_3": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_3@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_4": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_4@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_5": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_5@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_6": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_6@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_7": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_7@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_8": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_8@2x.png",
+   "scale": 0.5
+  },
+  "item/item_number_9": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/digits/item_number_9@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_map_button": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_map_button@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_map_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_map_button_press@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_sign_partyarrow": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_sign_partyarrow@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_window": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_window@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_zoomin": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_zoomin@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_zoomin_press": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_zoomin_press@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_zoomout": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_zoomout@2x.png",
+   "scale": 0.5
+  },
+  "map/mm_zoomout_press": {
+   "path": "res://assets/ui/hd/hd/ui/map/minimap/mm_zoomout_press@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_hp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_hp@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_jahwan": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_jahwan@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_jahwan_face": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_jahwan_face@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_jahwan_glow": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_jahwan_glow@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_mp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_mp@2x.png",
+   "scale": 0.5
+  },
+  "pf/pmi_select": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/playerminiinfo/pmi_select@2x.png",
+   "scale": 0.5
+  },
+  "pf/ub_exp_bar": {
+   "path": "res://assets/ui/hd/nine/ui/playerframe/underbar/ub_exp_bar.png",
+   "scale": 1.0
+  },
+  "pf/ub_exp_bar_0": {
+   "path": "res://assets/ui/hd/nine/ui/playerframe/underbar/ub_exp_bar_0.png",
+   "scale": 1.0
+  },
+  "stall/stl_color_select": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_color_select@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_condition_icon_01": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_condition_icon_01@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_condition_icon_02": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_condition_icon_02@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_slot_01": {
+   "path": "res://assets/ui/hd/nine/ui/stall/stall/stl_slot_01.png",
+   "scale": 1.0
+  },
+  "stall/stl_slot_02": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_slot_02@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_slot_03": {
+   "path": "res://assets/ui/hd/nine/ui/stall/stall/stl_slot_03.png",
+   "scale": 1.0
+  },
+  "stall/stl_slot_04": {
+   "path": "res://assets/ui/hd/nine/ui/stall/stall/stl_slot_04.png",
+   "scale": 1.0
+  },
+  "stall/stl_slot_05": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_slot_05@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_titlebutton": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_titlebutton@2x.png",
+   "scale": 0.5
+  },
+  "stall/stl_wordbutton": {
+   "path": "res://assets/ui/hd/hd/ui/stall/stall/stl_wordbutton@2x.png",
+   "scale": 0.5
+  },
+  "common/com_bg_tile_a": {
+   "path": "res://assets/ui/hd/tiles_1x/ui/inventory/tiles/com_bg_tile_a.png",
+   "scale": 1.0
+  },
+  "common/com_bg_tile_b": {
+   "path": "res://assets/ui/hd/tiles_1x/ui/inventory/tiles/com_bg_tile_b.png",
+   "scale": 1.0
+  },
+  "common/com_bg_tile_d": {
+   "path": "res://assets/ui/hd/tiles_1x/ui/inventory/tiles/com_bg_tile_d.png",
+   "scale": 1.0
+  },
+  "common/com_bg_tile_e": {
+   "path": "res://assets/ui/hd/tiles_1x/ui/inventory/tiles/com_bg_tile_e.png",
+   "scale": 1.0
+  },
+  "pf/pmi_bg": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/ifcommon/window_all__gdr_player_mini_info_741_0@2x.png",
+   "scale": 0.5
+  },
+  "frame/sframe_wnd_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/inventory/int_window_right_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_left_down": {
+   "path": "res://assets/ui/hd/extra/frame__msgbox_window_left_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_left_side": {
+   "path": "res://assets/ui/hd/extra/frame__msgbox_window_left_side@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_mid_down": {
+   "path": "res://assets/ui/hd/extra/frame__msgbox_window_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_right_down": {
+   "path": "res://assets/ui/hd/extra/frame__msgbox_window_right_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox_window_right_side": {
+   "path": "res://assets/ui/hd/extra/frame__msgbox_window_right_side@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_animal": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_animal@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_normal": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_normal@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_npc": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_npc@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_player": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_player@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_strong1": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_strong1@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_strong2": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_strong2@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_wanted_rank": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_wanted_rank@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_weak1": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_weak1@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_gem_weak2": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_gem_weak2@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_hp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_hp@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_hp_npc": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_hp_npc@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_champion": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_icon_champion@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_elite": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_icon_elite@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_giant": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_icon_giant@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_normal": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_icon_normal@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_titan": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_icon_titan@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_job_hunter": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_job_hunter@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_job_merchant": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_job_trader_hd.png",
+   "scale": 0.25
+  },
+  "tw/tw_job_trader": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_job_trader_hd.png",
+   "scale": 0.25
+  },
+  "tw/tw_job_thief": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_job_thief@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_job_wanted_rank": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_job_wanted_rank@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_mp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_mp@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_type1": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_type1@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_type2": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_type2@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_type3": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_type3@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_type4": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/targetwindow/tw_type4@2x.png",
+   "scale": 0.5
+  },
+  "tw/tw_icon_unique": {
+   "path": "res://assets/ui/hd/extra/tw_icon_unique@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_premium_icon": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/mall/mall_premium_icon@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_vip_icon": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/mall/mall_vip_icon@2x.png",
+   "scale": 0.5
+  },
+  "prem/mall_premium_goldtime": {
+   "path": "res://assets/ui/hd/hd/icons/item/etc/mall_premium_goldtime@2x.png",
+   "scale": 0.5
+  },
+  "prem/mall_premium_global_silvertime": {
+   "path": "res://assets/ui/hd/hd/icons/item/etc/mall_premium_global_silvertime@2x.png",
+   "scale": 0.5
+  },
+  "prem/mall_gold_time_service_ticket": {
+   "path": "res://assets/ui/hd/hd/icons/item/etc/mall_gold_time_service_ticket@2x.png",
+   "scale": 0.5
+  },
+  "prem/mall_silver_time_service_ticket": {
+   "path": "res://assets/ui/hd/hd/icons/item/etc/mall_silver_time_service_ticket@2x.png",
+   "scale": 0.5
+  },
+  "qpt/slot": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/ifcommon/window_all__gdr_qpb_slot_6_741_71@2x.png",
+   "scale": 0.5
+  },
+  "qpt/com_pt_leader": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/ifcommon/com_pt_leader@2x.png",
+   "scale": 0.5
+  },
+  "qpt/com_kindred_china16": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/ifcommon/com_kindred_china16@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_warning": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_warning@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_select": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_select@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_grope_select": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_grope_select@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_hp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_hp@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_mp": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_mp@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_50": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_50@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_60": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_60@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_70": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_70@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_80": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_80@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_90": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_90@2x.png",
+   "scale": 0.5
+  },
+  "qpt/qpt_face_faraway_100": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/quickparty/qpt_face_faraway_100@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_menu_button": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_menu_button@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_menu_button_focus": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_menu_button_focus@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_menu_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_menu_button_press@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_mall_button": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_mall_button@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_mall_button_focus": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_mall_button_focus@2x.png",
+   "scale": 0.5
+  },
+  "underbar/ub_mall_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/playerframe/underbar/ub_mall_button_press@2x.png",
+   "scale": 0.5
+  },
+  "mainpopup/main_sysbutton_inventory": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mainpopup_tabs/main_sysbutton_inventory@2x.png",
+   "scale": 0.5
+  },
+  "mainpopup/main_sysbutton_inventory_focus": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mainpopup_tabs/main_sysbutton_inventory_focus@2x.png",
+   "scale": 0.5
+  },
+  "mainpopup/main_sysbutton_inventory_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mainpopup_tabs/main_sysbutton_inventory_press@2x.png",
+   "scale": 0.5
+  },
+  "msgbox/msgbox_rebirth_button": {
+   "path": "res://assets/ui/hd/hd/ui/stall/messagebox/msgbox_rebirth_button@2x.png",
+   "scale": 0.5
+  },
+  "msgbox/msgbox_rebirth_button_focus": {
+   "path": "res://assets/ui/hd/hd/ui/stall/messagebox/msgbox_rebirth_button_focus@2x.png",
+   "scale": 0.5
+  },
+  "msgbox/msgbox_rebirth_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/stall/messagebox/msgbox_rebirth_button_press@2x.png",
+   "scale": 0.5
+  },
+  "msgbox/msgbox_rebirth": {
+   "path": "res://assets/ui/hd/hd/ui/stall/messagebox/msgbox_rebirth@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox2_window_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox2_window_left_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox2_window_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox2_window_right_up@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox2_window_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox2_window_left_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox2_window_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/stall/messagebox/msgbox2_window_right_down@2x.png",
+   "scale": 0.5
+  },
+  "frame/msgbox2_window_mid_up": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox2_window_mid_up.png",
+   "scale": 1.0
+  },
+  "frame/msgbox2_window_mid_down": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox2_window_mid_down.png",
+   "scale": 1.0
+  },
+  "frame/msgbox2_window_left_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox2_window_left_side.png",
+   "scale": 1.0
+  },
+  "frame/msgbox2_window_right_side": {
+   "path": "res://assets/ui/hd/nine/ui/stall/messagebox/msgbox2_window_right_side.png",
+   "scale": 1.0
+  },
+  "common/p55_slot_cell": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/p55_slot_cell@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_left_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_left_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_left_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_left_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_left_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_left_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_mid": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_mid@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_mid_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_mid_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_mid_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_right_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_right_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_right_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_right_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_right_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_right_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_ava_wnd_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_ava_wnd_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_left_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_left_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_left_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_left_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_left_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_left_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_mid_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_mid_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_mid_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_right_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_right_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_right_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_right_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd04_right_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd04_right_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_left_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_left_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_left_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_left_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_left_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_left_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_mid_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_mid_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_mid_up@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_right_down": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_right_down@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_right_side": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_right_side@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_sub_wnd_right_up": {
+   "path": "res://assets/ui/mall/hd/frames/mall_sub_wnd_right_up@2x.png",
+   "scale": 0.5
+  },
+  "common/com_tab_off": {
+   "path": "res://assets/ui/hd/hd/ui/skill/com_tab_off@2x.png",
+   "scale": 0.5
+  },
+  "common/com_tab_on": {
+   "path": "res://assets/ui/hd/hd/ui/skill/com_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_add": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_add@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_add_focus": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_add_focus@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_add_press": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_add_press@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_up": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_up@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_up_focus": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_up_focus@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_button_up_press": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_button_up_press@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_level_closed": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_level_closed@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_level_max": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_level_max@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_level_tab": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_level_tab@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_levelup": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_levelup@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_levelup_disable": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_levelup_disable@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_levelup_focus": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_levelup_focus@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_levelup_press": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_levelup_press@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_0": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_0@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_1": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_1@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_2": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_2@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_3": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_3@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_4": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_4@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_5": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_5@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_6": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_6@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_7": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_7@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_8": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_8@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_lv_number_9": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_lv_number_9@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_bar": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_bar@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_disable": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_disable@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_levelup": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_levelup@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_levelup_focus": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_levelup_focus@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_levelup_press": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_levelup_press@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_nothing": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_nothing@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_subject": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_subject@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_tab_off": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_tab_off@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_mastery_tab_on": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_mastery_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "skill/skl_wnd_box": {
+   "path": "res://assets/ui/hd/hd/ui/skill/skl_wnd_box@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01_left": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01_left@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01_mid": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01_mid@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01_right": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01_right@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01select_left": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01select_left@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01select_mid": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01select_mid@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar01select_right": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar01select_right@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar02_left": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar02_left@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar02_mid": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar02_mid@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar02_right": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar02_right@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar03_left": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar03_left@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar03_mid": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar03_mid@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bar03_right": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bar03_right@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_kindred_china": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_kindred_china@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_kindred_europe": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_kindred_europe@2x.png",
+   "scale": 0.5
+  },
+  "orig2/pt_association": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/pt_association@2x.png",
+   "scale": 0.5
+  },
+  "orig2/pt_eachone": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/pt_eachone@2x.png",
+   "scale": 0.5
+  },
+  "orig2/gil_subj_button03": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/gil_subj_button03@2x.png",
+   "scale": 0.5
+  },
+  "orig2/gil_subj_button05": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/gil_subj_button05@2x.png",
+   "scale": 0.5
+  },
+  "orig2/gil_subj_button06": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/gil_subj_button06@2x.png",
+   "scale": 0.5
+  },
+  "orig2/gil_subj_button08": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/gil_subj_button08@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_mid_button": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_mid_button@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_mid_button_disable": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_mid_button_disable@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_subjectwindo": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_subjectwindo@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_subjectwindo_select": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_subjectwindo_select@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_colorbar_blue": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_colorbar_blue@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_colorbar_green": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_colorbar_green@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_colorbar_lightgreen": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_colorbar_lightgreen@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_colorbar_red": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_colorbar_red@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_detailwindo": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_detailwindo@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_sub_window": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_sub_window@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_box02": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_box02@2x.png",
+   "scale": 0.5
+  },
+  "orig2/qst_clock_icon": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/qst_clock_icon@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_window_1": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_window_1@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_window_quick_mastery": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_window_quick_mastery@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_window_allowance": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_window_allowance@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_button_01": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_button_01@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_button_01_disable": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_button_01_disable@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_effect_prepare": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_effect_prepare@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_effect_success": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_effect_success@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_effect_fail_1": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_effect_fail_1@2x.png",
+   "scale": 0.5
+  },
+  "orig2/alcm_slot_open": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/alcm_slot_open@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_left_up": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_left_up@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_mid_up": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_mid_up@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_right_up": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_right_up@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_left_side": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_left_side@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_right_side": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_right_side@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_left_down": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_left_down@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_mid_down": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "orig2/npc_conversation_window_right_down": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/npc_conversation_window_right_down@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_bg_tile_d": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_bg_tile_d@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_plus_button": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_plus_button@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_plus_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_plus_button_press@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_plus_button_disable": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_plus_button_disable@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_checkbutton_on": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_checkbutton_on@2x.png",
+   "scale": 0.5
+  },
+  "orig2/com_checkbutton_off": {
+   "path": "res://assets/ui/hd/hd/ui/orig2/com_checkbutton_off@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_helm": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_helm@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_mail": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_mail@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_shoulderguard": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_shoulderguard@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_gauntlet": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_gauntlet@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_pants": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_pants@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_boots": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_boots@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_weapon": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_weapon@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_shield": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_shield@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_earring": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_earring@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_necklace": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_necklace@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_l_ring": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_l_ring@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_r_ring": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_r_ring@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_pandernt": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_pandernt@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_plag": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_plag@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_avata_button": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_avata_button@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_avata_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_avata_button_press@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_equipment_button": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_equipment_button@2x.png",
+   "scale": 0.5
+  },
+  "equip/equip_slot_equipment_button_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_equipment_button_press@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_page_prev": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mall_page/mall_page_prev@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_page_next": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mall_page/mall_page_next@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_page_prev_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mall_page/mall_page_prev_press@2x.png",
+   "scale": 0.5
+  },
+  "mall/mall_page_next_press": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/mall_page/mall_page_next_press@2x.png",
+   "scale": 0.5
+  },
+  "pet/pt_edge_effect": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/pet/pt_edge_effect@2x.png",
+   "scale": 0.5
+  },
+  "pet/pt_life_effect": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/pet/pt_life_effect@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_left_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_left_up@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_right_up": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_right_up@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_left_side": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_left_side@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_right_side": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_right_side@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_left_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_left_down@2x.png",
+   "scale": 0.5
+  },
+  "common/com_lattice_outline_right_down": {
+   "path": "res://assets/ui/hd/hd/corners/ui/inventory/lattice/com_lattice_outline_right_down@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_exp_get": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_exp_get@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_exp_lock": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_exp_lock@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_hp": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_hp@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_hunter_bar": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_hunter_bar@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_job": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_job@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_job_window": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_job_window@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_merchant_bar": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_merchant_bar@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_mp": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_mp@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_point_hp": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_point_hp@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_point_mp": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_point_mp@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_stat_off": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_stat_off@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_stat_on": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_stat_on@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_stat_point": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_stat_point@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_stat_window02": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_stat_window02@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_stat_window": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_stat_window@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_thief_bar": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_thief_bar@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_left_01": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_left_01@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_left_02": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_left_02@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_mid_down": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_mid_down@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_mid_mid01": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_mid_mid01@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_mid_mid02": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_mid_mid02@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_mid_up": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_mid_up@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_right_01": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_right_01@2x.png",
+   "scale": 0.5
+  },
+  "character/chr_window_right_02": {
+   "path": "res://assets/ui/hd/hd/ui/character/chr_window_right_02@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_gauge_back": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_gauge_back@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_gauge_hunter": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_gauge_hunter@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_gauge_merchant": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_gauge_merchant@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_gauge_thief": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_gauge_thief@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_hunter02_icon": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_hunter02_icon@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_hunter": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_hunter@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_hunter_icon": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_hunter_icon@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_merchant": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_merchant@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_teaf02_icon": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_teaf02_icon@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_teaf_icon": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_teaf_icon@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_thief": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_thief@2x.png",
+   "scale": 0.5
+  },
+  "common/com_job_wanted_rank": {
+   "path": "res://assets/ui/hd/hd/ui/ifcommon_job/com_job_wanted_rank@2x.png",
+   "scale": 0.5
+  }
+ },
+ "files": {
+  "res://assets/ui/login/charsel/arrow_left.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/arrow_left@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/arrow_left_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/arrow_left_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/arrow_right.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/arrow_right@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/arrow_right_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/arrow_right_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/back_image.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/back_image@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/bigarrow_left.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/bigarrow_left@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/bigarrow_left_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/bigarrow_left_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/bigarrow_right.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/bigarrow_right@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/bigarrow_right_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/bigarrow_right_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/blackbar_down_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/blackbar_down_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/blackbar_up_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/blackbar_up_18_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/button.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/button.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/button_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/button_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/button_europe_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/button_europe_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/button_press.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/button_press.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/customize_window.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/customize_window.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/customize_window_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/customize_window_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/explain_window_02.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/explain-window_02.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/hp.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/hp.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/info_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/info_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/man_off.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/man_off@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/man_off_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/man_off_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/man_on.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/man_on@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/man_on_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/man_on_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/mp.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/mp.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/redbar_down.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/redbar_down.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/redbar_down_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/redbar_down_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/redbar_up.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/redbar_up.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/redbar_up_europe.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/redbar_up_europe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/rotate_left.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/rotate_left@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/rotate_left_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/rotate_left_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/rotate_right.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/rotate_right@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/rotate_right_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/rotate_right_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/rotate_window.png": {
+   "path": "res://assets/ui/hd/nine/ui/charsel/outer/rotate_window.png",
+   "scale": 1.0
+  },
+  "res://assets/ui/login/charsel/slider.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/slider@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/warning_button.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/warning_button@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/warning_button_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/warning_button_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/warning_create.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/warning_create@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/warning_delete.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/warning_delete@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/woman_off.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/woman_off@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/woman_off_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/woman_off_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/woman_on.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/woman_on@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/woman_on_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/woman_on_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/zoomin.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/zoomin@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/zoomin_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/zoomin_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/zoomout.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/zoomout@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/login/charsel/zoomout_press.png": {
+   "path": "res://assets/ui/hd/hd/ui/charsel/outer/zoomout_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_boots.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_boots@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_chest.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_mail@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_earring.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_earring@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_gloves.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_gauntlet@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_head.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_helm@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_necklace.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_necklace@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_pants.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_pants@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_ring_l.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_l_ring@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_ring_r.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_r_ring@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_shield.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_shield@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_shoulder.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_shoulderguard@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/equip/slot_weapon.png": {
+   "path": "res://assets/ui/hd/hd/ui/inventory/equipment/equip_slot_weapon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_alchemy_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_alchemy_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_avatar_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_avatar_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_back_wnd.png": {
+   "path": "res://assets/ui/mall/hd/mall_back_wnd@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_big_button.png": {
+   "path": "res://assets/ui/mall/hd/mall_big_button@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_big_button_disable.png": {
+   "path": "res://assets/ui/mall/hd/mall_big_button_disable@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_big_button_press.png": {
+   "path": "res://assets/ui/mall/hd/mall_big_button_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_bundle_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_bundle_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_button.png": {
+   "path": "res://assets/ui/mall/hd/mall_button@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_button_disable.png": {
+   "path": "res://assets/ui/mall/hd/mall_button_disable@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_button_press.png": {
+   "path": "res://assets/ui/mall/hd/mall_button_press@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_carnival_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_carnival_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_charac_frame.png": {
+   "path": "res://assets/ui/mall/hd/mall_charac_frame@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_charac_wnd.png": {
+   "path": "res://assets/ui/mall/hd/mall_charac_wnd@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_consum_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_consum_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_devil_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_devil_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_equip_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_equip_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_eu_wedding_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_eu_wedding_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_event_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_event_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_faceframe.png": {
+   "path": "res://assets/ui/mall/hd/mall_faceframe@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_goods_bar.png": {
+   "path": "res://assets/ui/mall/hd/mall_goods_bar@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_halloween_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_halloween_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_icon_frame.png": {
+   "path": "res://assets/ui/mall/hd/mall_icon_frame@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_icon_new.png": {
+   "path": "res://assets/ui/mall/hd/mall_icon_new@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_item_tab_on.png": {
+   "path": "res://assets/ui/mall/hd/mall_item_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_item_wnd.png": {
+   "path": "res://assets/ui/mall/hd/mall_item_wnd@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_item_wnd_focus.png": {
+   "path": "res://assets/ui/mall/hd/mall_item_wnd_focus@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_mainpic.png": {
+   "path": "res://assets/ui/mall/hd/mall_mainpic@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_pet_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_pet_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_pirate_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_pirate_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_premium_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_premium_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_silk_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_silk_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_sub_tab_off.png": {
+   "path": "res://assets/ui/mall/hd/mall_sub_tab_off@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_sub_tab_on.png": {
+   "path": "res://assets/ui/mall/hd/mall_sub_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_tab_off.png": {
+   "path": "res://assets/ui/mall/hd/mall_tab_off@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_tab_on.png": {
+   "path": "res://assets/ui/mall/hd/mall_tab_on@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_turkey_avatawindow.png": {
+   "path": "res://assets/ui/mall/hd/mall_turkey_avatawindow@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_vip_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_vip_icon@2x.png",
+   "scale": 0.5
+  },
+  "res://assets/ui/mall/mall_hot_icon.png": {
+   "path": "res://assets/ui/mall/hd/mall_hot_icon@2x.png",
+   "scale": 0.5
+  }
+ }
+}

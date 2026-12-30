@@ -1,0 +1,20 @@
+{
+ "$source": "big update item 6 (owner 2026-10-25): VSRO FILE NEW ARENA staged package (jinsi_floor02.dof, block jinsi_floor02_small_01)",
+ "zone": "arena_1v1",
+ "rooms": [
+  {
+   "block": "jinsi_floor02_small_01",
+   "x": -1810.23,
+   "z": 842.718
+  }
+ ],
+ "links": {},
+ "music": "",
+ "env": {
+  "lift": 0.0,
+  "gain": 2.0,
+  "$lift": "the original dungeon light (fog #4351b6 / ambient #7e79c4, proven order)",
+  "farU": 700.0,
+  "$farU": "owner 2026-10-26: the whole room (606 u square: walls ~300 u, corners ~430 u from the plaza) inside the far plane - 260 (copied from Kalia's 160 u room) clipped the outer walls and the background showed as a blue wall"
+ }
+}

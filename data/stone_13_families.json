@@ -1,0 +1,2390 @@
+{
+ "_doc": "Master LIVE export 2026-10-21 (HEAD 6cec7fb): the 13 newer magic-stone families - item rows + _RefMagicOpt rows. Source of truth for p391 (item_db / alchemy_rules).",
+ "items": [
+  {
+   "id": "magicstone_atha_1",
+   "name": "Magic Stone of Immortal (D1)",
+   "degree": 1,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 47,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_2",
+   "name": "Magic Stone of Immortal (D2)",
+   "degree": 2,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 48,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_3",
+   "name": "Magic Stone of Immortal (D3)",
+   "degree": 3,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 49,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_4",
+   "name": "Magic Stone of Immortal (D4)",
+   "degree": 4,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 50,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_5",
+   "name": "Magic Stone of Immortal (D5)",
+   "degree": 5,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 51,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_6",
+   "name": "Magic Stone of Immortal (D6)",
+   "degree": 6,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 52,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_7",
+   "name": "Magic Stone of Immortal (D7)",
+   "degree": 7,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 194,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_atha_8",
+   "name": "Magic Stone of Immortal (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "atha",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 195,
+   "optName": "MATTR_ATHANASIA",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_atha"
+  },
+  {
+   "id": "magicstone_soli_1",
+   "name": "Magic Stone of Steady (D1)",
+   "degree": 1,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 53,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_2",
+   "name": "Magic Stone of Steady (D2)",
+   "degree": 2,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 54,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_3",
+   "name": "Magic Stone of Steady (D3)",
+   "degree": 3,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 55,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_4",
+   "name": "Magic Stone of Steady (D4)",
+   "degree": 4,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 56,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_5",
+   "name": "Magic Stone of Steady (D5)",
+   "degree": 5,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 57,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_6",
+   "name": "Magic Stone of Steady (D6)",
+   "degree": 6,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 58,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_7",
+   "name": "Magic Stone of Steady (D7)",
+   "degree": 7,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 200,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_soli_8",
+   "name": "Magic Stone of Steady (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "soli",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 201,
+   "optName": "MATTR_SOLID",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 0,
+   "npcSell": false,
+   "icon": "magicstone_soli"
+  },
+  {
+   "id": "magicstone_evbl_1",
+   "name": "Magic Stone of Discipline (D1)",
+   "degree": 1,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 104,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_2",
+   "name": "Magic Stone of Discipline (D2)",
+   "degree": 2,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 105,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_3",
+   "name": "Magic Stone of Discipline (D3)",
+   "degree": 3,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 106,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_4",
+   "name": "Magic Stone of Discipline (D4)",
+   "degree": 4,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 107,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_5",
+   "name": "Magic Stone of Discipline (D5)",
+   "degree": 5,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 108,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_6",
+   "name": "Magic Stone of Discipline (D6)",
+   "degree": 6,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 109,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_7",
+   "name": "Magic Stone of Discipline (D7)",
+   "degree": 7,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 110,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evbl_8",
+   "name": "Magic Stone of Discipline (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "evbl",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 111,
+   "optName": "MATTR_EVADE_BLOCK",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evbl"
+  },
+  {
+   "id": "magicstone_evcr_1",
+   "name": "Magic Stone of Penetration (D1)",
+   "degree": 1,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 116,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_2",
+   "name": "Magic Stone of Penetration (D2)",
+   "degree": 2,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 117,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_3",
+   "name": "Magic Stone of Penetration (D3)",
+   "degree": 3,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 118,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_4",
+   "name": "Magic Stone of Penetration (D4)",
+   "degree": 4,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 119,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_5",
+   "name": "Magic Stone of Penetration (D5)",
+   "degree": 5,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 120,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_6",
+   "name": "Magic Stone of Penetration (D6)",
+   "degree": 6,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 121,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_7",
+   "name": "Magic Stone of Penetration (D7)",
+   "degree": 7,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 122,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_evcr_8",
+   "name": "Magic Stone of Penetration (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "evcr",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 123,
+   "optName": "MATTR_EVADE_CRITICAL",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 50,
+   "npcSell": true,
+   "icon": "magicstone_evcr"
+  },
+  {
+   "id": "magicstone_rep_8",
+   "name": "Honor Alchemy Stone (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rep",
+   "stoneKind": "counter",
+   "baseChancePct": 100,
+   "optId": 241,
+   "optName": "MATTR_REPAIR",
+   "fits": [
+    "weapon",
+    "armor",
+    "shield"
+   ],
+   "sellPrice": 120,
+   "npcSell": true,
+   "icon": "magicstone_rep"
+  },
+  {
+   "id": "magicstone_cri_8",
+   "name": "Magic Stone of Sharpness (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "cri",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 264,
+   "optName": "MATTR_CRITICAL",
+   "fits": [
+    "weapon"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_cri"
+  },
+  {
+   "id": "magicstone_bri_8",
+   "name": "Magic Stone of Ironshield (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "bri",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 276,
+   "optName": "MATTR_BLOCKRATE",
+   "fits": [
+    "shield"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_bri"
+  },
+  {
+   "id": "magicstone_rsti_8",
+   "name": "Magic Stone of Guardian (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rsti",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 288,
+   "optName": "MATTR_RESIST_STUN",
+   "fits": [
+    "necklace"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_rsti"
+  },
+  {
+   "id": "magicstone_hpmp_8",
+   "name": "Magic Stone of Devil (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "hpmp",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 300,
+   "optName": "MATTR_REGENHPMP",
+   "fits": [
+    "mail"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_hpmp"
+  },
+  {
+   "id": "magicstone_rcsi_8",
+   "name": "Magic Stone of Abyss (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rcsi",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 312,
+   "optName": "MATTR_RESIST_CSMP",
+   "fits": [
+    "earring"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_rcsi"
+  },
+  {
+   "id": "magicstone_rdii_8",
+   "name": "Magic Stone of Incandescence (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rdii",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 324,
+   "optName": "MATTR_RESIST_DISEASE",
+   "fits": [
+    "ring"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_rdii"
+  },
+  {
+   "id": "magicstone_rsli_8",
+   "name": "Magic Stone of Sorrow (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rsli",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 336,
+   "optName": "MATTR_RESIST_SLEEP",
+   "fits": [
+    "earring"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_rsli"
+  },
+  {
+   "id": "magicstone_rfei_8",
+   "name": "Magic Stone of Ironheart (D8)",
+   "degree": 8,
+   "type": "magicstone",
+   "effect": "rfei",
+   "stoneKind": "stat",
+   "baseChancePct": 50,
+   "optId": 348,
+   "optName": "MATTR_RESIST_FEAR",
+   "fits": [
+    "ring"
+   ],
+   "sellPrice": 80,
+   "npcSell": true,
+   "icon": "magicstone_rfei"
+  }
+ ],
+ "opts": [
+  {
+   "id": 47,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 48,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 50,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 51,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 52,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 53,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 54,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 55,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 56,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 57,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 58,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 104,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 105,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 106,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 107,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 108,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 109,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 110,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 111,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 112,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 113,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 114,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 115,
+   "name": "MATTR_EVADE_BLOCK",
+   "effect": "evbl",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 116,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 117,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 118,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 119,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 120,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 121,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 122,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 123,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 124,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 125,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 126,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 127,
+   "name": "MATTR_EVADE_CRITICAL",
+   "effect": "evcr",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 194,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 195,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 196,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 197,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 198,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 199,
+   "name": "MATTR_ATHANASIA",
+   "effect": "atha",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield",
+    "accessory"
+   ]
+  },
+  {
+   "id": 200,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 201,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 202,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 203,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 204,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 205,
+   "name": "MATTR_SOLID",
+   "effect": "soli",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 234,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 235,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 236,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 237,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 238,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 239,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 240,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 241,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 242,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 243,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 244,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 245,
+   "name": "MATTR_REPAIR",
+   "effect": "rep",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "weapon",
+    "armor",
+    "shield"
+   ]
+  },
+  {
+   "id": 257,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 258,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 259,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 260,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 261,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 262,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 263,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 264,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 265,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 266,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 267,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 268,
+   "name": "MATTR_CRITICAL",
+   "effect": "cri",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "weapon"
+   ]
+  },
+  {
+   "id": 269,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 270,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 271,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 272,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 273,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 274,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 275,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 276,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 277,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 278,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 279,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 280,
+   "name": "MATTR_BLOCKRATE",
+   "effect": "bri",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "shield"
+   ]
+  },
+  {
+   "id": 281,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 282,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 283,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 284,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 285,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 286,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 287,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 288,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 289,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 290,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 291,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 292,
+   "name": "MATTR_RESIST_STUN",
+   "effect": "rsti",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "necklace"
+   ]
+  },
+  {
+   "id": 293,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 294,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 295,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 296,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 297,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 298,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 299,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 300,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 301,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 302,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 303,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 304,
+   "name": "MATTR_REGENHPMP",
+   "effect": "hpmp",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "mail"
+   ]
+  },
+  {
+   "id": 305,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 306,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 307,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 308,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 309,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 310,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 311,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 312,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 313,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 314,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 315,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 316,
+   "name": "MATTR_RESIST_CSMP",
+   "effect": "rcsi",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 317,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 318,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 319,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 320,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 321,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 322,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 323,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 324,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 325,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 326,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 327,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 328,
+   "name": "MATTR_RESIST_DISEASE",
+   "effect": "rdii",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 329,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 330,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 331,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 332,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 333,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 334,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 335,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 336,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 337,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 338,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 339,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 340,
+   "name": "MATTR_RESIST_SLEEP",
+   "effect": "rsli",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "earring"
+   ]
+  },
+  {
+   "id": 341,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 1,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 342,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 2,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 343,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 3,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 344,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 4,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 345,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 5,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 346,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 6,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 347,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 7,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 348,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 8,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 349,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 9,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 350,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 10,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 351,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 11,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  },
+  {
+   "id": 352,
+   "name": "MATTR_RESIST_FEAR",
+   "effect": "rfei",
+   "level": 12,
+   "attrType": "+",
+   "groups": [
+    "ring"
+   ]
+  }
+ ]
+}

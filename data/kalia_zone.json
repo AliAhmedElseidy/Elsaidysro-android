@@ -1,0 +1,20 @@
+{
+ "$source": "p411 GODOT 2026-10-22 from VSRO SOLO_UNIQUE zone.json (Aries bagh_mong_boss.dof, region 32793) + owner: ORIGINAL lighting",
+ "zone": "kalia_hideout",
+ "rooms": [
+  {
+   "block": "bagh_mong_boss",
+   "x": 0.0,
+   "z": 0.0
+  }
+ ],
+ "links": {},
+ "music": "arabia_thief_boss",
+ "env": {
+  "lift": 0.0,
+  "gain": 2.0,
+  "$lift": "owner 2026-10-22: lift 0 = the original dark red hall (NOT the Zealot 0.25); shells multiply in gamma space (statics p411)",
+  "farU": 260.0,
+  "$farU": "the room is ~160 u long: everything inside the far plane from any point of the ring (p411)"
+ }
+}

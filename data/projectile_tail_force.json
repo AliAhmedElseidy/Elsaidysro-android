@@ -1,0 +1,253 @@
+{
+ "$source": "clean vSRO 1.188 skilleffect.txt skillaniset2 col 20 (arrow tail) / col 21 (arrow force), BOW_SKILL_FX package 2026-10-07: both ride the projectile from the SHOT event, aimed along the flight, end on their own life",
+ "groups": {
+  "sword_special_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_fire.json",
+   "force": null
+  },
+  "sword_special_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_fire.json",
+   "force": null
+  },
+  "sword_special_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_fire.json",
+   "force": null
+  },
+  "spear_shoot_a": {
+   "tail": "res://assets/fx/effects/skill/china/spear_shoot_a.json",
+   "force": null
+  },
+  "spear_shoot_b": {
+   "tail": "res://assets/fx/effects/skill/china/spear_shoot_a.json",
+   "force": null
+  },
+  "spear_shoot_c": {
+   "tail": "res://assets/fx/effects/skill/china/spear_shoot_b.json",
+   "force": null
+  },
+  "bow_critical_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_critical.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_critical_a.json"
+  },
+  "bow_critical_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_critical.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_critical_a.json"
+  },
+  "bow_critical_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_critical.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_critical_b.json"
+  },
+  "bow_critical_d": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_critical.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_critical_b.json"
+  },
+  "bow_chain_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain.json"
+  },
+  "bow_chain_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain.json"
+  },
+  "bow_chain_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain.json"
+  },
+  "bow_chain_d": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain_b.json"
+  },
+  "bow_pierce_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_gwantong.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_gwantong_a.json"
+  },
+  "bow_pierce_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_gwantong.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_gwantong_a.json"
+  },
+  "bow_pierce_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_gwantong.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_gwantong_a.json"
+  },
+  "bow_pierce_d": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_gwantong.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_gwantong_b.json"
+  },
+  "bow_area_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_area.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_area.json"
+  },
+  "bow_area_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_area.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_area.json"
+  },
+  "bow_area_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_area.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_area.json"
+  },
+  "bow_power_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_smash.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash_a.json"
+  },
+  "bow_power_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_smash.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash_a.json"
+  },
+  "bow_power_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_smash.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash_a.json"
+  },
+  "bow_special_a": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash.json"
+  },
+  "bow_special_b": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash.json"
+  },
+  "bow_special_c": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_smash.json"
+  },
+  "rog_bowa_power_a": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_power.json",
+   "force": "res://assets/fx/effects/skill/europe/force_crossbow_power_a.json"
+  },
+  "rog_bowa_power_b": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_power.json",
+   "force": "res://assets/fx/effects/skill/europe/force_crossbow_power_b.json"
+  },
+  "rog_bowa_fast_a": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_speed_a.json",
+   "force": null
+  },
+  "rog_bowa_fast_b": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_speed_a.json",
+   "force": null
+  },
+  "rog_bowa_range_a": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_range.json",
+   "force": null
+  },
+  "rog_bowa_range_b": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_range.json",
+   "force": null
+  },
+  "rog_bowa_knock_a": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_gust.json",
+   "force": "res://assets/fx/effects/skill/europe/force_crossbow_gust.json"
+  },
+  "rog_bowa_knock_b": {
+   "tail": "res://assets/fx/effects/skill/europe/mirage_crossbow_gust_b.json",
+   "force": "res://assets/fx/effects/skill/europe/force_crossbow_gust.json"
+  }
+ },
+ "monsters": {
+  "msk_180": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_184": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_185": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_234": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_235": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": "res://assets/fx/effects/monster/skill_blackrobberarcher_poisonshot.json"
+  },
+  "msk_238": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_239": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_3488": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_3489": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_poison.json",
+   "force": "res://assets/fx/effects/monster/skill_bonehunter_force_poison.json"
+  },
+  "msk_3510": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_3511": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": "res://assets/fx/effects/monster/skill_bonehunter_force_screw.json"
+  },
+  "msk_3610": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_3611": {
+   "tail": "res://assets/fx/effects/monster/Eu/etc/mirage_wind_bolt_chain.json",
+   "force": "res://assets/fx/effects/monster/Eu/etc/force_wind_bolt_chain.json"
+  },
+  "msk_3614": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_3615": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_fire.json",
+   "force": "res://assets/fx/effects/monster/Eu/etc/force_fire_bolt_chain.json"
+  },
+  "msk_12064": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_12065": {
+   "tail": "res://assets/fx/effects/monster/Eu/etc/mirage_wind_bolt_chain.json",
+   "force": "res://assets/fx/effects/monster/Eu/etc/force_wind_bolt_chain.json"
+  },
+  "msk_12067": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_12068": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_fire.json",
+   "force": "res://assets/fx/effects/monster/Eu/etc/force_fire_bolt_chain.json"
+  },
+  "msk_12080": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain.json"
+  },
+  "msk_12082": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_chain.json",
+   "force": "res://assets/fx/effects/skill/china/force_bow_chain.json"
+  },
+  "msk_12109": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_12115": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "msk_12116": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": "res://assets/fx/effects/monster/skill_bonehunter_force_screw.json"
+  }
+ },
+ "auto": {
+  "bow": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  },
+  "eu_crossbow": {
+   "tail": "res://assets/fx/effects/skill/china/mirage_bow_normal.json",
+   "force": null
+  }
+ }
+}

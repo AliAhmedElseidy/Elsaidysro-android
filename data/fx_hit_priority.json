@@ -1,0 +1,19 @@
+{
+ "note": "p93 FX_SPEC_2 hit_and_frame.which_efp (PROVEN-CODE FUN_009cd480 / FUN_009cd3f0): skillaniset2 Priority per group, only the non-zero ones (all others 0). The target's active skill with a DefenseEfp and the highest Priority wins; else the attacker's active skill (the attack itself or a buff such as an imbue) with a DamageEfp and the highest Priority.",
+ "groups": {
+  "cold_gigongta_a": 2,
+  "cold_gigongta_b": 2,
+  "cold_gigongta_c": 2,
+  "cold_gigongta_d": 2,
+  "lightning_gigongta_a": 2,
+  "lightning_gigongta_b": 2,
+  "lightning_gigongta_c": 2,
+  "lightning_gigongta_d": 2,
+  "fire_gigongta_a": 2,
+  "fire_gigongta_b": 2,
+  "fire_gigongta_c": 2,
+  "fire_gigongta_d": 2,
+  "rog_poisona_blade_a": 2,
+  "rog_poisona_blade_b": 2
+ }
+}

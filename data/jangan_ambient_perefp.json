@@ -1,0 +1,180 @@
+{
+ "$source": "JANGAN_WORLD_FX MAPPING.json pieces.A_ambient.perEfp (2026-10-05), copied as is: live particles / mesh tris per running effect",
+ "perEfp": {
+  "effects/dun/red_orange_flame.json": {
+   "attachments": 11,
+   "night": 0,
+   "liveParticlesEach": 10,
+   "meshTrisEach": 8,
+   "new": false
+  },
+  "effects/dun/red_orange_flame_glow_3small.json": {
+   "attachments": 11,
+   "night": 0,
+   "liveParticlesEach": 1,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/map/cj_pal_lamp_light.json": {
+   "attachments": 5,
+   "night": 5,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/cj_pal_lamp_orange.json": {
+   "attachments": 36,
+   "night": 36,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/map/cj_pal_lamp_orange_b.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/cj_pal_lamp_orange_s.json": {
+   "attachments": 27,
+   "night": 27,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/cj_pal_lamp_red.json": {
+   "attachments": 21,
+   "night": 21,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/cj_pal_lamp_red_b.json": {
+   "attachments": 7,
+   "night": 6,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/cj_pal_potal_blue.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 12,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/map/frame.json": {
+   "attachments": 78,
+   "night": 58,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "new": false
+  },
+  "effects/map/frame2.json": {
+   "attachments": 6,
+   "night": 0,
+   "liveParticlesEach": 3,
+   "meshTrisEach": 8,
+   "new": false
+  },
+  "effects/map/frame3.json": {
+   "attachments": 2,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 4,
+   "new": true
+  },
+  "effects/map/guild/gate_potal.json": {
+   "attachments": 5,
+   "night": 0,
+   "liveParticlesEach": 23,
+   "meshTrisEach": 384,
+   "new": true
+  },
+  "effects/map/guild/waterup_blue_small_01.json": {
+   "attachments": 5,
+   "night": 0,
+   "liveParticlesEach": 28,
+   "meshTrisEach": 144,
+   "new": true
+  },
+  "effects/map/light.json": {
+   "attachments": 10,
+   "night": 10,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/multigi.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 90,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/multugu-b.json": {
+   "attachments": 36,
+   "night": 0,
+   "liveParticlesEach": 60,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/oas_hot_etc_b.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 30,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/map/pajang.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 4,
+   "new": true
+  },
+  "effects/map/pokpomulbangul-m.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/pokpomulbangul.json": {
+   "attachments": 32,
+   "night": 0,
+   "liveParticlesEach": 120,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/pokpopapyun.json": {
+   "attachments": 4,
+   "night": 0,
+   "liveParticlesEach": 4,
+   "meshTrisEach": 0,
+   "new": true
+  },
+  "effects/map/w_cd_potal_blue_g.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 2,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/map/w_cd_shri.json": {
+   "attachments": 8,
+   "night": 0,
+   "liveParticlesEach": 30,
+   "meshTrisEach": 0,
+   "new": false
+  },
+  "effects/system/system_dungeonpotal.json": {
+   "attachments": 1,
+   "night": 0,
+   "liveParticlesEach": 54,
+   "meshTrisEach": 2401,
+   "new": true
+  }
+ }
+}

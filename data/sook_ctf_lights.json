@@ -1,0 +1,3613 @@
+{
+ "version": 1,
+ "zone": "sook_ctf",
+ "frame": "SOOK_CTF_FULL statics.json coordinates (u): dungeon space x 0.15, no z flip; y absolute; rotY = PI - yaw (same as the zone package; Godot applies it like statics.gd)",
+ "blocks": [
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "model": "room102_event",
+   "posU": [
+    92.947,
+    0.0,
+    30.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#114d88",
+   "ambientColor": "#303b3b",
+   "fogNearU": -22.5,
+   "fogFarU": 240.0,
+   "fogDensity": 0.0018,
+   "fogNearRaw": -150.0,
+   "fogFarRaw": 1600.0,
+   "lights": 18,
+   "objects": 15
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "model": "room103_event",
+   "posU": [
+    194.948,
+    0.0,
+    30.0
+   ],
+   "rotY": 1.5708,
+   "fogColor": "#882516",
+   "ambientColor": "#342f28",
+   "fogNearU": -22.5,
+   "fogFarU": 240.0,
+   "fogDensity": 0.0018,
+   "fogNearRaw": -150.0,
+   "fogFarRaw": 1600.0,
+   "lights": 20,
+   "objects": 17
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_04",
+   "model": "passage01_04_event",
+   "posU": [
+    92.947,
+    0.0,
+    -36.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#2c2306",
+   "ambientColor": "#3b391c",
+   "fogNearU": -22.5,
+   "fogFarU": 218.4,
+   "fogDensity": 0.002,
+   "fogNearRaw": -150.0,
+   "fogFarRaw": 1456.0,
+   "lights": 4,
+   "objects": 4
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_06",
+   "model": "passage01_06_event",
+   "posU": [
+    194.948,
+    0.0,
+    -36.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#2c2306",
+   "ambientColor": "#565329",
+   "fogNearU": -22.5,
+   "fogFarU": 218.4,
+   "fogDensity": 0.002,
+   "fogNearRaw": -150.0,
+   "fogFarRaw": 1456.0,
+   "lights": 4,
+   "objects": 4
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "model": "passage01_05_event",
+   "posU": [
+    143.947,
+    0.0,
+    -51.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#2c2306",
+   "ambientColor": "#373419",
+   "fogNearU": -22.5,
+   "fogFarU": 218.4,
+   "fogDensity": 0.002,
+   "fogNearRaw": -150.0,
+   "fogFarRaw": 1456.0,
+   "lights": 10,
+   "objects": 11
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_03",
+   "model": "passage01_03_event",
+   "posU": [
+    32.947,
+    0.0,
+    30.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#114d88",
+   "ambientColor": "#303b3b",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 3,
+   "objects": 3
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_02",
+   "model": "passage01_02_event",
+   "posU": [
+    23.962,
+    0.0,
+    15.058
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#114d88",
+   "ambientColor": "#313c3c",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 2,
+   "objects": 2
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_07",
+   "model": "passage01_07_event",
+   "posU": [
+    254.947,
+    0.0,
+    30.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#882516",
+   "ambientColor": "#342f28",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 3,
+   "objects": 3
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_08",
+   "model": "passage01_08_event",
+   "posU": [
+    263.947,
+    0.0,
+    15.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#882516",
+   "ambientColor": "#342f28",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 2,
+   "objects": 2
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_09",
+   "model": "passage01_09_event",
+   "posU": [
+    272.947,
+    0.0,
+    0.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#882516",
+   "ambientColor": "#342f28",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 3,
+   "objects": 4
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "model": "entroom_event",
+   "posU": [
+    -30.565,
+    0.0,
+    -0.088
+   ],
+   "rotY": -1.5708,
+   "fogColor": "#114d88",
+   "ambientColor": "#303b3b",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 8,
+   "objects": 9
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "model": "entroom_event",
+   "posU": [
+    318.46,
+    -0.0,
+    0.008
+   ],
+   "rotY": 1.5708,
+   "fogColor": "#882516",
+   "ambientColor": "#342f28",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.00201,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 8,
+   "objects": 9
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_01",
+   "model": "passage01_01_event",
+   "posU": [
+    14.947,
+    0.0,
+    -0.0
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#114d88",
+   "ambientColor": "#303b3b",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.002,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 3,
+   "objects": 4
+  }
+ ],
+ "lights": [
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point",
+   "posU": [
+    50.59,
+    4.811,
+    39.004
+   ],
+   "posRaw": [
+    337.27,
+    32.07,
+    260.03
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.3,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_1",
+   "posU": [
+    50.613,
+    4.811,
+    50.914
+   ],
+   "posRaw": [
+    337.42,
+    32.07,
+    339.43
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 47.22,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_2",
+   "posU": [
+    50.607,
+    4.811,
+    21.012
+   ],
+   "posRaw": [
+    337.38,
+    32.07,
+    140.08
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.28,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_3",
+   "posU": [
+    72.858,
+    4.811,
+    72.358
+   ],
+   "posRaw": [
+    485.72,
+    32.07,
+    482.39
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0074,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 46.88,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_4",
+   "posU": [
+    118.449,
+    4.811,
+    72.335
+   ],
+   "posRaw": [
+    789.66,
+    32.07,
+    482.23
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.3,
+   "att1": 0.0062,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 49.42,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_5",
+   "posU": [
+    130.122,
+    4.811,
+    72.256
+   ],
+   "posRaw": [
+    867.48,
+    32.07,
+    481.71
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 56.28,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_6",
+   "posU": [
+    135.282,
+    4.811,
+    49.494
+   ],
+   "posRaw": [
+    901.88,
+    32.07,
+    329.96
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0073,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 46.61,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_7",
+   "posU": [
+    135.292,
+    4.811,
+    37.792
+   ],
+   "posRaw": [
+    901.95,
+    32.07,
+    251.95
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.06,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_8",
+   "posU": [
+    125.832,
+    4.811,
+    -12.365
+   ],
+   "posRaw": [
+    838.88,
+    32.07,
+    -82.43
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 53.63,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_10",
+   "posU": [
+    102.343,
+    4.811,
+    -12.223
+   ],
+   "posRaw": [
+    682.29,
+    32.07,
+    -81.49
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0073,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.26,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_11",
+   "posU": [
+    84.4,
+    4.811,
+    -12.351
+   ],
+   "posRaw": [
+    562.67,
+    32.07,
+    -82.34
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0074,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.2,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_13",
+   "posU": [
+    60.017,
+    4.811,
+    -12.333
+   ],
+   "posRaw": [
+    400.11,
+    32.07,
+    -82.22
+   ],
+   "diffuse": [
+    0.2118,
+    0.7569,
+    0.8235
+   ],
+   "ambient": [
+    0.2431,
+    0.3059,
+    0.3451
+   ],
+   "specular": [
+    0.6275,
+    0.8196,
+    0.8863
+   ],
+   "diffuseHex": "#36c1d2",
+   "ambientHex": "#3e4e58",
+   "specularHex": "#a0d1e2",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 53.63,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_14",
+   "posU": [
+    93.671,
+    9.748,
+    29.581
+   ],
+   "posRaw": [
+    624.47,
+    64.99,
+    197.21
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 0.8,
+   "att1": 0.0072,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 0.84,
+   "heightAboveBlockOriginU": 9.75
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_15",
+   "posU": [
+    65.171,
+    5.548,
+    65.581
+   ],
+   "posRaw": [
+    434.47,
+    36.99,
+    437.21
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 45.14,
+   "heightAboveBlockOriginU": 5.55
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_16",
+   "posU": [
+    93.671,
+    5.548,
+    62.581
+   ],
+   "posRaw": [
+    624.47,
+    36.99,
+    417.21
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 1.0,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 32.59,
+   "heightAboveBlockOriginU": 5.55
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_17",
+   "posU": [
+    57.671,
+    5.548,
+    -3.418
+   ],
+   "posRaw": [
+    384.47,
+    36.99,
+    -22.79
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 48.59,
+   "heightAboveBlockOriginU": 5.55
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_18",
+   "posU": [
+    137.171,
+    5.548,
+    26.582
+   ],
+   "posRaw": [
+    914.47,
+    36.99,
+    177.21
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 0.8,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 44.35,
+   "heightAboveBlockOriginU": 5.55
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room102",
+   "name": "point_19",
+   "posU": [
+    137.171,
+    5.548,
+    4.082
+   ],
+   "posRaw": [
+    914.47,
+    36.99,
+    27.21
+   ],
+   "diffuse": [
+    0.1373,
+    0.8196,
+    0.6706
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.1412,
+    0.8157,
+    0.5686
+   ],
+   "diffuseHex": "#23d1ab",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#24d091",
+   "att0": 0.8,
+   "att1": 0.0074,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 51.26,
+   "heightAboveBlockOriginU": 5.55
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point",
+   "posU": [
+    187.165,
+    4.811,
+    72.342
+   ],
+   "posRaw": [
+    1247.77,
+    32.07,
+    482.28
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.05,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_1",
+   "posU": [
+    152.701,
+    4.811,
+    67.171
+   ],
+   "posRaw": [
+    1018.01,
+    32.07,
+    447.81
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 56.27,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_2",
+   "posU": [
+    152.601,
+    4.811,
+    9.907
+   ],
+   "posRaw": [
+    1017.34,
+    32.07,
+    66.05
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 46.87,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_3",
+   "posU": [
+    152.624,
+    4.811,
+    55.498
+   ],
+   "posRaw": [
+    1017.49,
+    32.07,
+    369.99
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 49.41,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_4",
+   "posU": [
+    175.465,
+    4.811,
+    72.33
+   ],
+   "posRaw": [
+    1169.77,
+    32.07,
+    482.2
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 46.6,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_5",
+   "posU": [
+    203.946,
+    4.811,
+    -12.344
+   ],
+   "posRaw": [
+    1359.64,
+    32.07,
+    -82.29
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.29,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_6",
+   "posU": [
+    185.953,
+    4.811,
+    -12.361
+   ],
+   "posRaw": [
+    1239.69,
+    32.07,
+    -82.41
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.31,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_7",
+   "posU": [
+    174.045,
+    4.811,
+    -12.338
+   ],
+   "posRaw": [
+    1160.3,
+    32.07,
+    -82.25
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 47.22,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_8",
+   "posU": [
+    237.322,
+    4.811,
+    62.88
+   ],
+   "posRaw": [
+    1582.15,
+    32.07,
+    419.2
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 53.64,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_9",
+   "posU": [
+    237.303,
+    4.811,
+    51.038
+   ],
+   "posRaw": [
+    1582.02,
+    32.07,
+    340.25
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 47.29,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_10",
+   "posU": [
+    237.181,
+    4.811,
+    39.393
+   ],
+   "posRaw": [
+    1581.21,
+    32.07,
+    262.62
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.27,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_11",
+   "posU": [
+    237.309,
+    4.811,
+    21.448
+   ],
+   "posRaw": [
+    1582.06,
+    32.07,
+    142.99
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 43.22,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_12",
+   "posU": [
+    237.339,
+    4.811,
+    9.022
+   ],
+   "posRaw": [
+    1582.26,
+    32.07,
+    60.15
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 47.3,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_13",
+   "posU": [
+    237.291,
+    4.811,
+    -2.934
+   ],
+   "posRaw": [
+    1581.94,
+    32.07,
+    -19.56
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 53.64,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_14",
+   "posU": [
+    195.671,
+    9.748,
+    29.581
+   ],
+   "posRaw": [
+    1304.47,
+    64.99,
+    197.21
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 0.84,
+   "heightAboveBlockOriginU": 9.75
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_15",
+   "posU": [
+    158.171,
+    5.849,
+    29.581
+   ],
+   "posRaw": [
+    1054.47,
+    38.99,
+    197.21
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 36.78,
+   "heightAboveBlockOriginU": 5.85
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_16",
+   "posU": [
+    159.671,
+    5.849,
+    1.081
+   ],
+   "posRaw": [
+    1064.47,
+    38.99,
+    7.21
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 45.62,
+   "heightAboveBlockOriginU": 5.85
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_17",
+   "posU": [
+    228.671,
+    5.849,
+    -6.418
+   ],
+   "posRaw": [
+    1524.47,
+    38.99,
+    -42.79
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 49.63,
+   "heightAboveBlockOriginU": 5.85
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_18",
+   "posU": [
+    221.171,
+    5.849,
+    74.581
+   ],
+   "posRaw": [
+    1474.47,
+    38.99,
+    497.21
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 51.72,
+   "heightAboveBlockOriginU": 5.85
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "room103",
+   "name": "point_19",
+   "posU": [
+    197.171,
+    5.849,
+    74.581
+   ],
+   "posRaw": [
+    1314.47,
+    38.99,
+    497.21
+   ],
+   "diffuse": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.502,
+    0.8196,
+    0.1412
+   ],
+   "diffuseHex": "#80d124",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#80d124",
+   "att0": 1.0,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 44.64,
+   "heightAboveBlockOriginU": 5.85
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_04",
+   "name": "point_1",
+   "posU": [
+    97.403,
+    4.811,
+    -22.431
+   ],
+   "posRaw": [
+    649.35,
+    32.07,
+    -149.54
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 14.28,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_04",
+   "name": "point_3",
+   "posU": [
+    88.482,
+    4.811,
+    -31.506
+   ],
+   "posRaw": [
+    589.88,
+    32.07,
+    -210.04
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.0074,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.34,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_04",
+   "name": "point_4",
+   "posU": [
+    97.443,
+    4.811,
+    -40.492
+   ],
+   "posRaw": [
+    649.62,
+    32.07,
+    -269.95
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.36,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_04",
+   "name": "point_6",
+   "posU": [
+    88.443,
+    4.811,
+    -49.531
+   ],
+   "posRaw": [
+    589.62,
+    32.07,
+    -330.21
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 14.26,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_06",
+   "name": "point",
+   "posU": [
+    193.463,
+    4.811,
+    -55.449
+   ],
+   "posRaw": [
+    1289.75,
+    32.07,
+    -369.66
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 3.5,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 19.51,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_06",
+   "name": "point_2",
+   "posU": [
+    199.431,
+    4.811,
+    -40.461
+   ],
+   "posRaw": [
+    1329.54,
+    32.07,
+    -269.74
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 3.5,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.32,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_06",
+   "name": "point_5",
+   "posU": [
+    190.387,
+    4.811,
+    -31.266
+   ],
+   "posRaw": [
+    1269.25,
+    32.07,
+    -208.44
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 3.5,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.57,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_06",
+   "name": "point_6",
+   "posU": [
+    199.431,
+    4.811,
+    -22.45
+   ],
+   "posRaw": [
+    1329.54,
+    32.07,
+    -149.67
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 3.5,
+   "att1": 0.0075,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 14.27,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point",
+   "posU": [
+    103.37,
+    4.811,
+    -55.615
+   ],
+   "posRaw": [
+    689.13,
+    32.07,
+    -370.77
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 40.84,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_2",
+   "posU": [
+    112.236,
+    4.811,
+    -46.473
+   ],
+   "posRaw": [
+    748.24,
+    32.07,
+    -309.82
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 32.03,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_5",
+   "posU": [
+    121.485,
+    4.811,
+    -55.342
+   ],
+   "posRaw": [
+    809.9,
+    32.07,
+    -368.95
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.0074,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 22.88,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_6",
+   "posU": [
+    130.457,
+    4.811,
+    -46.522
+   ],
+   "posRaw": [
+    869.71,
+    32.07,
+    -310.15
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 14.21,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_9",
+   "posU": [
+    139.654,
+    4.811,
+    -55.477
+   ],
+   "posRaw": [
+    931.03,
+    32.07,
+    -369.85
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.2,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_10",
+   "posU": [
+    148.519,
+    4.811,
+    -46.476
+   ],
+   "posRaw": [
+    990.13,
+    32.07,
+    -309.84
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 6.43,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_13",
+   "posU": [
+    157.493,
+    4.811,
+    -55.502
+   ],
+   "posRaw": [
+    1049.95,
+    32.07,
+    -370.01
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 14.27,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_14",
+   "posU": [
+    166.416,
+    4.811,
+    -46.626
+   ],
+   "posRaw": [
+    1109.44,
+    32.07,
+    -310.84
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 22.89,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_17",
+   "posU": [
+    175.495,
+    4.811,
+    -55.509
+   ],
+   "posRaw": [
+    1169.97,
+    32.07,
+    -370.06
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.87,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_05",
+   "name": "point_18",
+   "posU": [
+    184.423,
+    4.811,
+    -46.488
+   ],
+   "posRaw": [
+    1229.49,
+    32.07,
+    -309.92
+   ],
+   "diffuse": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "ambient": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "specular": [
+    0.9137,
+    0.6824,
+    0.2235
+   ],
+   "diffuseHex": "#e9ae39",
+   "ambientHex": "#4c4c4c",
+   "specularHex": "#e9ae39",
+   "att0": 2.7,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 40.73,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_03",
+   "name": "point",
+   "posU": [
+    19.477,
+    4.811,
+    28.416
+   ],
+   "posRaw": [
+    129.85,
+    32.07,
+    189.44
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.4,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 13.56,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_03",
+   "name": "point_1",
+   "posU": [
+    34.73,
+    4.811,
+    34.557
+   ],
+   "posRaw": [
+    231.53,
+    32.07,
+    230.38
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.4,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 4.89,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_03",
+   "name": "point_2",
+   "posU": [
+    43.644,
+    4.811,
+    25.498
+   ],
+   "posRaw": [
+    290.96,
+    32.07,
+    169.99
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.4,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 11.61,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_02",
+   "name": "point",
+   "posU": [
+    28.443,
+    4.811,
+    19.494
+   ],
+   "posRaw": [
+    189.62,
+    32.07,
+    129.96
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.5,
+   "att1": 0.0078,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 6.31,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_02",
+   "name": "point_1",
+   "posU": [
+    19.488,
+    4.811,
+    10.527
+   ],
+   "posRaw": [
+    129.92,
+    32.07,
+    70.18
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.5,
+   "att1": 0.0078,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 6.37,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_07",
+   "name": "point",
+   "posU": [
+    253.234,
+    4.811,
+    34.578
+   ],
+   "posRaw": [
+    1688.23,
+    32.07,
+    230.52
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 4.89,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_07",
+   "name": "point_1",
+   "posU": [
+    244.5,
+    4.811,
+    25.494
+   ],
+   "posRaw": [
+    1630.0,
+    32.07,
+    169.96
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 11.38,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_07",
+   "name": "point_2",
+   "posU": [
+    268.425,
+    4.811,
+    28.329
+   ],
+   "posRaw": [
+    1789.5,
+    32.07,
+    188.86
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 13.58,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_08",
+   "name": "point",
+   "posU": [
+    268.295,
+    4.811,
+    10.474
+   ],
+   "posRaw": [
+    1788.63,
+    32.07,
+    69.83
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 6.28,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_08",
+   "name": "point_1",
+   "posU": [
+    259.461,
+    4.811,
+    19.519
+   ],
+   "posRaw": [
+    1729.74,
+    32.07,
+    130.13
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 6.37,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_09",
+   "name": "point",
+   "posU": [
+    259.469,
+    4.811,
+    1.512
+   ],
+   "posRaw": [
+    1729.79,
+    32.07,
+    10.08
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 13.56,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_09",
+   "name": "point_1",
+   "posU": [
+    283.479,
+    4.811,
+    4.462
+   ],
+   "posRaw": [
+    1889.86,
+    32.07,
+    29.75
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 11.44,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_09",
+   "name": "point_2",
+   "posU": [
+    274.45,
+    4.811,
+    -4.347
+   ],
+   "posRaw": [
+    1829.67,
+    32.07,
+    -28.98
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 4.6,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point",
+   "posU": [
+    -60.097,
+    4.811,
+    9.81
+   ],
+   "posRaw": [
+    -400.65,
+    32.07,
+    65.4
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.15,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_1",
+   "posU": [
+    -60.097,
+    4.811,
+    -9.757
+   ],
+   "posRaw": [
+    -400.65,
+    32.07,
+    -65.05
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.07,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_2",
+   "posU": [
+    -1.202,
+    4.811,
+    9.687
+   ],
+   "posRaw": [
+    -8.01,
+    32.07,
+    64.58
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.95,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_3",
+   "posU": [
+    -1.202,
+    4.811,
+    -10.008
+   ],
+   "posRaw": [
+    -8.01,
+    32.07,
+    -66.72
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.99,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_4",
+   "posU": [
+    -38.988,
+    4.811,
+    29.877
+   ],
+   "posRaw": [
+    -259.92,
+    32.07,
+    199.18
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.13,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_5",
+   "posU": [
+    -22.047,
+    4.811,
+    29.881
+   ],
+   "posRaw": [
+    -146.98,
+    32.07,
+    199.21
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.16,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_6",
+   "posU": [
+    -40.154,
+    4.811,
+    -29.01
+   ],
+   "posRaw": [
+    -267.69,
+    32.07,
+    -193.4
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.47,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_01",
+   "name": "point_7",
+   "posU": [
+    -21.308,
+    4.811,
+    -29.004
+   ],
+   "posRaw": [
+    -142.05,
+    32.07,
+    -193.36
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.36,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point",
+   "posU": [
+    347.992,
+    4.811,
+    -9.889
+   ],
+   "posRaw": [
+    2319.95,
+    32.07,
+    -65.93
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.15,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_1",
+   "posU": [
+    347.992,
+    4.811,
+    9.678
+   ],
+   "posRaw": [
+    2319.95,
+    32.07,
+    64.52
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.08,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_2",
+   "posU": [
+    289.096,
+    4.811,
+    -9.766
+   ],
+   "posRaw": [
+    1927.31,
+    32.07,
+    -65.11
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.95,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_3",
+   "posU": [
+    289.096,
+    4.811,
+    9.927
+   ],
+   "posRaw": [
+    1927.31,
+    32.07,
+    66.18
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.99,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_4",
+   "posU": [
+    326.883,
+    4.811,
+    -29.956
+   ],
+   "posRaw": [
+    2179.22,
+    32.07,
+    -199.71
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.13,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_5",
+   "posU": [
+    309.942,
+    4.811,
+    -29.961
+   ],
+   "posRaw": [
+    2066.28,
+    32.07,
+    -199.74
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 31.16,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_6",
+   "posU": [
+    328.048,
+    4.811,
+    28.929
+   ],
+   "posRaw": [
+    2186.99,
+    32.07,
+    192.86
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.47,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "revival_02",
+   "name": "point_7",
+   "posU": [
+    309.202,
+    4.811,
+    28.925
+   ],
+   "posRaw": [
+    2061.35,
+    32.07,
+    192.83
+   ],
+   "diffuse": [
+    0.9804,
+    0.702,
+    0.3137
+   ],
+   "ambient": [
+    0.349,
+    0.2745,
+    0.2392
+   ],
+   "specular": [
+    0.9882,
+    0.7922,
+    0.6118
+   ],
+   "diffuseHex": "#fab350",
+   "ambientHex": "#59463d",
+   "specularHex": "#fcca9c",
+   "att0": 0.8,
+   "att1": 0.008,
+   "att2": 0.0,
+   "horizontalDistanceFromBlockOriginU": 30.36,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_01",
+   "name": "point",
+   "posU": [
+    4.474,
+    4.811,
+    4.512
+   ],
+   "posRaw": [
+    29.83,
+    32.07,
+    30.08
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.2,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 11.4,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_01",
+   "name": "point_1",
+   "posU": [
+    13.46,
+    4.811,
+    -4.471
+   ],
+   "posRaw": [
+    89.73,
+    32.07,
+    -29.81
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.2,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 4.71,
+   "heightAboveBlockOriginU": 4.81
+  },
+  {
+   "zone": "sook_ctf",
+   "block": "passage01_01",
+   "name": "point_2",
+   "posU": [
+    28.446,
+    4.811,
+    1.558
+   ],
+   "posRaw": [
+    189.64,
+    32.07,
+    10.39
+   ],
+   "diffuse": [
+    0.3882,
+    0.6039,
+    0.902
+   ],
+   "ambient": [
+    0.1333,
+    0.2118,
+    0.2588
+   ],
+   "specular": [
+    0.7255,
+    0.8824,
+    0.9333
+   ],
+   "diffuseHex": "#639ae6",
+   "ambientHex": "#223642",
+   "specularHex": "#b9e1ee",
+   "att0": 3.2,
+   "att1": 0.0081,
+   "att2": 1.5,
+   "horizontalDistanceFromBlockOriginU": 13.59,
+   "heightAboveBlockOriginU": 4.81
+  }
+ ]
+}

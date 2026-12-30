@@ -1,0 +1,3868 @@
+{
+ "version": 2,
+ "zone": "arena_1v1",
+ "frame": "dungeon space x 0.15, no z flip (same as sook_ctf / zealot); rotY = PI - yaw; y absolute",
+ "$labels": "PROVEN (RE CLOSE_LIGHT LT-04/05/06/15/16/18): first u32 after the AABB = block AMBIENT, second = FOG; light = pos, diffuse, ambient, specular, Att0/1/2, att = 1/(Att0 + Att1*d + Att2*d^2), d in native units; no range; fog = EXP 2^-(density*zView)^2",
+ "blocks": [
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "model": "jinsi_floor02_small_01",
+   "posU": [
+    -1810.23,
+    0.0,
+    842.718
+   ],
+   "rotY": 3.1416,
+   "fogColor": "#4351b6",
+   "ambientColor": "#7e79c4",
+   "fogNearU": -30.0,
+   "fogFarU": 150.0,
+   "fogDensity": 0.0003,
+   "fogNearRaw": -200.0,
+   "fogFarRaw": 1000.0,
+   "lights": 101,
+   "objects": 100
+  }
+ ],
+ "lights": [
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point",
+   "posU": [
+    -1550.232,
+    36.034,
+    1009.02
+   ],
+   "posRaw": [
+    -10334.88,
+    240.23,
+    6726.8
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 308.63,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_1",
+   "posU": [
+    -1550.232,
+    36.034,
+    675.736
+   ],
+   "posRaw": [
+    -10334.88,
+    240.23,
+    4504.91
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 309.0,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_2",
+   "posU": [
+    -1644.91,
+    36.034,
+    587.388
+   ],
+   "posRaw": [
+    -10966.07,
+    240.23,
+    3915.92
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 304.18,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_3",
+   "posU": [
+    -1979.056,
+    36.034,
+    587.388
+   ],
+   "posRaw": [
+    -13193.71,
+    240.23,
+    3915.92
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 306.1,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_4",
+   "posU": [
+    -2073.265,
+    36.034,
+    675.436
+   ],
+   "posRaw": [
+    -13821.77,
+    240.23,
+    4502.91
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 311.72,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_5",
+   "posU": [
+    -2073.099,
+    36.034,
+    1008.651
+   ],
+   "posRaw": [
+    -13820.66,
+    240.23,
+    6724.34
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 310.86,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_6",
+   "posU": [
+    -1978.368,
+    36.034,
+    1106.314
+   ],
+   "posRaw": [
+    -13189.12,
+    240.23,
+    7375.43
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 312.66,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_7",
+   "posU": [
+    -1644.261,
+    36.034,
+    1106.314
+   ],
+   "posRaw": [
+    -10961.74,
+    240.23,
+    7375.43
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 311.49,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_8",
+   "posU": [
+    -2022.202,
+    36.034,
+    1060.946
+   ],
+   "posRaw": [
+    -13481.35,
+    240.23,
+    7072.97
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 304.23,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_9",
+   "posU": [
+    -2021.716,
+    36.034,
+    636.801
+   ],
+   "posRaw": [
+    -13478.11,
+    240.23,
+    4245.34
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 295.18,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_10",
+   "posU": [
+    -1602.215,
+    36.034,
+    636.804
+   ],
+   "posRaw": [
+    -10681.43,
+    240.23,
+    4245.36
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 20.0,
+   "att1": 0.05,
+   "att2": 0.001,
+   "horizontalDistanceFromBlockOriginU": 292.7,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_11",
+   "posU": [
+    -1601.688,
+    36.034,
+    1061.236
+   ],
+   "posRaw": [
+    -10677.92,
+    240.23,
+    7074.91
+   ],
+   "diffuse": [
+    0.4902,
+    0.5294,
+    0.8118
+   ],
+   "ambient": [
+    0.0549,
+    0.0863,
+    0.2196
+   ],
+   "specular": [
+    0.9176,
+    0.9255,
+    0.9686
+   ],
+   "diffuseHex": "#7d87cf",
+   "ambientHex": "#0e1638",
+   "specularHex": "#eaecf7",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 302.06,
+   "heightAboveBlockOriginU": 36.03
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_12",
+   "posU": [
+    -1785.687,
+    38.592,
+    573.97
+   ],
+   "posRaw": [
+    -11904.58,
+    257.28,
+    3826.47
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 269.87,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_13",
+   "posU": [
+    -1837.713,
+    38.592,
+    573.498
+   ],
+   "posRaw": [
+    -12251.42,
+    257.28,
+    3823.32
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 270.62,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_14",
+   "posU": [
+    -1748.935,
+    44.878,
+    569.678
+   ],
+   "posRaw": [
+    -11659.57,
+    299.19,
+    3797.85
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 279.84,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_15",
+   "posU": [
+    -1874.928,
+    44.878,
+    569.678
+   ],
+   "posRaw": [
+    -12499.52,
+    299.19,
+    3797.85
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 280.6,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_16",
+   "posU": [
+    -1747.781,
+    44.878,
+    1124.056
+   ],
+   "posRaw": [
+    -11651.87,
+    299.19,
+    7493.71
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 288.19,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_17",
+   "posU": [
+    -1784.934,
+    38.592,
+    1120.231
+   ],
+   "posRaw": [
+    -11899.56,
+    257.28,
+    7468.21
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 278.66,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_18",
+   "posU": [
+    -1836.958,
+    38.592,
+    1119.879
+   ],
+   "posRaw": [
+    -12246.39,
+    257.28,
+    7465.86
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 278.45,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_19",
+   "posU": [
+    -1873.734,
+    44.878,
+    1124.056
+   ],
+   "posRaw": [
+    -12491.56,
+    299.19,
+    7493.71
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 288.42,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_20",
+   "posU": [
+    -2090.748,
+    44.878,
+    775.713
+   ],
+   "posRaw": [
+    -13938.32,
+    299.19,
+    5171.42
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 288.41,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_21",
+   "posU": [
+    -2086.351,
+    38.592,
+    812.413
+   ],
+   "posRaw": [
+    -13909.01,
+    257.28,
+    5416.09
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 277.78,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_22",
+   "posU": [
+    -2086.969,
+    38.592,
+    864.523
+   ],
+   "posRaw": [
+    -13913.13,
+    257.28,
+    5763.49
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 277.6,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_23",
+   "posU": [
+    -2090.748,
+    44.878,
+    901.634
+   ],
+   "posRaw": [
+    -13938.32,
+    299.19,
+    6010.89
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 286.64,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_24",
+   "posU": [
+    -1532.502,
+    44.878,
+    775.569
+   ],
+   "posRaw": [
+    -10216.68,
+    299.19,
+    5170.46
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 285.73,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_25",
+   "posU": [
+    -1536.215,
+    38.592,
+    812.68
+   ],
+   "posRaw": [
+    -10241.43,
+    257.28,
+    5417.87
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 275.66,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_26",
+   "posU": [
+    -1536.75,
+    38.592,
+    864.736
+   ],
+   "posRaw": [
+    -10245.0,
+    257.28,
+    5764.91
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 274.36,
+   "heightAboveBlockOriginU": 38.59
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_27",
+   "posU": [
+    -1532.548,
+    44.878,
+    901.49
+   ],
+   "posRaw": [
+    -10216.99,
+    299.19,
+    6009.93
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 283.83,
+   "heightAboveBlockOriginU": 44.88
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_28",
+   "posU": [
+    -1727.705,
+    39.672,
+    1063.146
+   ],
+   "posRaw": [
+    -11518.03,
+    264.48,
+    7087.64
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 235.37,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_29",
+   "posU": [
+    -1716.099,
+    39.672,
+    1009.666
+   ],
+   "posRaw": [
+    -11440.66,
+    264.48,
+    6731.11
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 191.66,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_31",
+   "posU": [
+    -1647.677,
+    39.672,
+    934.359
+   ],
+   "posRaw": [
+    -10984.51,
+    264.48,
+    6229.06
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 186.61,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_32",
+   "posU": [
+    -1638.926,
+    39.672,
+    1014.435
+   ],
+   "posRaw": [
+    -10926.17,
+    264.48,
+    6762.9
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 242.55,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_33",
+   "posU": [
+    -1715.196,
+    39.672,
+    946.624
+   ],
+   "posRaw": [
+    -11434.64,
+    264.48,
+    6310.83
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 140.81,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_34",
+   "posU": [
+    -1893.31,
+    39.672,
+    1058.692
+   ],
+   "posRaw": [
+    -12622.07,
+    264.48,
+    7057.95
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 231.4,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_35",
+   "posU": [
+    -1906.553,
+    39.672,
+    1009.833
+   ],
+   "posRaw": [
+    -12710.35,
+    264.48,
+    6732.22
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 192.89,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_36",
+   "posU": [
+    -1906.553,
+    39.672,
+    934.302
+   ],
+   "posRaw": [
+    -12710.35,
+    264.48,
+    6228.68
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 132.91,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_37",
+   "posU": [
+    -1990.591,
+    39.672,
+    1020.055
+   ],
+   "posRaw": [
+    -13270.61,
+    264.48,
+    6800.37
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 252.94,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_38",
+   "posU": [
+    -2025.721,
+    39.672,
+    916.491
+   ],
+   "posRaw": [
+    -13504.81,
+    264.48,
+    6109.94
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 227.77,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_39",
+   "posU": [
+    -1976.838,
+    39.672,
+    934.684
+   ],
+   "posRaw": [
+    -13178.92,
+    264.48,
+    6231.23
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 190.31,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_40",
+   "posU": [
+    -1905.157,
+    39.672,
+    747.72
+   ],
+   "posRaw": [
+    -12701.05,
+    264.48,
+    4984.8
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 134.3,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_41",
+   "posU": [
+    -1977.228,
+    39.672,
+    742.963
+   ],
+   "posRaw": [
+    -13181.52,
+    264.48,
+    4953.09
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 194.52,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_42",
+   "posU": [
+    -2029.785,
+    39.672,
+    770.499
+   ],
+   "posRaw": [
+    -13531.9,
+    264.48,
+    5136.66
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 231.13,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_43",
+   "posU": [
+    -1907.466,
+    39.672,
+    679.056
+   ],
+   "posRaw": [
+    -12716.44,
+    264.48,
+    4527.04
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 190.37,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_44",
+   "posU": [
+    -1983.474,
+    39.672,
+    664.766
+   ],
+   "posRaw": [
+    -13223.16,
+    264.48,
+    4431.77
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 248.36,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_45",
+   "posU": [
+    -1889.466,
+    39.672,
+    625.425
+   ],
+   "posRaw": [
+    -12596.44,
+    264.48,
+    4169.5
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 231.29,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_46",
+   "posU": [
+    -1715.894,
+    39.672,
+    678.781
+   ],
+   "posRaw": [
+    -11439.29,
+    264.48,
+    4525.21
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 189.14,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_47",
+   "posU": [
+    -1634.787,
+    39.672,
+    665.511
+   ],
+   "posRaw": [
+    -10898.58,
+    264.48,
+    4436.74
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 22.4,
+   "att1": 0.05,
+   "att2": 0.001,
+   "horizontalDistanceFromBlockOriginU": 249.36,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_48",
+   "posU": [
+    -1742.572,
+    39.672,
+    629.604
+   ],
+   "posRaw": [
+    -11617.15,
+    264.48,
+    4197.36
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 223.6,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_49",
+   "posU": [
+    -1594.131,
+    39.672,
+    932.301
+   ],
+   "posRaw": [
+    -10627.54,
+    264.48,
+    6215.34
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 233.93,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_50",
+   "posU": [
+    -1710.491,
+    39.672,
+    747.243
+   ],
+   "posRaw": [
+    -11403.27,
+    264.48,
+    4981.62
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 138.07,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_51",
+   "posU": [
+    -1638.9,
+    39.672,
+    743.001
+   ],
+   "posRaw": [
+    -10926.0,
+    264.48,
+    4953.34
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 198.24,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_52",
+   "posU": [
+    -1550.484,
+    39.672,
+    734.425
+   ],
+   "posRaw": [
+    -10336.56,
+    264.48,
+    4896.17
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 281.42,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_53",
+   "posU": [
+    -1550.463,
+    39.672,
+    942.754
+   ],
+   "posRaw": [
+    -10336.42,
+    264.48,
+    6285.03
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 278.36,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_54",
+   "posU": [
+    -1706.797,
+    39.672,
+    1107.246
+   ],
+   "posRaw": [
+    -11378.65,
+    264.48,
+    7381.64
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 284.03,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_55",
+   "posU": [
+    -1914.843,
+    39.672,
+    1107.249
+   ],
+   "posRaw": [
+    -12765.62,
+    264.48,
+    7381.66
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 284.47,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_56",
+   "posU": [
+    -2073.305,
+    39.672,
+    943.372
+   ],
+   "posRaw": [
+    -13822.03,
+    264.48,
+    6289.15
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 281.67,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_57",
+   "posU": [
+    -2073.01,
+    39.672,
+    735.938
+   ],
+   "posRaw": [
+    -13820.07,
+    264.48,
+    4906.25
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 283.65,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_58",
+   "posU": [
+    -1915.432,
+    39.672,
+    585.612
+   ],
+   "posRaw": [
+    -12769.55,
+    264.48,
+    3904.08
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 277.8,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_59",
+   "posU": [
+    -1707.684,
+    39.672,
+    585.298
+   ],
+   "posRaw": [
+    -11384.56,
+    264.48,
+    3901.99
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2471,
+    0.102,
+    0.0275
+   ],
+   "specular": [
+    0.9569,
+    0.8588,
+    0.7137
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#3f1a07",
+   "specularHex": "#f4dbb6",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 277.09,
+   "heightAboveBlockOriginU": 39.67
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_60",
+   "posU": [
+    -1811.619,
+    25.011,
+    845.141
+   ],
+   "posRaw": [
+    -12077.46,
+    166.74,
+    5634.27
+   ],
+   "diffuse": [
+    0.9216,
+    0.8196,
+    0.4588
+   ],
+   "ambient": [
+    0.5922,
+    0.4745,
+    0.0667
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#ebd175",
+   "ambientHex": "#977911",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 2.79,
+   "heightAboveBlockOriginU": 25.01
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_61",
+   "posU": [
+    -1778.472,
+    37.395,
+    923.616
+   ],
+   "posRaw": [
+    -11856.48,
+    249.3,
+    6157.44
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 86.91,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_62",
+   "posU": [
+    -1778.472,
+    37.395,
+    966.298
+   ],
+   "posRaw": [
+    -11856.48,
+    249.3,
+    6441.99
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 127.6,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_63",
+   "posU": [
+    -1778.472,
+    37.395,
+    1010.003
+   ],
+   "posRaw": [
+    -11856.48,
+    249.3,
+    6733.35
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 170.27,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_64",
+   "posU": [
+    -1778.472,
+    37.395,
+    1055.223
+   ],
+   "posRaw": [
+    -11856.48,
+    249.3,
+    7034.82
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 214.86,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_65",
+   "posU": [
+    -1778.472,
+    37.395,
+    1104.429
+   ],
+   "posRaw": [
+    -11856.48,
+    249.3,
+    7362.86
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 263.63,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_66",
+   "posU": [
+    -1843.203,
+    37.395,
+    966.298
+   ],
+   "posRaw": [
+    -12288.02,
+    249.3,
+    6441.99
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 127.9,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_67",
+   "posU": [
+    -1843.203,
+    37.395,
+    1010.003
+   ],
+   "posRaw": [
+    -12288.02,
+    249.3,
+    6733.35
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 170.5,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_68",
+   "posU": [
+    -1843.203,
+    37.395,
+    1055.223
+   ],
+   "posRaw": [
+    -12288.02,
+    249.3,
+    7034.82
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 215.05,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_69",
+   "posU": [
+    -1843.203,
+    37.395,
+    1104.429
+   ],
+   "posRaw": [
+    -12288.02,
+    249.3,
+    7362.86
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 263.78,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_70",
+   "posU": [
+    -1843.203,
+    37.395,
+    923.616
+   ],
+   "posRaw": [
+    -12288.02,
+    249.3,
+    6157.44
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 87.36,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_71",
+   "posU": [
+    -1726.998,
+    37.395,
+    807.457
+   ],
+   "posRaw": [
+    -11513.32,
+    249.3,
+    5383.05
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 90.39,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_72",
+   "posU": [
+    -1682.937,
+    37.395,
+    807.457
+   ],
+   "posRaw": [
+    -11219.58,
+    249.3,
+    5383.05
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 132.09,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_73",
+   "posU": [
+    -1639.234,
+    37.395,
+    807.457
+   ],
+   "posRaw": [
+    -10928.23,
+    249.3,
+    5383.05
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 174.59,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_74",
+   "posU": [
+    -1546.185,
+    37.395,
+    807.457
+   ],
+   "posRaw": [
+    -10307.9,
+    249.3,
+    5383.05
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 266.39,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_75",
+   "posU": [
+    -1594.013,
+    37.395,
+    807.457
+   ],
+   "posRaw": [
+    -10626.75,
+    249.3,
+    5383.05
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 219.07,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_76",
+   "posU": [
+    -1639.234,
+    37.395,
+    869.917
+   ],
+   "posRaw": [
+    -10928.23,
+    249.3,
+    5799.45
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 173.15,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_77",
+   "posU": [
+    -1594.013,
+    37.395,
+    869.917
+   ],
+   "posRaw": [
+    -10626.75,
+    249.3,
+    5799.45
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 217.92,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_78",
+   "posU": [
+    -1546.185,
+    37.395,
+    869.917
+   ],
+   "posRaw": [
+    -10307.9,
+    249.3,
+    5799.45
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 265.44,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_79",
+   "posU": [
+    -1726.998,
+    37.395,
+    869.917
+   ],
+   "posRaw": [
+    -11513.32,
+    249.3,
+    5799.45
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 87.56,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_80",
+   "posU": [
+    -1682.937,
+    37.395,
+    869.917
+   ],
+   "posRaw": [
+    -11219.58,
+    249.3,
+    5799.45
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 130.17,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_81",
+   "posU": [
+    -1895.758,
+    37.395,
+    870.212
+   ],
+   "posRaw": [
+    -12638.39,
+    249.3,
+    5801.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 89.84,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_82",
+   "posU": [
+    -1938.441,
+    37.395,
+    870.212
+   ],
+   "posRaw": [
+    -12922.94,
+    249.3,
+    5801.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 131.13,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_83",
+   "posU": [
+    -1982.144,
+    37.395,
+    870.212
+   ],
+   "posRaw": [
+    -13214.29,
+    249.3,
+    5801.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 174.1,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_84",
+   "posU": [
+    -2075.458,
+    37.395,
+    870.212
+   ],
+   "posRaw": [
+    -13836.39,
+    249.3,
+    5801.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 266.65,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_85",
+   "posU": [
+    -2027.365,
+    37.395,
+    870.212
+   ],
+   "posRaw": [
+    -13515.77,
+    249.3,
+    5801.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 218.87,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_86",
+   "posU": [
+    -1982.144,
+    37.395,
+    807.764
+   ],
+   "posRaw": [
+    -13214.29,
+    249.3,
+    5385.09
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 175.43,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_87",
+   "posU": [
+    -2027.365,
+    37.395,
+    807.764
+   ],
+   "posRaw": [
+    -13515.77,
+    249.3,
+    5385.09
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 219.93,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_88",
+   "posU": [
+    -2075.458,
+    37.395,
+    807.764
+   ],
+   "posRaw": [
+    -13836.39,
+    249.3,
+    5385.09
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 267.52,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_89",
+   "posU": [
+    -1895.758,
+    37.395,
+    807.764
+   ],
+   "posRaw": [
+    -12638.39,
+    249.3,
+    5385.09
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 92.4,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_90",
+   "posU": [
+    -1938.441,
+    37.395,
+    807.764
+   ],
+   "posRaw": [
+    -12922.94,
+    249.3,
+    5385.09
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 132.89,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_91",
+   "posU": [
+    -1843.394,
+    37.395,
+    754.261
+   ],
+   "posRaw": [
+    -12289.29,
+    249.3,
+    5028.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 94.47,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_92",
+   "posU": [
+    -1843.394,
+    37.395,
+    713.124
+   ],
+   "posRaw": [
+    -12289.29,
+    249.3,
+    4754.16
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 133.77,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_93",
+   "posU": [
+    -1843.394,
+    37.395,
+    669.42
+   ],
+   "posRaw": [
+    -12289.29,
+    249.3,
+    4462.8
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 176.44,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_94",
+   "posU": [
+    -1843.394,
+    37.395,
+    582.765
+   ],
+   "posRaw": [
+    -12289.29,
+    249.3,
+    3885.1
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 262.06,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_95",
+   "posU": [
+    -1843.394,
+    37.395,
+    624.897
+   ],
+   "posRaw": [
+    -12289.29,
+    249.3,
+    4165.98
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 220.33,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_96",
+   "posU": [
+    -1778.069,
+    37.395,
+    669.42
+   ],
+   "posRaw": [
+    -11853.79,
+    249.3,
+    4462.8
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 176.26,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_97",
+   "posU": [
+    -1778.069,
+    37.395,
+    624.897
+   ],
+   "posRaw": [
+    -11853.79,
+    249.3,
+    4165.98
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 220.18,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_98",
+   "posU": [
+    -1778.069,
+    37.395,
+    582.765
+   ],
+   "posRaw": [
+    -11853.79,
+    249.3,
+    3885.1
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 261.93,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_99",
+   "posU": [
+    -1778.069,
+    37.395,
+    754.261
+   ],
+   "posRaw": [
+    -11853.79,
+    249.3,
+    5028.41
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 94.12,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_100",
+   "posU": [
+    -1778.069,
+    37.395,
+    713.124
+   ],
+   "posRaw": [
+    -11853.79,
+    249.3,
+    4754.16
+   ],
+   "diffuse": [
+    0.2431,
+    0.5451,
+    0.898
+   ],
+   "ambient": [
+    0.0431,
+    0.1686,
+    0.3647
+   ],
+   "specular": [
+    0.8314,
+    0.8941,
+    0.9765
+   ],
+   "diffuseHex": "#3e8be5",
+   "ambientHex": "#0b2b5d",
+   "specularHex": "#d4e4f9",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 133.53,
+   "heightAboveBlockOriginU": 37.4
+  },
+  {
+   "zone": "arena_1v1",
+   "block": "jinsi_floor02_small_01",
+   "name": "point_30",
+   "posU": [
+    -1604.619,
+    39.66,
+    782.141
+   ],
+   "posRaw": [
+    -10697.46,
+    264.4,
+    5214.27
+   ],
+   "diffuse": [
+    0.8196,
+    0.5255,
+    0.1098
+   ],
+   "ambient": [
+    0.2196,
+    0.1412,
+    0.0275
+   ],
+   "specular": [
+    0.9765,
+    0.9176,
+    0.8314
+   ],
+   "diffuseHex": "#d1861c",
+   "ambientHex": "#382407",
+   "specularHex": "#f9ead4",
+   "att0": 0.0,
+   "att1": 0.005,
+   "att2": 0.0002,
+   "horizontalDistanceFromBlockOriginU": 214.35,
+   "heightAboveBlockOriginU": 39.66
+  }
+ ]
+}

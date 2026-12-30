@@ -1,0 +1,35 @@
+{
+ "_doc": "p0013: premium = an original buff (PREMIUM_ORIGINAL.zip). tiers = our premium.update tier -> the 28-day Premium package icon/name; kinds = the time-service tickets, used when the server sends premium.update.kind. Description lines are built only from payload fields (expPct, spPct, dailyMs, todayLeftMs, expiresAt).",
+ "tiers": {
+  "gold": {
+   "icon": "prem/mall_premium_goldtime",
+   "name": "Premium Gold Time"
+  },
+  "silver": {
+   "icon": "prem/mall_premium_global_silvertime",
+   "name": "Premium Silver Time"
+  },
+  "bronze": {
+   "icon": "prem/mall_premium_global_silvertime",
+   "name": "Bronze Premium"
+  }
+ },
+ "kinds": {
+  "gold_time": {
+   "icon": "prem/mall_gold_time_service_ticket",
+   "name": "Gold Time Service"
+  },
+  "silver_time": {
+   "icon": "prem/mall_silver_time_service_ticket",
+   "name": "Silver Time Service"
+  },
+  "premium_gold": {
+   "icon": "prem/mall_premium_goldtime",
+   "name": "Premium Gold Time"
+  },
+  "premium_silver": {
+   "icon": "prem/mall_premium_global_silvertime",
+   "name": "Premium Silver Time"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "perEfp": {
+  "effects/map/frame5.json": {
+   "liveParticlesEach": 10
+  },
+  "effects/map/frame5-b.json": {
+   "liveParticlesEach": 10
+  },
+  "effects/map/cj_pal_lamp_blue_b.json": {
+   "liveParticlesEach": 2
+  },
+  "effects/map/cj_pal_lamp_orange02_b.json": {
+   "liveParticlesEach": 1
+  },
+  "effects/map/cj_pal_lamp_orange02_s.json": {
+   "liveParticlesEach": 1
+  },
+  "effects/dun/up_smoke.json": {
+   "liveParticlesEach": 6
+  }
+ }
+}

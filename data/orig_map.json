@@ -1,0 +1,1970 @@
+{
+ "_doc": "part 5 original map data (game coords). px = gx/9 + 2848, py = 704 - gz/9. tier -1 = town name (centred on its plate), 0 = towns/forts/regions (always), 1 = dungeons/temples (zoom >= 0.75 css px per art px), 2 = small places (>= 1.5)",
+ "markers": [
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_jangan@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": 9360.0,
+   "z": 1998.0,
+   "opens": "1"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_donhwang@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": 5067.0,
+   "z": 3438.0,
+   "opens": "2"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_khotan@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": -108.0,
+   "z": 369.0,
+   "opens": "3"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_samarkand@2x.png",
+   "w": 96,
+   "h": 96,
+   "x": -8217.0,
+   "z": 4806.0,
+   "opens": "4"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_constantinople@2x.png",
+   "w": 96,
+   "h": 96,
+   "x": -16434.0,
+   "z": 4374.0,
+   "opens": "5"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": 9423.0,
+   "z": 414.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": 9153.0,
+   "z": 369.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": 9828.0,
+   "z": 369.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_small_worldmap@2x.png",
+   "w": 20,
+   "h": 32,
+   "x": 8028.0,
+   "z": 432.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_small_worldmap@2x.png",
+   "w": 20,
+   "h": 32,
+   "x": 8091.0,
+   "z": 225.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": -279.0,
+   "z": 1512.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": -63.0,
+   "z": 1593.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/fort_worldmap@2x.png",
+   "w": 24,
+   "h": 44,
+   "x": 180.0,
+   "z": 1638.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/tahomet_gate@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -7047.0,
+   "z": 135.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/city_alexandria@2x.png",
+   "w": 112,
+   "h": 88,
+   "x": -25290.0,
+   "z": 198.0,
+   "opens": "12"
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 7506.0,
+   "z": 1854.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 6561.0,
+   "z": 1476.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 7452.0,
+   "z": 2583.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 6084.0,
+   "z": 1908.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_dungeon@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 10719.0,
+   "z": 3168.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_dungeon@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 3636.0,
+   "z": 4149.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 1602.0,
+   "z": 144.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 1647.0,
+   "z": -405.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 2196.0,
+   "z": 144.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": 2196.0,
+   "z": -297.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -25524.0,
+   "z": -12006.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -25866.0,
+   "z": -12708.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -25209.0,
+   "z": -13284.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_flyship@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": -4104.0,
+   "z": 837.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_flyship@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": -4131.0,
+   "z": -1278.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_flyship@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": -4869.0,
+   "z": 1251.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_flyship@2x.png",
+   "w": 64,
+   "h": 64,
+   "x": -4869.0,
+   "z": -1125.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -13266.0,
+   "z": 3411.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -13266.0,
+   "z": 2853.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_ferry@2x.png",
+   "w": 32,
+   "h": 32,
+   "x": -17226.0,
+   "z": 1791.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel01@2x.png",
+   "w": 40,
+   "h": 28,
+   "x": -23850.0,
+   "z": -1809.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel01@2x.png",
+   "w": 40,
+   "h": 28,
+   "x": -22743.0,
+   "z": 270.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel02@2x.png",
+   "w": 36,
+   "h": 36,
+   "x": -22545.0,
+   "z": -4824.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel02@2x.png",
+   "w": 36,
+   "h": 36,
+   "x": -20196.0,
+   "z": -1890.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel03@2x.png",
+   "w": 36,
+   "h": 36,
+   "x": -17334.0,
+   "z": -2610.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel03@2x.png",
+   "w": 36,
+   "h": 36,
+   "x": -17334.0,
+   "z": -1044.0,
+   "opens": ""
+  },
+  {
+   "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/map_icon_tel04@2x.png",
+   "w": 40,
+   "h": 48,
+   "x": -17145.0,
+   "z": -4653.0,
+   "opens": ""
+  }
+ ],
+ "labels": [
+  {
+   "name": "Pharaoh Tomb",
+   "x": -17419.5,
+   "z": -4896.0,
+   "tier": 1
+  },
+  {
+   "name": "Exorcist's Home",
+   "x": 8532.0,
+   "z": 1818.0,
+   "tier": 2
+  },
+  {
+   "name": "China East Ferry",
+   "x": 7659.0,
+   "z": 1575.0,
+   "tier": 2
+  },
+  {
+   "name": "China West Ferry",
+   "x": 6687.0,
+   "z": 1206.0,
+   "tier": 2
+  },
+  {
+   "name": "Western China East Ferry",
+   "x": 7587.0,
+   "z": 2331.0,
+   "tier": 2
+  },
+  {
+   "name": "Western West Ferry",
+   "x": 6201.0,
+   "z": 1647.0,
+   "tier": 2
+  },
+  {
+   "name": "Droa Dock",
+   "x": -12906.0,
+   "z": 3537.0,
+   "tier": 2
+  },
+  {
+   "name": "Sigia Dock",
+   "x": -12933.0,
+   "z": 2655.0,
+   "tier": 2
+  },
+  {
+   "name": "Eastern Europe Dock",
+   "x": -16884.0,
+   "z": 1539.0,
+   "tier": 2
+  },
+  {
+   "name": "Aircraft Dock",
+   "x": -8757.0,
+   "z": 1539.0,
+   "tier": 2
+  },
+  {
+   "name": "Aircraft Dock",
+   "x": -4527.0,
+   "z": 2565.0,
+   "tier": 2
+  },
+  {
+   "name": "Gate of Ruler",
+   "x": -6840.0,
+   "z": -81.0,
+   "tier": 2
+  },
+  {
+   "name": "Jangan",
+   "x": 9639.0,
+   "z": 1638.0,
+   "tier": -1
+  },
+  {
+   "name": "Donwhang",
+   "x": 5364.0,
+   "z": 3078.0,
+   "tier": -1
+  },
+  {
+   "name": "Hotan",
+   "x": 189.0,
+   "z": -36.0,
+   "tier": -1
+  },
+  {
+   "name": "Constantinople",
+   "x": -15993.0,
+   "z": 3798.0,
+   "tier": -1
+  },
+  {
+   "name": "Samarkand",
+   "x": -7794.0,
+   "z": 4311.0,
+   "tier": -1
+  },
+  {
+   "name": "Jangan Fortress",
+   "x": 9522.0,
+   "z": 0.0,
+   "tier": 0
+  },
+  {
+   "name": "Bandit Fortress",
+   "x": 8136.0,
+   "z": -36.0,
+   "tier": 0
+  },
+  {
+   "name": "Hotan Fortress",
+   "x": -36.0,
+   "z": 1773.0,
+   "tier": 0
+  },
+  {
+   "name": "Alexandria",
+   "x": -24768.0,
+   "z": -378.0,
+   "tier": -1
+  },
+  {
+   "name": "Qin-Shi Tomb",
+   "x": 10836.0,
+   "z": 2925.0,
+   "tier": 1
+  },
+  {
+   "name": "Donwhang Stone Cave",
+   "x": 3762.0,
+   "z": 3888.0,
+   "tier": 1
+  },
+  {
+   "name": "Jupiter Temple",
+   "x": -18594.0,
+   "z": 1134.0,
+   "tier": 1
+  },
+  {
+   "name": "Huang He",
+   "x": 6885.0,
+   "z": 1836.0,
+   "tier": 0
+  },
+  {
+   "name": "Tiger Mountain",
+   "x": 7596.0,
+   "z": 738.0,
+   "tier": 0
+  },
+  {
+   "name": "Jinryeong Ravine",
+   "x": 9972.0,
+   "z": -513.0,
+   "tier": 0
+  },
+  {
+   "name": "Giryeon Mountain",
+   "x": 5517.0,
+   "z": 4266.0,
+   "tier": 0
+  },
+  {
+   "name": "Okmungwan",
+   "x": 4869.0,
+   "z": 3213.0,
+   "tier": 0
+  },
+  {
+   "name": "Tarim Basin",
+   "x": 3564.0,
+   "z": 675.0,
+   "tier": 0
+  },
+  {
+   "name": "Bukmang Mountain",
+   "x": 10962.0,
+   "z": 3546.0,
+   "tier": 0
+  },
+  {
+   "name": "Jinryeong Mountain",
+   "x": 11664.0,
+   "z": 1440.0,
+   "tier": 0
+  },
+  {
+   "name": "Flame Mountain",
+   "x": 432.0,
+   "z": -1170.0,
+   "tier": 0
+  },
+  {
+   "name": "Taklamakan",
+   "x": -729.0,
+   "z": 3789.0,
+   "tier": 0
+  },
+  {
+   "name": "Karakoram",
+   "x": -2214.0,
+   "z": 0.0,
+   "tier": 0
+  },
+  {
+   "name": "Cheonsan Mountain",
+   "x": -450.0,
+   "z": 4419.0,
+   "tier": 0
+  },
+  {
+   "name": "Roc Mountain",
+   "x": -6723.0,
+   "z": 1269.0,
+   "tier": 0
+  },
+  {
+   "name": "Central Asia",
+   "x": -6471.0,
+   "z": 4203.0,
+   "tier": 0
+  },
+  {
+   "name": "Asia Minor",
+   "x": -10314.0,
+   "z": 3699.0,
+   "tier": 0
+  },
+  {
+   "name": "Ararat Mountain",
+   "x": -11493.0,
+   "z": 3231.0,
+   "tier": 0
+  },
+  {
+   "name": "Marmara Sea",
+   "x": -14373.0,
+   "z": 3726.0,
+   "tier": 0
+  },
+  {
+   "name": "Eastern Europe",
+   "x": -17496.0,
+   "z": 5013.0,
+   "tier": 0
+  },
+  {
+   "name": "Oasis",
+   "x": 4653.0,
+   "z": 666.0,
+   "tier": 2
+  },
+  {
+   "name": "Black Robber Den",
+   "x": 3897.0,
+   "z": -207.0,
+   "tier": 2
+  },
+  {
+   "name": "Dead Ravine",
+   "x": 3294.0,
+   "z": 954.0,
+   "tier": 2
+  },
+  {
+   "name": "Bandit's Mountain Stronghold",
+   "x": 7416.0,
+   "z": -189.0,
+   "tier": 2
+  },
+  {
+   "name": "Water Ghost Marshland",
+   "x": 9351.0,
+   "z": 2511.0,
+   "tier": 2
+  },
+  {
+   "name": "Grassland",
+   "x": 9621.0,
+   "z": 567.0,
+   "tier": 2
+  },
+  {
+   "name": "P'ao Village",
+   "x": 1341.0,
+   "z": -81.0,
+   "tier": 2
+  },
+  {
+   "name": "Grassland Road",
+   "x": 891.0,
+   "z": 765.0,
+   "tier": 2
+  },
+  {
+   "name": "Black Jade River",
+   "x": 1089.0,
+   "z": -558.0,
+   "tier": 2
+  },
+  {
+   "name": "White Jade River",
+   "x": -567.0,
+   "z": 1224.0,
+   "tier": 2
+  },
+  {
+   "name": "Tomb",
+   "x": 10755.0,
+   "z": 333.0,
+   "tier": 2
+  },
+  {
+   "name": "Hyungno Homeland",
+   "x": 6777.0,
+   "z": 3159.0,
+   "tier": 2
+  },
+  {
+   "name": "Grassland Road",
+   "x": 5958.0,
+   "z": 3870.0,
+   "tier": 2
+  },
+  {
+   "name": "Earth Ghost Canyon",
+   "x": 5319.0,
+   "z": 2133.0,
+   "tier": 2
+  },
+  {
+   "name": "Karakoram Entrance",
+   "x": -1107.0,
+   "z": 189.0,
+   "tier": 2
+  },
+  {
+   "name": "Ancient Remains",
+   "x": -2268.0,
+   "z": -603.0,
+   "tier": 2
+  },
+  {
+   "name": "Spider Forest",
+   "x": -2844.0,
+   "z": 648.0,
+   "tier": 2
+  },
+  {
+   "name": "Oasis",
+   "x": -2880.0,
+   "z": -1116.0,
+   "tier": 2
+  },
+  {
+   "name": "Dark Cave",
+   "x": -2250.0,
+   "z": 1539.0,
+   "tier": 2
+  },
+  {
+   "name": "Mysterious Death Desert",
+   "x": -1080.0,
+   "z": 2466.0,
+   "tier": 2
+  },
+  {
+   "name": "Anahita River",
+   "x": -810.0,
+   "z": 2862.0,
+   "tier": 2
+  },
+  {
+   "name": "Fertility Temple",
+   "x": 18.0,
+   "z": 3123.0,
+   "tier": 2
+  },
+  {
+   "name": "Niya Remains",
+   "x": -1971.0,
+   "z": 3168.0,
+   "tier": 2
+  },
+  {
+   "name": "Tarim Ferry",
+   "x": 2367.0,
+   "z": -171.0,
+   "tier": 2
+  },
+  {
+   "name": "Hotan Ferry",
+   "x": 1656.0,
+   "z": -261.0,
+   "tier": 2
+  },
+  {
+   "name": "Aircraft Dock",
+   "x": -4077.0,
+   "z": 1026.0,
+   "tier": 2
+  },
+  {
+   "name": "Aircraft Dock",
+   "x": -4194.0,
+   "z": -999.0,
+   "tier": 2
+  },
+  {
+   "name": "Wind Town",
+   "x": -5328.0,
+   "z": -207.0,
+   "tier": 2
+  },
+  {
+   "name": "Shepherd Town",
+   "x": -7182.0,
+   "z": -1476.0,
+   "tier": 2
+  },
+  {
+   "name": "Lost Town",
+   "x": -8199.0,
+   "z": 504.0,
+   "tier": 2
+  },
+  {
+   "name": "Eye Peak",
+   "x": -7929.0,
+   "z": 1071.0,
+   "tier": 2
+  },
+  {
+   "name": "Brain Peak",
+   "x": -5364.0,
+   "z": 1026.0,
+   "tier": 2
+  },
+  {
+   "name": "Heart Peak",
+   "x": -6606.0,
+   "z": 549.0,
+   "tier": 2
+  },
+  {
+   "name": "Wing Peak",
+   "x": -6084.0,
+   "z": -324.0,
+   "tier": 2
+  },
+  {
+   "name": "Claw Peak",
+   "x": -7254.0,
+   "z": -612.0,
+   "tier": 2
+  },
+  {
+   "name": "Tail Peak",
+   "x": -7956.0,
+   "z": -1224.0,
+   "tier": 2
+  },
+  {
+   "name": "Beak Peak",
+   "x": -5355.0,
+   "z": -1224.0,
+   "tier": 2
+  },
+  {
+   "name": "Tunnel of Abyss",
+   "x": -3672.0,
+   "z": 2934.0,
+   "tier": 2
+  },
+  {
+   "name": "Pamir Plateau",
+   "x": -4860.0,
+   "z": 3798.0,
+   "tier": 2
+  },
+  {
+   "name": "Huns Garrison",
+   "x": -6894.0,
+   "z": 3987.0,
+   "tier": 2
+  },
+  {
+   "name": "Ong Habitat",
+   "x": -7659.0,
+   "z": 3384.0,
+   "tier": 2
+  },
+  {
+   "name": "Punishment Valley",
+   "x": -8793.0,
+   "z": 4122.0,
+   "tier": 2
+  },
+  {
+   "name": "Salvation Bridge",
+   "x": -8703.0,
+   "z": 3663.0,
+   "tier": 2
+  },
+  {
+   "name": "Penance Bridge",
+   "x": -8712.0,
+   "z": 3078.0,
+   "tier": 2
+  },
+  {
+   "name": "Ampitheater",
+   "x": -9756.0,
+   "z": 4176.0,
+   "tier": 2
+  },
+  {
+   "name": "Anatolian Plateau",
+   "x": -9720.0,
+   "z": 3285.0,
+   "tier": 2
+  },
+  {
+   "name": "Cleopatra's Gate",
+   "x": -10521.0,
+   "z": 2592.0,
+   "tier": 2
+  },
+  {
+   "name": "Haran's Tower",
+   "x": -10341.0,
+   "z": 2016.0,
+   "tier": 2
+  },
+  {
+   "name": "Cappadocia",
+   "x": -10917.0,
+   "z": 2970.0,
+   "tier": 2
+  },
+  {
+   "name": "Evil Order Fortress",
+   "x": -11241.0,
+   "z": 2160.0,
+   "tier": 2
+  },
+  {
+   "name": "Pond Ruins",
+   "x": -11961.0,
+   "z": 2853.0,
+   "tier": 2
+  },
+  {
+   "name": "Coast of Troy",
+   "x": -12690.0,
+   "z": 2979.0,
+   "tier": 2
+  },
+  {
+   "name": "Witch’s Lighthouse",
+   "x": -15255.0,
+   "z": 4977.0,
+   "tier": 2
+  },
+  {
+   "name": "Traveler’s Hill",
+   "x": -16317.0,
+   "z": 5076.0,
+   "tier": 2
+  },
+  {
+   "name": "Bloody Hill",
+   "x": -17199.0,
+   "z": 4815.0,
+   "tier": 2
+  },
+  {
+   "name": "Golden Plain",
+   "x": -17046.0,
+   "z": 3978.0,
+   "tier": 2
+  },
+  {
+   "name": "Forest of Sorrow",
+   "x": -18405.0,
+   "z": 4356.0,
+   "tier": 2
+  },
+  {
+   "name": "Thunder Waterfall",
+   "x": -19269.0,
+   "z": 3591.0,
+   "tier": 2
+  },
+  {
+   "name": "Desperado Hill",
+   "x": -18117.0,
+   "z": 3123.0,
+   "tier": 2
+  },
+  {
+   "name": "Forest of Dusk",
+   "x": -17244.0,
+   "z": 2979.0,
+   "tier": 2
+  },
+  {
+   "name": "Golden Apple Tree",
+   "x": -16623.0,
+   "z": 2475.0,
+   "tier": 2
+  },
+  {
+   "name": "Garden of Gods",
+   "x": -18504.0,
+   "z": 2277.0,
+   "tier": 2
+  },
+  {
+   "name": "Shore of Dawn",
+   "x": -17163.0,
+   "z": 1971.0,
+   "tier": 2
+  },
+  {
+   "name": "Mahamura Beach",
+   "x": -23229.0,
+   "z": 513.0,
+   "tier": 2
+  },
+  {
+   "name": "Abundance Ground",
+   "x": -23418.0,
+   "z": -225.0,
+   "tier": 2
+  },
+  {
+   "name": "Abu Mena Ruin",
+   "x": -23544.0,
+   "z": -765.0,
+   "tier": 2
+  },
+  {
+   "name": "Forbidden Plain",
+   "x": -23733.0,
+   "z": -1539.0,
+   "tier": 2
+  },
+  {
+   "name": "Echo Valley",
+   "x": -21501.0,
+   "z": -4909.5,
+   "tier": 2
+  },
+  {
+   "name": "Red Ground",
+   "x": -19845.0,
+   "z": -4869.0,
+   "tier": 2
+  },
+  {
+   "name": "Chaos Maze",
+   "x": -18792.0,
+   "z": -4860.0,
+   "tier": 2
+  },
+  {
+   "name": "Holy Water Temple",
+   "x": -17532.0,
+   "z": -4851.0,
+   "tier": 2
+  },
+  {
+   "name": "Salt Desert",
+   "x": -17406.0,
+   "z": -1908.0,
+   "tier": 2
+  },
+  {
+   "name": "Salt Post",
+   "x": -18558.0,
+   "z": -1800.0,
+   "tier": 2
+  },
+  {
+   "name": "Red Eggre",
+   "x": -17361.0,
+   "z": -1404.0,
+   "tier": 2
+  },
+  {
+   "name": "Red Leg",
+   "x": -18594.0,
+   "z": -1197.0,
+   "tier": 2
+  },
+  {
+   "name": "Red Hamada",
+   "x": -19791.0,
+   "z": -1350.0,
+   "tier": 2
+  },
+  {
+   "name": "Black Eggre",
+   "x": -17190.0,
+   "z": -2493.0,
+   "tier": 2
+  },
+  {
+   "name": "Black Leg",
+   "x": -18450.0,
+   "z": -2673.0,
+   "tier": 2
+  },
+  {
+   "name": "Black Hamada",
+   "x": -19755.0,
+   "z": -2619.0,
+   "tier": 2
+  },
+  {
+   "name": "Mushroom Rock Area",
+   "x": -19485.0,
+   "z": -1980.0,
+   "tier": 2
+  }
+ ],
+ "towns": {
+  "1": {
+   "name": "Jangan",
+   "file": "res://assets/map/towns/map_jangan.webp",
+   "x0": 9072.0,
+   "z0": 2160.0,
+   "x1": 10224.0,
+   "z1": 1296.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": 9536.62,
+     "z": 1643.62
+    },
+    {
+     "name": "Protector Shop",
+     "x": 9536.62,
+     "z": 1589.62
+    },
+    {
+     "name": "Drug Store",
+     "x": 9765.0,
+     "z": 1680.75
+    },
+    {
+     "name": "Grocery Shop",
+     "x": 9763.88,
+     "z": 1588.5
+    },
+    {
+     "name": "Specialty Shop",
+     "x": 9765.0,
+     "z": 1476.0
+    },
+    {
+     "name": "Stable",
+     "x": 9536.62,
+     "z": 1489.5
+    },
+    {
+     "name": "Storage",
+     "x": 9627.75,
+     "z": 1571.62
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": 9695.25,
+     "z": 1632.38
+    },
+    {
+     "name": "Hunter Association",
+     "x": 9448.88,
+     "z": 1784.25
+    },
+    {
+     "name": "Imperial Palace",
+     "x": 9648.0,
+     "z": 1905.75
+    },
+    {
+     "name": "Bar Street",
+     "x": 9343.12,
+     "z": 1560.38
+    },
+    {
+     "name": "Military Camp",
+     "x": 9371.25,
+     "z": 1885.5
+    },
+    {
+     "name": "Rich Village",
+     "x": 9946.12,
+     "z": 1589.62
+    },
+    {
+     "name": "Jaeunsa",
+     "x": 9893.25,
+     "z": 1877.62
+    },
+    {
+     "name": "Gambling House",
+     "x": 9853.88,
+     "z": 1626.75
+    },
+    {
+     "name": "West Gate",
+     "x": 9228.38,
+     "z": 1724.62
+    },
+    {
+     "name": "<-Huang He",
+     "x": 9176.62,
+     "z": 1742.62
+    },
+    {
+     "name": "South Gate",
+     "x": 9654.75,
+     "z": 1413.0
+    },
+    {
+     "name": "East Gate",
+     "x": 10038.38,
+     "z": 1721.25
+    },
+    {
+     "name": "Ch'in Tomb->",
+     "x": 10103.62,
+     "z": 1742.62
+    }
+   ]
+  },
+  "2": {
+   "name": "Donwhang",
+   "file": "res://assets/map/towns/map_donhwang.webp",
+   "x0": 4896.0,
+   "z0": 3528.0,
+   "x1": 5616.0,
+   "z1": 2808.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": 5379.75,
+     "z": 3061.12
+    },
+    {
+     "name": "Protector Shop",
+     "x": 5383.12,
+     "z": 3009.38
+    },
+    {
+     "name": "Drug Store",
+     "x": 5262.75,
+     "z": 3044.25
+    },
+    {
+     "name": "Grocery Shop",
+     "x": 5262.75,
+     "z": 2985.75
+    },
+    {
+     "name": "Specialty Shop",
+     "x": 5247.0,
+     "z": 3099.38
+    },
+    {
+     "name": "Stable",
+     "x": 5397.75,
+     "z": 3115.12
+    },
+    {
+     "name": "Storage",
+     "x": 5383.12,
+     "z": 2955.38
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": 5328.0,
+     "z": 3168.0
+    },
+    {
+     "name": "Hunter Association",
+     "x": 5251.5,
+     "z": 3281.62
+    },
+    {
+     "name": "Military Camp",
+     "x": 5060.25,
+     "z": 3177.0
+    },
+    {
+     "name": "Baekmasa",
+     "x": 5369.62,
+     "z": 3346.88
+    },
+    {
+     "name": "West Gate",
+     "x": 5175.0,
+     "z": 3198.38
+    },
+    {
+     "name": "East Gate",
+     "x": 5467.5,
+     "z": 3193.88
+    },
+    {
+     "name": "South Gate",
+     "x": 5311.12,
+     "z": 2916.0
+    }
+   ]
+  },
+  "3": {
+   "name": "Hotan",
+   "file": "res://assets/map/towns/map_khotan.webp",
+   "x0": -216.0,
+   "z0": 1008.0,
+   "x1": 576.0,
+   "z1": -288.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": 62.43,
+     "z": 108.1
+    },
+    {
+     "name": "Protector Shop",
+     "x": 66.15,
+     "z": 1.65
+    },
+    {
+     "name": "Drug Store",
+     "x": 108.22,
+     "z": 158.85
+    },
+    {
+     "name": "Grocery Shop",
+     "x": 110.7,
+     "z": -45.39
+    },
+    {
+     "name": "Specialty Shop",
+     "x": 264.15,
+     "z": 129.15
+    },
+    {
+     "name": "Stable",
+     "x": 260.43,
+     "z": -21.87
+    },
+    {
+     "name": "Storage",
+     "x": 139.17,
+     "z": 88.31
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": 171.33,
+     "z": 54.87
+    },
+    {
+     "name": "Hunter Association",
+     "x": 349.53,
+     "z": 226.93
+    },
+    {
+     "name": "Hotan Palace",
+     "x": 172.57,
+     "z": 709.68
+    },
+    {
+     "name": "Military Camp",
+     "x": 392.85,
+     "z": 291.3
+    },
+    {
+     "name": "Nephrite Refinery",
+     "x": 338.4,
+     "z": 703.5
+    },
+    {
+     "name": "Temple",
+     "x": 4.28,
+     "z": 708.45
+    },
+    {
+     "name": "Dock",
+     "x": -135.57,
+     "z": 302.44
+    },
+    {
+     "name": "Dock",
+     "x": 499.28,
+     "z": -211.26
+    }
+   ]
+  },
+  "4": {
+   "name": "Samarkand",
+   "file": "res://assets/map/towns/map_samarkand.webp",
+   "x0": -8208.0,
+   "z0": 4680.0,
+   "x1": -7344.0,
+   "z1": 3960.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": -7809.75,
+     "z": 4441.35
+    },
+    {
+     "name": "Protector Shop",
+     "x": -7879.95,
+     "z": 4384.72
+    },
+    {
+     "name": "Drug Store",
+     "x": -7888.05,
+     "z": 4282.24
+    },
+    {
+     "name": "Grocery Shop",
+     "x": -7827.3,
+     "z": 4221.57
+    },
+    {
+     "name": "Specialty Shop",
+     "x": -7659.9,
+     "z": 4279.54
+    },
+    {
+     "name": "Storage",
+     "x": -7665.3,
+     "z": 4200.0
+    },
+    {
+     "name": "Stable",
+     "x": -7666.65,
+     "z": 4384.72
+    },
+    {
+     "name": "Hunter Association",
+     "x": -7680.15,
+     "z": 4514.16
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": -7773.3,
+     "z": 4329.43
+    },
+    {
+     "name": "North Gate",
+     "x": -7771.95,
+     "z": 4653.03
+    },
+    {
+     "name": "West Gate",
+     "x": -8070.3,
+     "z": 4364.49
+    },
+    {
+     "name": "South Gate",
+     "x": -7769.25,
+     "z": 4022.02
+    },
+    {
+     "name": "East Gate",
+     "x": -7476.3,
+     "z": 4364.49
+    },
+    {
+     "name": "<-Asia Minor",
+     "x": -8158.05,
+     "z": 4388.76
+    },
+    {
+     "name": "Pamir Plateau->",
+     "x": -7396.65,
+     "z": 4387.41
+    }
+   ]
+  },
+  "5": {
+   "name": "Constantinople",
+   "file": "res://assets/map/towns/map_constantinople.webp",
+   "x0": -16704.0,
+   "z0": 4680.0,
+   "x1": -15264.0,
+   "z1": 3024.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": -16009.89,
+     "z": 4002.4
+    },
+    {
+     "name": "Protector Shop",
+     "x": -16178.16,
+     "z": 3869.79
+    },
+    {
+     "name": "Drug Store",
+     "x": -15867.51,
+     "z": 3926.38
+    },
+    {
+     "name": "Atlas Statue",
+     "x": -16019.59,
+     "z": 3848.76
+    },
+    {
+     "name": "Stable",
+     "x": -16202.43,
+     "z": 3784.08
+    },
+    {
+     "name": "Inn",
+     "x": -15870.74,
+     "z": 3830.97
+    },
+    {
+     "name": "Specialty Shop",
+     "x": -16105.35,
+     "z": 3721.01
+    },
+    {
+     "name": "Grocery Shop",
+     "x": -16006.65,
+     "z": 3798.63
+    },
+    {
+     "name": "Hunter Association",
+     "x": -16275.24,
+     "z": 4026.66
+    },
+    {
+     "name": "Byzantium Royal Court",
+     "x": -16314.06,
+     "z": 4214.25
+    },
+    {
+     "name": "Private House Area",
+     "x": -15780.13,
+     "z": 4270.84
+    },
+    {
+     "name": "Saint Sophia Cathedral",
+     "x": -15440.36,
+     "z": 4212.63
+    },
+    {
+     "name": "Military Camp",
+     "x": -16296.27,
+     "z": 3716.16
+    },
+    {
+     "name": "Merchant Camp",
+     "x": -16336.73,
+     "z": 3598.09
+    },
+    {
+     "name": "Colosseum",
+     "x": -16372.32,
+     "z": 3342.58
+    },
+    {
+     "name": "Harbor Town Area",
+     "x": -16072.99,
+     "z": 3467.11
+    },
+    {
+     "name": "Harbor",
+     "x": -15576.27,
+     "z": 3706.46
+    },
+    {
+     "name": "Marmara Sea",
+     "x": -15356.22,
+     "z": 3538.26
+    },
+    {
+     "name": "Carisius Door",
+     "x": -15928.99,
+     "z": 4506.96
+    },
+    {
+     "name": "Pegae Door",
+     "x": -16524.41,
+     "z": 3991.08
+    },
+    {
+     "name": "Witch's Lighthouse",
+     "x": -15857.81,
+     "z": 4573.26
+    },
+    {
+     "name": "<-Golden Plain",
+     "x": -16642.52,
+     "z": 4002.4
+    },
+    {
+     "name": "Harbor Building",
+     "x": -15872.36,
+     "z": 3339.34
+    },
+    {
+     "name": "Harbor Building",
+     "x": -15778.52,
+     "z": 3562.53
+    }
+   ]
+  },
+  "12": {
+   "name": "Alexandria",
+   "file": "res://assets/map/towns/map_alex.webp",
+   "x0": -25632.0,
+   "z0": 1152.0,
+   "x1": -23904.0,
+   "z1": -864.0,
+   "labels": [
+    {
+     "name": "Blacksmith",
+     "x": -25145.88,
+     "z": -358.03
+    },
+    {
+     "name": "Drug Store",
+     "x": -24899.87,
+     "z": -574.59
+    },
+    {
+     "name": "Grocery Shop",
+     "x": -24834.92,
+     "z": -454.5
+    },
+    {
+     "name": "Specialty Shop",
+     "x": -24844.75,
+     "z": 53.43
+    },
+    {
+     "name": "Stable",
+     "x": -24610.54,
+     "z": -383.62
+    },
+    {
+     "name": "Storage",
+     "x": -24685.33,
+     "z": -503.72
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": -24968.75,
+     "z": -448.59
+    },
+    {
+     "name": "Hunter Association",
+     "x": -24980.55,
+     "z": -172.97
+    },
+    {
+     "name": "Trader Association",
+     "x": -24982.53,
+     "z": 73.12
+    },
+    {
+     "name": "Thief Association",
+     "x": -24090.97,
+     "z": -48.93
+    },
+    {
+     "name": "Guild Storage",
+     "x": -24130.33,
+     "z": -143.43
+    },
+    {
+     "name": "Dimensional Gate",
+     "x": -24214.97,
+     "z": 79.03
+    },
+    {
+     "name": "Storage",
+     "x": -24089.0,
+     "z": 88.88
+    },
+    {
+     "name": "Guild Storage",
+     "x": -25002.21,
+     "z": -17.43
+    },
+    {
+     "name": "Blacksmith",
+     "x": -24421.62,
+     "z": -62.72
+    },
+    {
+     "name": "Drug Store",
+     "x": -24394.07,
+     "z": 134.16
+    },
+    {
+     "name": "Grocery Shop",
+     "x": -24305.49,
+     "z": 171.57
+    },
+    {
+     "name": "Paros Light House",
+     "x": -24891.99,
+     "z": 1010.25
+    },
+    {
+     "name": "Alexandria Harbor",
+     "x": -24868.38,
+     "z": 600.75
+    },
+    {
+     "name": "Isis Temple",
+     "x": -24917.58,
+     "z": 299.53
+    },
+    {
+     "name": "Palace",
+     "x": -25204.92,
+     "z": -129.66
+    },
+    {
+     "name": "Alexandria Library",
+     "x": -24659.76,
+     "z": -155.25
+    },
+    {
+     "name": "Hunter Area",
+     "x": -24960.87,
+     "z": -324.57
+    },
+    {
+     "name": "Serapeum",
+     "x": -25104.54,
+     "z": -598.22
+    },
+    {
+     "name": "Alexandria South Gate",
+     "x": -24645.97,
+     "z": -736.03
+    },
+    {
+     "name": "Thief Area",
+     "x": -24262.2,
+     "z": -11.53
+    },
+    {
+     "name": "Alexandria East Gate",
+     "x": -24075.22,
+     "z": 214.88
+    }
+   ]
+  }
+ },
+ "npcs": {
+  "1": [
+   {
+    "name": "Blacksmith Chulsan",
+    "x": 9553.9,
+    "z": 1651,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_weapon@2x.png"
+   },
+   {
+    "name": "Protector Trader Mrs Jang",
+    "x": 9553.8,
+    "z": 1602.8,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_armor@2x.png"
+   },
+   {
+    "name": "Herbalist Yangyun",
+    "x": 9741.6,
+    "z": 1651.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_potion@2x.png"
+   },
+   {
+    "name": "Grocery Trader Jinjin",
+    "x": 9752.8,
+    "z": 1601.7,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_etc@2x.png"
+   },
+   {
+    "name": "Storage-Keeper Wangu",
+    "x": 9651.1,
+    "z": 1588.4,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_warehouse@2x.png"
+   },
+   {
+    "name": "Islam Merchant Ishyak",
+    "x": 9754.6,
+    "z": 1527.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Soldier Fengil",
+    "x": 9644.6,
+    "z": 1725.4,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP",
+    "x": 9745.9,
+    "z": 1619,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP Guide Gori",
+    "x": 9650.6,
+    "z": 1549.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Event So-Ok",
+    "x": 9669.3,
+    "z": 1568.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Jangan Gate",
+    "x": 9692.6,
+    "z": 1646.4,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Solder Sangnam [Teleport]",
+    "x": 10000.1,
+    "z": 1704.8,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Soldier Choiyoung [Teleport]",
+    "x": 9655.4,
+    "z": 1725.4,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Soldier Jingyo [Teleport]",
+    "x": 9643.5,
+    "z": 1444.6,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Soldier Hogang [Teleport]",
+    "x": 9266.2,
+    "z": 1733.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   }
+  ],
+  "2": [
+   {
+    "name": "Herbalist Bori",
+    "x": 5273.6,
+    "z": 3050.2,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_potion@2x.png"
+   },
+   {
+    "name": "Stable-Keeper Makgo",
+    "x": 5396.3,
+    "z": 3127.8,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_stable@2x.png"
+   },
+   {
+    "name": "Specialty Shop Elder Leegak",
+    "x": 5243,
+    "z": 3114,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Hunter Associate Haraho",
+    "x": 5273.9,
+    "z": 3263.7,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Merchant Associate Leegeuk",
+    "x": 5251,
+    "z": 3114.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Soldier Manho",
+    "x": 5202.1,
+    "z": 3168.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Soldier Dooil",
+    "x": 5202.1,
+    "z": 3154.8,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP",
+    "x": 5265.6,
+    "z": 3110,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP Guide Gori",
+    "x": 5358.4,
+    "z": 3087.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Event So-Ok",
+    "x": 5323.9,
+    "z": 3115.4,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Donwhang Gate",
+    "x": 5328.3,
+    "z": 3168.7,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   }
+  ],
+  "5": [
+   {
+    "name": "Weapon Trader Balbardo",
+    "x": -16010.3,
+    "z": 3973.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_weapon@2x.png"
+   },
+   {
+    "name": "Nun Retaldi",
+    "x": -15927.2,
+    "z": 3954.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_potion@2x.png"
+   },
+   {
+    "name": "Grocery Trader Bajel",
+    "x": -16023.1,
+    "z": 3782.1,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_etc@2x.png"
+   },
+   {
+    "name": "Specialty Trader Tina",
+    "x": -16075.3,
+    "z": 3778.2,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Merchant Associate Tana",
+    "x": -16103.2,
+    "z": 3770,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Inn Master Sikeulro",
+    "x": -15925.7,
+    "z": 3870.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_warehouse@2x.png"
+   },
+   {
+    "name": "Adventurer Demetri",
+    "x": -15924.8,
+    "z": 3831,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP",
+    "x": -16061.4,
+    "z": 3777.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Magic POP Guide Gori",
+    "x": -15981.1,
+    "z": 3877.3,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Event So-Ok",
+    "x": -16001.4,
+    "z": 3914.7,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+   },
+   {
+    "name": "Constantinople Gate",
+    "x": -16023.4,
+    "z": 3877.2,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Guide Lipria",
+    "x": -15925.6,
+    "z": 4381.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Guide Raffy",
+    "x": -16456.5,
+    "z": 3943.9,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   },
+   {
+    "name": "Guide Riise",
+    "x": -16043.6,
+    "z": 3914.8,
+    "icon": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png"
+   }
+  ]
+ },
+ "npcIcons": {
+  "xy_weapon": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_weapon@2x.png",
+  "xy_armor": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_armor@2x.png",
+  "xy_potion": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_potion@2x.png",
+  "xy_etc": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_etc@2x.png",
+  "xy_warehouse": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_warehouse@2x.png",
+  "xy_stable": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_stable@2x.png",
+  "gate": "res://assets/ui/hd/hd/ui/map/worldmap/map/gate@2x.png",
+  "xy_npc": "res://assets/ui/hd/hd/ui/map/worldmap/map/xy_npc@2x.png"
+ }
+}

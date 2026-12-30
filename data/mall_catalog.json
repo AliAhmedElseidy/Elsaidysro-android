@@ -1,0 +1,861 @@
+{
+ "tabs": [
+  {
+   "name": "Avatars",
+   "items": [
+    {
+     "itemId": "avatar_pirate_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_pirate_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_pirate_hat2",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_pirate_attach",
+     "jade": 250,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_admiral_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_admiral_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_admiral_attach",
+     "jade": 250,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_halloween_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_halloween_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_halloween_attach",
+     "jade": 250,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_carnival_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_carnival_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_carnival_hat2",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_carnival_attach",
+     "jade": 250,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_ch_wedding_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_ch_wedding_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_eu_wedding_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_eu_wedding_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_turkey_dress",
+     "jade": 800,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_turkey_hat",
+     "jade": 350,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_angel_wing_dress_dress",
+     "jade": 1400,
+     "qty": 1
+    },
+    {
+     "itemId": "avatar_devil_wing_dress_dress",
+     "jade": 1400,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "name": "Pets",
+   "items": [
+    {
+     "itemId": "pet_rabbit_scroll",
+     "jade": 250,
+     "qty": 1
+    },
+    {
+     "itemId": "pet_cat_scroll",
+     "jade": 450,
+     "qty": 1
+    },
+    {
+     "itemId": "pet_monkey_scroll",
+     "jade": 700,
+     "qty": 1
+    },
+    {
+     "itemId": "pet_goldpig_scroll",
+     "jade": 990,
+     "qty": 1
+    },
+    {
+     "itemId": "pet_wolf_white_flute",
+     "jade": 1200,
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "name": "Premiums",
+   "items": []
+  },
+  {
+   "name": "Character",
+   "items": [
+    {
+     "itemId": "stat_reset_scroll",
+     "jade": 100,
+     "qty": 1
+    },
+    {
+     "itemId": "mastery_reset_scroll",
+     "jade": 100,
+     "qty": 1
+    },
+    {
+     "itemId": "repair_hammer",
+     "jade": 30,
+     "qty": 1
+    },
+    {
+     "itemId": "inventory_expansion",
+     "jade": 150,
+     "qty": 1
+    },
+    {
+     "itemId": "storage_expansion",
+     "jade": 100,
+     "qty": 1
+    },
+    {
+     "itemId": "carrier_expansion",
+     "jade": 150,
+     "qty": 1
+    },
+    {
+     "itemId": "hp_potion_05",
+     "jade": 1,
+     "qty": 2000
+    },
+    {
+     "itemId": "mp_potion_05",
+     "jade": 1,
+     "qty": 2000
+    },
+    {
+     "itemId": "pill_universal_05",
+     "jade": 1,
+     "qty": 1000
+    }
+   ]
+  },
+  {
+   "name": "Economic",
+   "items": [
+    {
+     "itemId": "auctioneer",
+     "jade": 150,
+     "qty": 1
+    }
+   ]
+  }
+ ],
+ "defs": {
+  "avatar_pirate_dress": {
+   "id": "avatar_pirate_dress",
+   "name": "Pirate Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_pirate_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_pirate_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_pirate_hat": {
+   "id": "avatar_pirate_hat",
+   "name": "Pirate Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_pirate_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_pirate_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_pirate_hat2": {
+   "id": "avatar_pirate_hat2",
+   "name": "Pirate Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_pirate_hat2_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_pirate_hat2_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_pirate_attach": {
+   "id": "avatar_pirate_attach",
+   "name": "Pirate Accessory",
+   "type": "avatar",
+   "slot": "avatarAttach",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_pirate_attach_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_pirate_attach_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_admiral_dress": {
+   "id": "avatar_admiral_dress",
+   "name": "Admiral Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_admiral_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_admiral_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_admiral_hat": {
+   "id": "avatar_admiral_hat",
+   "name": "Admiral Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_admiral_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_admiral_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_admiral_attach": {
+   "id": "avatar_admiral_attach",
+   "name": "Admiral Accessory",
+   "type": "avatar",
+   "slot": "avatarAttach",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_admiral_attach_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_admiral_attach_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_halloween_dress": {
+   "id": "avatar_halloween_dress",
+   "name": "Wizard's Costume",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_halloween_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_halloween_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_halloween_hat": {
+   "id": "avatar_halloween_hat",
+   "name": "Wizard's Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_halloween_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_halloween_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_halloween_attach": {
+   "id": "avatar_halloween_attach",
+   "name": "Wizard's Broomstick",
+   "type": "avatar",
+   "slot": "avatarAttach",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_halloween_attach_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_halloween_attach_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_carnival_dress": {
+   "id": "avatar_carnival_dress",
+   "name": "Carnival Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_carnival_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_carnival_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_carnival_hat": {
+   "id": "avatar_carnival_hat",
+   "name": "Carnival Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_carnival_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_carnival_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_carnival_hat2": {
+   "id": "avatar_carnival_hat2",
+   "name": "Carnival Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_carnival_hat2_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_carnival_hat2_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_carnival_attach": {
+   "id": "avatar_carnival_attach",
+   "name": "Carnival Accessory",
+   "type": "avatar",
+   "slot": "avatarAttach",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_carnival_attach_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_carnival_attach_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_ch_wedding_dress": {
+   "id": "avatar_ch_wedding_dress",
+   "name": "Imperial Twelve-Symbol Robe",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_ch_wedding_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_ch_wedding_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_ch_wedding_hat": {
+   "id": "avatar_ch_wedding_hat",
+   "name": "Imperial Twelve-Symbol Crown",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_ch_wedding_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_ch_wedding_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_eu_wedding_dress": {
+   "id": "avatar_eu_wedding_dress",
+   "name": "Tuxedo",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_eu_wedding_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_eu_wedding_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_eu_wedding_hat": {
+   "id": "avatar_eu_wedding_hat",
+   "name": "Glengarry",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_eu_wedding_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_eu_wedding_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_turkey_dress": {
+   "id": "avatar_turkey_dress",
+   "name": "Turkey Traditional Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_turkey_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_turkey_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_turkey_hat": {
+   "id": "avatar_turkey_hat",
+   "name": "Turkey Traditional Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_turkey_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_turkey_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_angel_wing_dress_dress": {
+   "id": "avatar_angel_wing_dress_dress",
+   "name": "Angel Wing Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_angel_wing_dress_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_angel_wing_dress_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_devil_wing_dress_dress": {
+   "id": "avatar_devil_wing_dress_dress",
+   "name": "Devil Wing Dress",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_devil_wing_dress_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_devil_wing_dress_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "pet_rabbit_scroll": {
+   "id": "pet_rabbit_scroll",
+   "name": "Rabbit Summon Scroll",
+   "type": "petScroll",
+   "slot": null,
+   "icon": "sro_item_pet_rabbit_scroll",
+   "visuals": {},
+   "stackMax": 1,
+   "reqLevel": 5,
+   "desc": null
+  },
+  "pet_cat_scroll": {
+   "id": "pet_cat_scroll",
+   "name": "Cat Summon Scroll",
+   "type": "petScroll",
+   "slot": null,
+   "icon": "sro_item_pet_cat_scroll",
+   "visuals": {},
+   "stackMax": 1,
+   "reqLevel": 5,
+   "desc": null
+  },
+  "pet_monkey_scroll": {
+   "id": "pet_monkey_scroll",
+   "name": "Monkey Summon Scroll",
+   "type": "petScroll",
+   "slot": null,
+   "icon": "sro_item_pet_monkey_scroll",
+   "visuals": {},
+   "stackMax": 1,
+   "reqLevel": 5,
+   "desc": null
+  },
+  "pet_goldpig_scroll": {
+   "id": "pet_goldpig_scroll",
+   "name": "Gold Pig Summon Scroll",
+   "type": "petScroll",
+   "slot": null,
+   "icon": "sro_item_pet_goldpig_scroll",
+   "visuals": {},
+   "stackMax": 1,
+   "reqLevel": 5,
+   "desc": null
+  },
+  "pet_wolf_white_flute": {
+   "id": "pet_wolf_white_flute",
+   "name": "White Wolf Summon Scroll",
+   "type": "growthPetFlute",
+   "slot": null,
+   "icon": "sro_item_pet_wolf_white_flute",
+   "visuals": {},
+   "stackMax": 1,
+   "reqLevel": 5,
+   "desc": null
+  },
+  "stat_reset_scroll": {
+   "id": "stat_reset_scroll",
+   "name": "Stat Reset Scroll",
+   "type": "statReset",
+   "slot": null,
+   "icon": "sro_item_stat_reset_scroll",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "mastery_reset_scroll": {
+   "id": "mastery_reset_scroll",
+   "name": "Mastery Reset Scroll",
+   "type": "masteryReset",
+   "slot": null,
+   "icon": "sro_item_mastery_reset_scroll",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "repair_hammer": {
+   "id": "repair_hammer",
+   "name": "Repair Hammer",
+   "type": "repairHammer",
+   "slot": null,
+   "icon": "sro_item_repair_hammer",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "inventory_expansion": {
+   "id": "inventory_expansion",
+   "name": "Inventory Expansion",
+   "type": "bagExpand",
+   "slot": null,
+   "icon": "sro_item_mall_inventory_addition",
+   "visuals": {},
+   "stackMax": 5,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "storage_expansion": {
+   "id": "storage_expansion",
+   "name": "Storage Expansion",
+   "type": "storageExpand",
+   "slot": null,
+   "icon": "sro_item_mall_warehouse_addition",
+   "visuals": {},
+   "stackMax": 10,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "carrier_expansion": {
+   "id": "carrier_expansion",
+   "name": "Carrier Expansion",
+   "type": "carrierExpand",
+   "slot": null,
+   "icon": "sro_item_mall_carrier_addition",
+   "visuals": {},
+   "stackMax": 5,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "hp_potion_05": {
+   "id": "hp_potion_05",
+   "name": "HP Recovery Potion (X-Large)",
+   "type": "consumable",
+   "slot": null,
+   "icon": "sro_item_hp_potion_05",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "mp_potion_05": {
+   "id": "mp_potion_05",
+   "name": "MP Recovery Potion (X-Large)",
+   "type": "consumable",
+   "slot": null,
+   "icon": "sro_item_mp_potion_05",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "pill_universal_05": {
+   "id": "pill_universal_05",
+   "name": "Special Universal Pill (medium)",
+   "type": "consumable",
+   "slot": null,
+   "icon": "sro_item_pill_universal_05",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "auctioneer": {
+   "id": "auctioneer",
+   "name": "Auctioneer",
+   "type": "auctioneer",
+   "slot": null,
+   "icon": "sro_item_auctioneer_scroll",
+   "visuals": {},
+   "stackMax": 10000,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_sultan_dress": {
+   "id": "avatar_sultan_dress",
+   "name": "White Sultan",
+   "type": "avatar",
+   "slot": "avatarDress",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_sultan_dress_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_sultan_dress_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  },
+  "avatar_sultan_hat": {
+   "id": "avatar_sultan_hat",
+   "name": "White Sultan Hat",
+   "type": "avatar",
+   "slot": "avatarHat",
+   "icon": null,
+   "visuals": {
+    "male": {
+     "icon": "sro_item_avatar_sultan_hat_m"
+    },
+    "female": {
+     "icon": "sro_item_avatar_sultan_hat_w"
+    }
+   },
+   "stackMax": 1,
+   "reqLevel": 1,
+   "desc": null
+  }
+ },
+ "premium": [
+  {
+   "tier": "bronze",
+   "label": "Bronze Premium",
+   "priceJade": 300,
+   "durationDays": 30,
+   "xpSpBonusPct": 10,
+   "borderColor": "#c87f43",
+   "nameColor": "#e09a5b",
+   "features": [
+    "+10% XP & SP from hunting",
+    "Bronze character bar border",
+    "Bronze premium name tag",
+    "Priority server access"
+   ]
+  },
+  {
+   "tier": "silver",
+   "label": "Silver Premium",
+   "priceJade": 500,
+   "durationDays": 30,
+   "xpSpBonusPct": 15,
+   "borderColor": "#c8ccd6",
+   "nameColor": "#dfe4ef",
+   "features": [
+    "+15% XP & SP from hunting",
+    "Silver character bar border",
+    "Silver premium name tag",
+    "Priority server access"
+   ]
+  },
+  {
+   "tier": "gold",
+   "label": "Gold Premium",
+   "priceJade": 750,
+   "durationDays": 30,
+   "xpSpBonusPct": 20,
+   "borderColor": "#e6b422",
+   "nameColor": "#ffd94a",
+   "features": [
+    "+20% XP & SP from hunting",
+    "Gold character bar border",
+    "Gold premium name tag",
+    "Priority server access",
+    "Early access to Arabian & Turkish races"
+   ]
+  }
+ ],
+ "$source": "snapshot of GET https://game.job-sro.com/api/v1/public/mall (server kucuk-sistemler mallKatalog) 2026-09-25 - offline fallback of mall_window.gd"
+}

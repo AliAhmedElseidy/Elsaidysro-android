@@ -1,4 +1,4 @@
-name: Godot Android Build
+name: Android CI & Build
 
 on:
   push:
@@ -10,25 +10,143 @@ on:
 permissions:
   contents: read
 
+env:
+  GODOT_VERSION: "4.7.2-stable"
+  GODOT_TEMPLATE_DIR: "4.7.2.stable"
+  EXPORT_PRESET: "Android-Elsaidy-Test-v8-Candidate"
+  ANDROID_BUILD_TOOLS: "35.0.0"
+  ANDROID_PLATFORM: "android-35"
+
 jobs:
-  validate-and-export:
+  validate-and-build-apk:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Locate Godot project
-        id: project
+
+      - name: Verify project.godot, export preset, and secret hygiene
         shell: bash
         run: |
-          if find . -name project.godot -not -path '*/.godot/*' -print -quit | grep -q .; then
-            echo "found=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "found=false" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Explain pending source import
-        if: steps.project.outputs.found == 'false'
-        run: echo "Godot project.godot not imported yet. No APK can be built until the editable project source and export presets are committed."
-      - name: Build gate
-        if: steps.project.outputs.found == 'true'
+          set -euo pipefail
+          test -f project.godot
+          test -f export_presets.cfg
+          grep -q "name=\"${EXPORT_PRESET}\"" export_presets.cfg
+          echo "Found project.godot and export preset: ${EXPORT_PRESET}"
+          python3 - <<'PY'
+          import json, re, sys
+          from pathlib import Path
+          bad = []
+          for p in Path('.').rglob('*'):
+              if not p.is_file() or '.git' in p.parts:
+                  continue
+              if p.suffix.lower() in ('.keystore', '.jks', '.p12', '.pfx', '.pem', '.key', '.apk', '.aab', '.pck'):
+                  bad.append(f'FORBIDDEN_FILE: {p}')
+              elif p.suffix.lower() == '.json':
+                  json.loads(p.read_text(encoding='utf-8'))
+          txt = Path('export_presets.cfg').read_text(encoding='utf-8')
+          if re.search(r'keystore/(release|debug)_password\s*=\s*"[^"]+"', txt):
+              bad.append('HARDCODED_KEYSTORE_PASSWORD in export_presets.cfg')
+          if bad:
+              print('\n'.join(bad))
+              sys.exit(1)
+          print('Android source & JSON validation PASS')
+          PY
+
+      - name: Setup OpenJDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Android SDK (build-tools 35.0.0, platform android-35)
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools build-tools;35.0.0 platforms;android-35"
+
+      - name: Cache Godot 4.7.2 & Android export templates
+        id: godot-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            /tmp/godot-bin
+            ~/.local/share/godot/export_templates/4.7.2.stable
+          key: godot-${{ env.GODOT_VERSION }}-android-templates
+
+      - name: Install Godot 4.7.2 & export templates
+        if: steps.godot-cache.outputs.cache-hit != 'true'
+        shell: bash
         run: |
-          echo "Godot project found. Export templates, Android SDK/JDK and signing configuration must be pinned before enabling release builds."
-          echo "This workflow intentionally does not guess export preset names or signing configuration."
+          set -euo pipefail
+          mkdir -p /tmp/godot-bin "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}"
+          curl -fsSL -o /tmp/godot.zip \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          unzip -q /tmp/godot.zip -d /tmp/godot-bin
+          chmod +x "/tmp/godot-bin/Godot_v${GODOT_VERSION}_linux.x86_64"
+          rm -f /tmp/godot.zip
+          curl -fsSL -o /tmp/templates.tpz \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          unzip -q /tmp/templates.tpz \
+            "templates/android_debug.apk" "templates/android_release.apk" "templates/version.txt" \
+            -d /tmp/tpl_extract
+          mv /tmp/tpl_extract/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}/"
+          rm -rf /tmp/templates.tpz /tmp/tpl_extract
+          ls -lh "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}/"
+
+      - name: Configure Godot Android SDK path
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.config/godot"
+          cat > "$HOME/.config/godot/editor_settings-4.7.tres" <<EOF
+          [gd_resource type="EditorSettings" format=3]
+          [resource]
+          export/android/android_sdk_path = "${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          export/android/java_sdk_path = "${JAVA_HOME}"
+          EOF
+
+      - name: Verify export templates & export Android APK artifact
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          GODOT="/tmp/godot-bin/Godot_v${GODOT_VERSION}_linux.x86_64"
+          TPL="$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}"
+          test -f "${TPL}/android_debug.apk"
+          test -f "${TPL}/android_release.apk"
+          mkdir -p build
+          OUT_APK="build/Elsaidy-JOBSRO-CI.apk"
+
+          if [ -n "${KS_B64}" ] && [ -n "${KS_ALIAS}" ] && [ -n "${KS_PASS}" ]; then
+            echo "Signing release APK using GitHub Actions Secrets..."
+            echo "${KS_B64}" | base64 -d > /tmp/ci_release.keystore
+            export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="/tmp/ci_release.keystore"
+            export GODOT_ANDROID_KEYSTORE_RELEASE_USER="${KS_ALIAS}"
+            export GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD="${KS_PASS}"
+            "${GODOT}" --headless --path . --import --quit || true
+            "${GODOT}" --headless --path . --export-release "${EXPORT_PRESET}" "${OUT_APK}"
+          else
+            echo "No release keystore secrets configured; exporting debug-signed test APK artifact (NO release publish)."
+            "${GODOT}" --headless --path . --import --quit || true
+            "${GODOT}" --headless --path . --export-debug "${EXPORT_PRESET}" "${OUT_APK}"
+          fi
+
+          test -f "${OUT_APK}"
+          sha256sum "${OUT_APK}" | tee build/SHA256SUMS.txt
+          ls -lh "${OUT_APK}"
+
+      - name: Shred temporary keystore
+        if: always()
+        shell: bash
+        run: rm -f /tmp/ci_release.keystore
+
+      - name: Upload APK build artifact (never auto-publishes Release or deploys prod)
+        uses: actions/upload-artifact@v4
+        with:
+          name: elsaidy-jobsro-android-apk
+          path: |
+            build/Elsaidy-JOBSRO-CI.apk
+            build/SHA256SUMS.txt
+          retention-days: 14

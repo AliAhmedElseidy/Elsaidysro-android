@@ -1,0 +1,80 @@
+{
+ "$about": "p20b: vSRO Die Bsr swap (media/resinfo/skilleffect.txt death-model column) - every monster we spawn that has one: Hotan 10, Jangan 3, Donwhang 2; Samarkand / Constantinople none. Champion uses champFile when it exists.",
+ "models": {
+  "mob_penon_f": {
+   "file": "penon_f_die",
+   "champFile": "penon_f_die_champ",
+   "code": "MOB_KK_PENON_F"
+  },
+  "mob_penon_w": {
+   "file": "penon_w_die",
+   "champFile": "",
+   "code": "MOB_KK_PENON_W"
+  },
+  "mob_planar": {
+   "file": "planar_die",
+   "champFile": "planar_die_champ",
+   "code": "MOB_KK_PLANAR"
+  },
+  "mob_planar_clon": {
+   "file": "planar_die_clon",
+   "champFile": "",
+   "code": "MOB_KK_PLANAR_CLON"
+  },
+  "mob_bonehunter": {
+   "file": "bonehunter_die",
+   "champFile": "",
+   "code": "MOB_TK_BONEHUNTER"
+  },
+  "mob_bonehunter_clon": {
+   "file": "bonehunter_die",
+   "champFile": "",
+   "code": "MOB_TK_BONEHUNTER_CLON"
+  },
+  "mob_bonemage": {
+   "file": "bonemage_die",
+   "champFile": "",
+   "code": "MOB_TK_BONEMAGE"
+  },
+  "mob_bonemage_clon": {
+   "file": "bonemage_die",
+   "champFile": "",
+   "code": "MOB_TK_BONEMAGE_CLON"
+  },
+  "mob_bonesoldier": {
+   "file": "bonesoldier_die",
+   "champFile": "",
+   "code": "MOB_TK_BONESOLDIER"
+  },
+  "mob_bonesoldier_clon": {
+   "file": "bonesoldier_die",
+   "champFile": "",
+   "code": "MOB_TK_BONESOLDIER_CLON"
+  },
+  "mob_mangyang": {
+   "file": "mangnyang_die",
+   "champFile": "mangnyang_die_champ",
+   "code": "MOB_CH_MANGNYANG"
+  },
+  "mob_tombstone": {
+   "file": "tombstone_die",
+   "champFile": "",
+   "code": "MOB_CH_TOMBSTONE"
+  },
+  "mob_tombstone_clon": {
+   "file": "tombstone_die",
+   "champFile": "",
+   "code": "MOB_CH_TOMBSTONE_CLON"
+  },
+  "mob_hyungno": {
+   "file": "hyungno_die",
+   "champFile": "hyungno_die_champ",
+   "code": "MOB_WC_HYUNGNO"
+  },
+  "mob_hyungno_clon": {
+   "file": "hyungno_die_clon",
+   "champFile": "hyungno_die_champ",
+   "code": "MOB_WC_HYUNGNO_CLON"
+  }
+ }
+}
