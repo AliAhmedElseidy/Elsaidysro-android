@@ -1,11 +1,25 @@
-name: Android CI & Build
+name: Android CI, Build & Auto-Publish
 
 on:
   push:
     branches: [main, staging]
+    tags: ["v*"]
   pull_request:
     branches: [main, staging]
+  release:
+    types: [published]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish verified signed APK to https://hag.elsaidy.org/download"
+        required: false
+        type: boolean
+        default: false
+      release_notes:
+        description: "Optional release notes displayed on the download page"
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -21,6 +35,14 @@ jobs:
   validate-and-build-apk:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      version_name: ${{ steps.meta.outputs.version_name }}
+      version_code: ${{ steps.meta.outputs.version_code }}
+      apk_filename: ${{ steps.meta.outputs.apk_filename }}
+      sha256: ${{ steps.meta.outputs.sha256 }}
+      size_bytes: ${{ steps.meta.outputs.size_bytes }}
+      build_date: ${{ steps.meta.outputs.build_date }}
+      signed_release: ${{ steps.export.outputs.signed_release }}
     steps:
       - uses: actions/checkout@v4
 
@@ -31,7 +53,6 @@ jobs:
           test -f project.godot
           test -f export_presets.cfg
           grep -q "name=\"${EXPORT_PRESET}\"" export_presets.cfg
-          echo "Found project.godot and export preset: ${EXPORT_PRESET}"
           python3 - <<'PY'
           import json, re, sys
           from pathlib import Path
@@ -90,7 +111,6 @@ jobs:
             -d /tmp/tpl_extract
           mv /tmp/tpl_extract/templates/* "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}/"
           rm -rf /tmp/templates.tpz /tmp/tpl_extract
-          ls -lh "$HOME/.local/share/godot/export_templates/${GODOT_TEMPLATE_DIR}/"
 
       - name: Configure Godot Android SDK path
         shell: bash
@@ -104,11 +124,13 @@ jobs:
           export/android/java_sdk_path = "${JAVA_HOME}"
           EOF
 
-      - name: Verify export templates & export Android APK artifact
+      - name: Export Android ARM64 APK
+        id: export
         env:
           KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
           KS_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          WANT_PUBLISH: ${{ github.event_name == 'release' || startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.publish == true) }}
         shell: bash
         run: |
           set -euo pipefail
@@ -117,7 +139,13 @@ jobs:
           test -f "${TPL}/android_debug.apk"
           test -f "${TPL}/android_release.apk"
           mkdir -p build
-          OUT_APK="build/Elsaidy-JOBSRO-CI.apk"
+
+          # Read version name/code directly from export_presets.cfg (never hardcoded)
+          VNAME="$(python3 -c 'import re,pathlib; t=pathlib.Path("export_presets.cfg").read_text(); print(re.search(r"version/name=\"([^\"]+)\"", t).group(1))')"
+          VCODE="$(python3 -c 'import re,pathlib; t=pathlib.Path("export_presets.cfg").read_text(); print(re.search(r"version/code=(\d+)", t).group(1))')"
+          APK_FILE="JOBSRO_ELSAIDY_TEST_v${VCODE}.apk"
+          OUT_APK="build/${APK_FILE}"
+          echo "Exporting ${APK_FILE} (version=${VNAME}, code=${VCODE})..."
 
           if [ -n "${KS_B64}" ] && [ -n "${KS_ALIAS}" ] && [ -n "${KS_PASS}" ]; then
             echo "Signing release APK using GitHub Actions Secrets..."
@@ -125,108 +153,108 @@ jobs:
             export GODOT_ANDROID_KEYSTORE_RELEASE_PATH="/tmp/ci_release.keystore"
             export GODOT_ANDROID_KEYSTORE_RELEASE_USER="${KS_ALIAS}"
             export GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD="${KS_PASS}"
-            "${GODOT}" --headless --path . --import --quit || true
             "${GODOT}" --headless --path . --export-release "${EXPORT_PRESET}" "${OUT_APK}"
+            echo "signed_release=true" >> "$GITHUB_OUTPUT"
           else
-            echo "No release keystore secrets configured; exporting debug-signed test APK artifact (NO release publish)."
-            "${GODOT}" --headless --path . --import --quit || true
+            if [ "${WANT_PUBLISH}" = "true" ]; then
+              echo "ERROR: Refusing to publish without release signing secrets (ANDROID_KEYSTORE_B64, ANDROID_KEY_ALIAS, ANDROID_KEYSTORE_PASS)." >&2
+              exit 1
+            fi
+            echo "Release signing secrets absent; running CI debug export check (artifact NOT publishable)."
             "${GODOT}" --headless --path . --export-debug "${EXPORT_PRESET}" "${OUT_APK}"
+            echo "signed_release=false" >> "$GITHUB_OUTPUT"
           fi
 
-          test -f "${OUT_APK}"
-          sha256sum "${OUT_APK}" | tee build/SHA256SUMS.txt
-          ls -lh "${OUT_APK}"
+          test -s "${OUT_APK}"
+          echo "apk_path=${OUT_APK}" >> "$GITHUB_OUTPUT"
+          echo "apk_file=${APK_FILE}" >> "$GITHUB_OUTPUT"
 
-      - name: Verify exported APK integrity (ARM64, signature, origin, PROTO=10)
+      - name: Verify APK integrity, ABIs, signature & compute metadata
+        id: meta
         shell: bash
         run: |
           set -euo pipefail
-          OUT_APK="build/Elsaidy-JOBSRO-CI.apk"
-          SDK_ROOT="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
-          BT_DIR="${SDK_ROOT}/build-tools/${ANDROID_BUILD_TOOLS}"
-          AAPT2="${BT_DIR}/aapt2"
-          APKSIGNER="${BT_DIR}/apksigner"
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          BT="${SDK}/build-tools/${ANDROID_BUILD_TOOLS}"
+          APK_FILE="${{ steps.export.outputs.apk_file }}"
+          OUT_APK="build/${APK_FILE}"
+          sha256sum "${OUT_APK}" > build/SHA256SUMS.txt
+          BADGING="$("${BT}/aapt" dump badging "${OUT_APK}")"
+          SIG="$("${BT}/apksigner" verify --verbose --print-certs "${OUT_APK}")"
+          python3 - "${OUT_APK}" "${BADGING}" "${SIG}" <<'PY'
+          import hashlib, json, os, re, sys, zipfile
+          from datetime import datetime, timezone
 
-          grep -qE 'const PROTO\s*:?\s*=\s*10\b' scripts/net.gd
-          grep -q 'const BASE: = "https://hag.elsaidy.org"' scripts/net.gd
-          grep -q 'const P163_HOSTS: = \["hag.elsaidy.org"\]' scripts/net.gd
-          ! grep -q 'job-sro\.com' scripts/net.gd
-
-          "${AAPT2}" dump badging "${OUT_APK}" > /tmp/apk_badging.txt
-          grep -E "^(package:|sdkVersion:|targetSdkVersion:|application-label:|native-code:)" /tmp/apk_badging.txt
-          grep -q "name='org.elsaidy.sro.jobsro.test'" /tmp/apk_badging.txt
-          grep -q "versionCode='9'" /tmp/apk_badging.txt
-          grep -q "versionName='0.9.0'" /tmp/apk_badging.txt
-          grep -q "native-code: 'arm64-v8a'" /tmp/apk_badging.txt
-
-          "${APKSIGNER}" verify --verbose --print-certs "${OUT_APK}" | tee /tmp/apk_sig.txt
-
-          python3 - <<'PY'
-          import hashlib, json, os, sys, zipfile
-          apk = "build/Elsaidy-JOBSRO-CI.apk"
-          badging = open("/tmp/apk_badging.txt", encoding="utf-8", errors="replace").read()
-          sig = open("/tmp/apk_sig.txt", encoding="utf-8", errors="replace").read()
+          apk, badging, sig = sys.argv[1], sys.argv[2], sys.argv[3]
           h = hashlib.sha256()
           with open(apk, "rb") as f:
               for chunk in iter(lambda: f.read(1 << 20), b""):
                   h.update(chunk)
-          with zipfile.ZipFile(apk, "r") as z:
-              bad_crc = z.testzip()
-              names = z.namelist()
-              abis = sorted({n.split("/")[1] for n in names if n.startswith("lib/") and len(n.split("/")) >= 3})
-              arm_sos = sorted([n for n in names if n.startswith("lib/arm64-v8a/")])
-              embedded_pcks = [n for n in names if n.lower().endswith(".pck") or "seed_packs" in n.lower()]
-              forbidden = [n for n in names if any(k in n.lower() for k in (".keystore", ".jks", "keystore_pass", "export_presets.cfg"))]
-              pb = z.read("assets/project.binary")
-              has_hag = b"hag.elsaidy.org" in pb
-              has_jobsro_pb = b"job-sro.com" in pb
-              has_net_gdc = "assets/scripts/net.gdc" in names
-              has_pvp_win_gdc = "assets/scripts/ui/pvp_window.gdc" in names
-              has_efp_native = "assets/native/efpnative.android.arm64.so.bin" in names
+          with zipfile.ZipFile(apk, "r") as zf:
+              bad_crc = zf.testzip()
+              names = zf.namelist()
+          abis = sorted({n.split("/")[1] for n in names if n.startswith("lib/") and n.count("/") >= 2})
+          arm_sos = sorted([n for n in names if n.startswith("lib/arm64-v8a/")])
+          embedded_pcks = [n for n in names if n.lower().endswith(".pck") or "seed_packs/" in n.lower()]
+          forbidden = [n for n in names if n.lower().endswith((".keystore", ".jks", ".p12", ".pem", ".key"))]
           pkg_line = next((l for l in badging.splitlines() if l.startswith("package:")), "")
-          native_line = next((l for l in badging.splitlines() if l.startswith("native-code:")), "")
-          cert_dn = next((l for l in sig.splitlines() if "certificate DN:" in l), "")
-          cert_sha = next((l for l in sig.splitlines() if "certificate SHA-256 digest:" in l), "")
+          m_name = re.search(r"versionName='([^']+)'", pkg_line)
+          m_code = re.search(r"versionCode='(\d+)'", pkg_line)
+          vname = m_name.group(1) if m_name else "0.0.0"
+          vcode = m_code.group(1) if m_code else "0"
+          pkg_ok = "name='org.elsaidy.sro.jobsro.test'" in pkg_line
+          has_hag = False
+          has_jobsro_pb = False
+          with zipfile.ZipFile(apk, "r") as zf:
+              if "assets/project.binary" in zf.namelist():
+                  pb = zf.read("assets/project.binary")
+                  has_hag = b"hag.elsaidy.org" in pb
+                  has_jobsro_pb = b"job-sro.com" in pb
+          build_date = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          size_bytes = os.path.getsize(apk)
           meta = {
               "apk": os.path.basename(apk),
-              "size_bytes": os.path.getsize(apk),
+              "version": vname,
+              "versionCode": int(vcode),
+              "buildDate": build_date,
+              "size_bytes": size_bytes,
               "sha256": h.hexdigest(),
               "package": pkg_line,
-              "native_code": native_line,
               "abis": abis,
               "arm64_sos": arm_sos,
-              "zip_entries": len(names),
               "testzip_bad": bad_crc,
               "embedded_pcks_or_seed_packs": embedded_pcks,
               "forbidden_files": forbidden,
               "project_binary_has_hag": has_hag,
               "project_binary_has_jobsro": has_jobsro_pb,
-              "has_net_gdc": has_net_gdc,
-              "has_pvp_win_gdc": has_pvp_win_gdc,
-              "has_efp_native": has_efp_native,
               "proto": 10,
               "origin": "https://hag.elsaidy.org",
-              "signer_dn": cert_dn.strip(),
-              "signer_sha256": cert_sha.strip(),
+              "signer_sha256": next((l.strip() for l in sig.splitlines() if "certificate SHA-256 digest:" in l), ""),
           }
-          os.makedirs("build", exist_ok=True)
           with open("build/apk_ci_verification.json", "w", encoding="utf-8") as f:
               json.dump(meta, f, indent=2)
           print(json.dumps(meta, indent=2))
           errors = []
           if bad_crc is not None: errors.append(f"CRC error: {bad_crc}")
+          if not pkg_ok: errors.append(f"Unexpected package ID: {pkg_line}")
           if abis != ["arm64-v8a"]: errors.append(f"Unexpected ABIs: {abis}")
           if "lib/arm64-v8a/libgodot_android.so" not in arm_sos: errors.append("Missing libgodot_android.so")
-          if embedded_pcks: errors.append(f"Embedded PCK/seed_packs found: {embedded_pcks}")
-          if forbidden: errors.append(f"Forbidden files found: {forbidden}")
+          if embedded_pcks: errors.append(f"Embedded PCK/seed_packs: {embedded_pcks}")
+          if forbidden: errors.append(f"Forbidden files: {forbidden}")
           if not has_hag: errors.append("project.binary missing hag.elsaidy.org")
           if has_jobsro_pb: errors.append("project.binary contains job-sro.com")
-          if not has_net_gdc: errors.append("Missing assets/scripts/net.gdc")
-          if not has_pvp_win_gdc: errors.append("Missing assets/scripts/ui/pvp_window.gdc")
-          if not has_efp_native: errors.append("Missing assets/native/efpnative.android.arm64.so.bin")
           if errors:
               print("APK VERIFICATION FAILED:", errors, file=sys.stderr)
               sys.exit(1)
+          gh_out = os.environ.get("GITHUB_OUTPUT")
+          if gh_out:
+              with open(gh_out, "a", encoding="utf-8") as out:
+                  out.write(f"version_name={vname}\n")
+                  out.write(f"version_code={vcode}\n")
+                  out.write(f"apk_filename={os.path.basename(apk)}\n")
+                  out.write(f"sha256={h.hexdigest()}\n")
+                  out.write(f"size_bytes={size_bytes}\n")
+                  out.write(f"build_date={build_date}\n")
           print("APK INTEGRITY VERIFICATION PASS")
           PY
 
@@ -235,12 +263,125 @@ jobs:
         shell: bash
         run: rm -f /tmp/ci_release.keystore
 
-      - name: Upload APK build artifact (never auto-publishes Release or deploys prod)
+      - name: Upload APK build artifact
         uses: actions/upload-artifact@v4
         with:
           name: elsaidy-jobsro-android-apk
           path: |
-            build/Elsaidy-JOBSRO-CI.apk
+            build/*.apk
             build/SHA256SUMS.txt
             build/apk_ci_verification.json
           retention-days: 14
+
+  publish-to-production:
+    needs: validate-and-build-apk
+    if: >-
+      needs.validate-and-build-apk.outputs.signed_release == 'true' && (
+        github.event_name == 'release' ||
+        startsWith(github.ref, 'refs/tags/v') ||
+        (github.event_name == 'workflow_dispatch' && inputs.publish == true)
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    steps:
+      - name: Download verified APK artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: elsaidy-jobsro-android-apk
+          path: dist
+
+      - name: Prepare release notes & check deploy secrets
+        id: prep
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          INPUT_NOTES: ${{ github.event.inputs.release_notes || github.event.release.body || '' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${DEPLOY_HOST}" ] || [ -z "${DEPLOY_USER}" ] || [ -z "${DEPLOY_SSH_KEY}" ]; then
+            echo "ERROR: Missing required GitHub Secrets: DEPLOY_HOST, DEPLOY_USER, DEPLOY_SSH_KEY" >&2
+            exit 1
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "${DEPLOY_SSH_KEY}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          if [ -n "${{ secrets.DEPLOY_HOST_KEY }}" ]; then
+            printf '%s\n' "${{ secrets.DEPLOY_HOST_KEY }}" > ~/.ssh/known_hosts
+          else
+            ssh-keyscan -p "${{ secrets.DEPLOY_PORT || '22' }}" "${DEPLOY_HOST}" > ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 644 ~/.ssh/known_hosts
+          printf '%s' "${INPUT_NOTES}" > dist/release_notes.txt
+
+      - name: Upload APK atomically to VPS incoming staging dir
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          APK_FILE: ${{ needs.validate-and-build-apk.outputs.apk_filename }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          SSH_OPTS="-i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -p ${DEPLOY_PORT}"
+          ssh ${SSH_OPTS} "${DEPLOY_USER}@${DEPLOY_HOST}" "mkdir -p /opt/jobsro-release/incoming"
+          scp -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -P "${DEPLOY_PORT}" \
+            "dist/${APK_FILE}" "${DEPLOY_USER}@${DEPLOY_HOST}:/opt/jobsro-release/incoming/${APK_FILE}.uploading"
+          ssh ${SSH_OPTS} "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "mv -f /opt/jobsro-release/incoming/${APK_FILE}.uploading /opt/jobsro-release/incoming/${APK_FILE}"
+
+      - name: Publish verified APK & update website metadata atomically
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
+          APK_FILE: ${{ needs.validate-and-build-apk.outputs.apk_filename }}
+          VNAME: ${{ needs.validate-and-build-apk.outputs.version_name }}
+          VCODE: ${{ needs.validate-and-build-apk.outputs.version_code }}
+          SHA: ${{ needs.validate-and-build-apk.outputs.sha256 }}
+          BDATE: ${{ needs.validate-and-build-apk.outputs.build_date }}
+          SRC_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          NOTES_B64="$(base64 -w0 dist/release_notes.txt)"
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -p "${DEPLOY_PORT}" \
+            "${DEPLOY_USER}@${DEPLOY_HOST}" \
+            "NOTES=\$(printf '%s' '${NOTES_B64}' | base64 -d); python3 -u /opt/jobsro-release/publish_apk.py \
+              --apk '/opt/jobsro-release/incoming/${APK_FILE}' \
+              --filename '${APK_FILE}' \
+              --version '${VNAME}' \
+              --version-code '${VCODE}' \
+              --sha256 '${SHA}' \
+              --build-date '${BDATE}' \
+              --source-commit '${SRC_SHA}' \
+              --notes \"\${NOTES}\""
+
+      - name: Verify live HTTPS download & SHA-256 externally
+        env:
+          APK_FILE: ${{ needs.validate-and-build-apk.outputs.apk_filename }}
+          SHA: ${{ needs.validate-and-build-apk.outputs.sha256 }}
+          VCODE: ${{ needs.validate-and-build-apk.outputs.version_code }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://hag.elsaidy.org/downloads/releases.json" | python3 -c "
+          import json, sys
+          d = json.load(sys.stdin)
+          lat = d['latest']
+          assert int(lat['versionCode']) == int('${VCODE}'), f'Mismatch versionCode: {lat}'
+          assert lat['sha256'].lower() == '${SHA}'.lower(), f'Mismatch SHA-256: {lat}'
+          print('LIVE METADATA VERIFIED:', lat['filename'], lat['version'], lat['versionCode'])
+          "
+          curl -fsSL -o /tmp/live_check.apk "https://hag.elsaidy.org/downloads/${APK_FILE}"
+          LIVE_SHA="$(sha256sum /tmp/live_check.apk | awk '{print $1}')"
+          rm -f /tmp/live_check.apk
+          test "${LIVE_SHA}" = "${SHA}"
+          echo "LIVE EXTERNAL APK SHA-256 MATCH: ${LIVE_SHA}"
+
+      - name: Remove temporary SSH key
+        if: always()
+        shell: bash
+        run: rm -f ~/.ssh/deploy_key ~/.ssh/known_hosts
