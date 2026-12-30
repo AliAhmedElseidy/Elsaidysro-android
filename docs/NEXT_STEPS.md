@@ -25,3 +25,9 @@
 - Server-side clean-room **`sistem_job.js`** (`job.register`/`activate`/`cancel`/`leave`/`info`, `caravan.state`/`deposit`, `24h` CD, `isJobHostile`, `WebCharJob` SQL table), `maxPayload=256KiB` + `ws.on('error')`, `sistem_pvp.js` fail-closed, `sistem_ticaret.js` dup-slot/neg-gold/save hook, `guildboss.join` honest refusal, and honest `503` SMTP auth routes are **LIVE** (`PID 213345`, `13/13` `ALL_AUTOMATED_PASS`).
 - **Zero APK rebuild required** (`v0.9.0+9`, `37494f04...`, `10` live `e.gz` packs, `manifest.json` `5a2a6e7f...`).
 - Client gaps for future `APK v10`: Arabic localization (`0` strings), Magic Pop (`0` files). Physical `SM-A165F` test: **`NOT TESTED`**.
+
+## Additive `login_roc` (Roc Mountain) Pack LIVE (2026-12-31)
+- Deployed `elsaidy_s6_login_roc.pck` (`3.72 MiB` / `3.06 MiB` `e.gz`, `manifest.json` `58b60b430773639b...`, **`11` total live packs**, **zero APK v9 rebuild**).
+- Verified in Godot `4.7.2` headless: `heights.bin` (`288×288`, `0` mismatch vs vSRO `Map.pk2`), `splat.bin`, `env.bin` (`envId=25` night), `water.json` (`0`), `statics.json` (`826` objects), `8/8` `rok_*.glb`, `tiles_login_roc.png` (`9`-layer `ETC2+S3TC`), `roc_bgm_total.ogg`.
+- Known gap: `roc_smoke.json` missing (`roc_smoke.efp` present in `phase8_integration.pck`). Physical `SM-A165F` check: **NOT TESTED** (USB disconnected).
+- Rollback: `/opt/JOBSRO_STAGING/backups/login_roc_prod_20261230_223240/rollback.sh`.
