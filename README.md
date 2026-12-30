@@ -1,23 +1,22 @@
 # ELSAIDY SRO — Android Client
 
-Home for the Godot Android client source, GDScript, scenes, UI, protocol definitions and reproducible export configuration.
+Editable Godot `4.7.2` ARM64 client source, GDScript, scenes, UI, protocol definitions, and reproducible export configuration.
 
-## Baseline
-- Godot 4.7.2, Android ARM64.
-- JSON over WebSocket Secure; PROTO=10.
-- Existing test APK v7/v8 are historical release artifacts, not substitutes for editable source.
+## Current Baseline (2026-12-30 — Phase 23)
+- Engine: **Godot `4.7.2`**, Android **`arm64-v8a`** only.
+- Package / Version: `org.elsaidy.sro.jobsro.test` · **`versionCode=9`** · **`versionName=0.9.0`** (commit `68d7286`: visible PvP HUD/menu + `pvp_window.gd`).
+- Protocol: **PROTO=10** JSON `{t, d, q}` over HTTPS REST + WSS `/ws` (`BASE="https://hag.elsaidy.org"`, `P163_HOSTS=["hag.elsaidy.org"]`).
+- **Resource loading proof (`CONFIRMED`):** **`0` direct `.pk2` reader references**; mounts **`7` external `GDPC v4` PCKs (`990.30 MiB`)** via `boot.gd`, `content6.gd` (`HTTP 206 Range` + SHA-256), and `early_tree.gd`.
+- Native extension: `native/efpnative.android.arm64.so.bin` (pure `.efp` particle mesh simulator; zero networking/crypto).
 
-## Import status
-Full editable Godot `4.7.2` project imported at repository root (see **Source Import Baseline** below). Historical test APKs and PCKs are NOT committed to Git.
+## Phase 23 Documentation
+- [GODOT_RESOURCE_INTEGRATION_STATUS.md](docs/GODOT_RESOURCE_INTEGRATION_STATUS.md)
+- [ANDROID_DOWNLOAD_SYSTEM_DESIGN.md](docs/ANDROID_DOWNLOAD_SYSTEM_DESIGN.md)
+- [PHASE_HISTORY.md](docs/PHASE_HISTORY.md)
+- [NEXT_STEPS.md](docs/NEXT_STEPS.md)
+- Full 7-report master index lives in `AliAhmedElseidy/Elsaidysro-server` under `docs/reports/PHASE23_UNIFIED_ASSET_ARCHITECTURE/`.
 
-## Build policy
-- Build from committed Godot project source.
-- Keep signing keys outside Git; use protected Actions secrets or a controlled local signing process.
-- Publish unsigned/test builds as workflow artifacts until signing and release promotion are configured.
-- Record client/server protocol compatibility for every release.
-
-## Source Import Baseline (2026-12-30)
-- Full editable Godot `4.7.2` project imported at repository root (`project.godot`, `export_presets.cfg`, `216` `.gd` scripts, `scenes/`, `addons/`, `data/`, `legal/`, `native/efpnative.android.arm64.so.bin`, `rc_assets/`).
-- Export preset: `Android-Elsaidy-Test-v8-Candidate` (`arm64-v8a`, `org.elsaidy.sro.jobsro.test`, `versionCode=8`, `versionName=0.8.0`).
-- Build/PCK tools imported under `tools/`. No `.apk`, `.pck`, `.gdc`, `.godot/`, or `.keystore` committed.
-- `.github/workflows/android-build.yml` pins Godot `4.7.2-stable`, export templates, Temurin JDK 17, and Android SDK `35` — uploads APK as Workflow Artifact only (no auto Release publish or production deploy).
+## Build & Storage Policy
+- Never commit `.apk`, `.pck`, `.pk2`, `.gdc`, `.godot/`, or `.keystore` files.
+- Keep signing keys in protected GitHub Actions secrets (`ANDROID_KEYSTORE_B64`, `ANDROID_KEY_ALIAS`, `ANDROID_KEYSTORE_PASS`) or controlled local storage.
+- Do not publish a new APK before real-device `SM-A165F` acceptance of `v9`.
