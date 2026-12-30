@@ -221,6 +221,7 @@ const WINDOWS: = {
 	"pet": "res://scripts/ui/pet_window.gd", 
 	"stall": "res://scripts/ui/stall_window.gd", 
 	"event": "res://scripts/ui/event_window.gd", 
+	"pvp": "res://scripts/ui/pvp_window.gd", 
 	"bug_report": "res://scripts/ui/bug_report_window.gd", 
 	"avatar_bless": "res://scripts/ui/avatar_bless_window.gd", 
 	"npc_dialog": "res://scripts/ui/npc_dialog_window.gd", 

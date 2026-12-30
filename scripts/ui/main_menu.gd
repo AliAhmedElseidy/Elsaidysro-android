@@ -21,6 +21,7 @@ const ITEMS: = [
 	["party_match", "Party Match", "menu_party_match"], 
 	["social", "Friends", "menu_whispers"], 
 	["event", "Events", "menu_event"], 
+	["pvp", "PvP", "menu_pvp"], 
 	["guild", "Guild", "menu_guild"], 
 	["actions", "Actions", "menu_actions"], 
 	["macro", "Macro", "menu_macro"], 
@@ -217,6 +218,23 @@ const P147_BOX: = 30.0
 var _p147: = {}
 
 func p147_tex(id: String) -> Texture2D:
+	if id == "pvp":
+		var pc = load("res://scripts/pvp_cape.gd").instance
+		var pkey: = "red"
+		if pc != null and bool(pc.on) and str(pc.colour) != "":
+			var ak: String = load("res://scripts/pvp_cape.gd").art_key(str(pc.colour))
+			if ak in ["blue", "red", "yellow", "gray", "black"]:
+				pkey = ak
+		var cache_k: = "pvp_" + pkey
+		if not _p147.has(cache_k):
+			var pp: = "res://assets/ui/pvp/frpvp_%s.png" % pkey
+			if ResourceLoader.exists(pp):
+				_p147[cache_k] = load(pp)
+			else:
+				var img: = Image.new()
+				var svg: = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><path d=\"M4 4l11 11M15 4L4 15M18 14l2 2-4 4-2-2M6 14l-2 2 4 4 2-2\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+				_p147[cache_k] = ImageTexture.create_from_image(img) if img.load_svg_from_string(svg, 1.5) == OK else null
+		return _p147[cache_k]
 	if id == "job":
 		var jc = load("res://scripts/jobs/job_client.gd").instance
 		id = "job_" + (str(jc.job_kind()) if jc != null and jc.has_method("job_kind") and str(jc.job_kind()) in ["thief", "trader"] else "hunter")

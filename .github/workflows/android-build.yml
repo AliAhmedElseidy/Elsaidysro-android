@@ -155,8 +155,8 @@ jobs:
           "${AAPT2}" dump badging "${OUT_APK}" > /tmp/apk_badging.txt
           grep -E "^(package:|sdkVersion:|targetSdkVersion:|application-label:|native-code:)" /tmp/apk_badging.txt
           grep -q "name='org.elsaidy.sro.jobsro.test'" /tmp/apk_badging.txt
-          grep -q "versionCode='8'" /tmp/apk_badging.txt
-          grep -q "versionName='0.8.0'" /tmp/apk_badging.txt
+          grep -q "versionCode='9'" /tmp/apk_badging.txt
+          grep -q "versionName='0.9.0'" /tmp/apk_badging.txt
           grep -q "native-code: 'arm64-v8a'" /tmp/apk_badging.txt
 
           "${APKSIGNER}" verify --verbose --print-certs "${OUT_APK}" | tee /tmp/apk_sig.txt
@@ -181,6 +181,7 @@ jobs:
               has_hag = b"hag.elsaidy.org" in pb
               has_jobsro_pb = b"job-sro.com" in pb
               has_net_gdc = "assets/scripts/net.gdc" in names
+              has_pvp_win_gdc = "assets/scripts/ui/pvp_window.gdc" in names
               has_efp_native = "assets/native/efpnative.android.arm64.so.bin" in names
           pkg_line = next((l for l in badging.splitlines() if l.startswith("package:")), "")
           native_line = next((l for l in badging.splitlines() if l.startswith("native-code:")), "")
@@ -201,6 +202,7 @@ jobs:
               "project_binary_has_hag": has_hag,
               "project_binary_has_jobsro": has_jobsro_pb,
               "has_net_gdc": has_net_gdc,
+              "has_pvp_win_gdc": has_pvp_win_gdc,
               "has_efp_native": has_efp_native,
               "proto": 10,
               "origin": "https://hag.elsaidy.org",
@@ -220,6 +222,7 @@ jobs:
           if not has_hag: errors.append("project.binary missing hag.elsaidy.org")
           if has_jobsro_pb: errors.append("project.binary contains job-sro.com")
           if not has_net_gdc: errors.append("Missing assets/scripts/net.gdc")
+          if not has_pvp_win_gdc: errors.append("Missing assets/scripts/ui/pvp_window.gdc")
           if not has_efp_native: errors.append("Missing assets/native/efpnative.android.arm64.so.bin")
           if errors:
               print("APK VERIFICATION FAILED:", errors, file=sys.stderr)

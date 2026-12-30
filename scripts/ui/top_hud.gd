@@ -123,7 +123,7 @@ func _chan_menu_rect() -> Rect2:
 func _has_point(pt: Vector2) -> bool:
 	if char_rect().has_point(pt) or burger_rect().has_point(pt):
 		return true
-	if p55_inv_rect().has_point(pt) or p55_mall_rect().has_point(pt) or p208_chest_rect().has_point(pt):
+	if p55_inv_rect().has_point(pt) or p55_mall_rect().has_point(pt) or p208_chest_rect().has_point(pt) or p_pvp_rect().has_point(pt):
 		return true
 	if not channel_text.is_empty() and pill_rect().has_point(pt):
 		return true
@@ -328,6 +328,8 @@ func _hit(pos: Vector2) -> String:
 		return "p55mall"
 	if p208_chest_rect().has_point(pos):
 		return "p208chest"
+	if p_pvp_rect().has_point(pos):
+		return "pvpbtn"
 	if char_rect().has_point(pos):
 		return "char"
 	if not channel_text.is_empty() and pill_rect().has_point(pos):
@@ -401,6 +403,7 @@ func _gui_input(ev: InputEvent) -> void :
 		"p55inv": p55_button.emit("inventory")
 		"p55mall": p55_button.emit("item_mall")
 		"p208chest": p55_button.emit("chest")
+		"pvpbtn": p55_button.emit("pvp")
 		"char": char_pressed.emit()
 		"pill":
 			_chan_open = not _chan_open
@@ -937,6 +940,8 @@ func p55_hover_at(pos: Vector2) -> void :
 		h = "p55mall"
 	elif p208_chest_rect().has_point(pos):
 		h = "p208chest"
+	elif p_pvp_rect().has_point(pos):
+		h = "pvpbtn"
 	if h != _p55_hover:
 		_p55_hover = h
 		queue_redraw()
@@ -958,7 +963,58 @@ func p55_draw() -> bool:
 	_p55_btn(p55_inv_rect(), "mainpopup/main_sysbutton_inventory", "p55inv")
 	_p55_btn(p55_mall_rect(), "underbar/ub_mall_button", "p55mall")
 	p208_chest_draw()
+	p_pvp_draw()
 	return true
+
+var _pvp_btn_hooked: = false
+var _pvp_btn_tex: = {}
+var _pvp_btn_swords: Texture2D = null
+
+func p_pvp_rect() -> Rect2:
+	var mm: = minimap_rect()
+	return Rect2(mm.position.x - 42.0 * k, 10.0 * k, 36.0 * k, 36.0 * k)
+
+func _p_pvp_hook() -> void :
+	if _pvp_btn_hooked:
+		return
+	var pc = load("res://scripts/pvp_cape.gd").instance
+	if pc != null:
+		_pvp_btn_hooked = true
+		pc.changed.connect( func(): queue_redraw())
+
+func p_pvp_draw() -> void :
+	_p_pvp_hook()
+	var r: = p_pvp_rect()
+	var pc = load("res://scripts/pvp_cape.gd").instance
+	var on: bool = pc != null and bool(pc.on)
+	var cstr: String = load("res://scripts/pvp_cape.gd").art_key(str(pc.colour)) if on else ""
+	var border: = Color(1.0, 1.0, 1.0, 0.72) if (_p55_hover == "pvpbtn" or _press == "pvpbtn") else Color(0.82, 0.68, 0.38, 0.85)
+	var fill: = Color(0.055, 0.058, 0.075, 0.90)
+	if on:
+		match cstr:
+			"blue": border = Color8(84, 148, 255); fill = Color(0.08, 0.16, 0.36, 0.94)
+			"red": border = Color8(248, 88, 76); fill = Color(0.36, 0.08, 0.08, 0.94)
+			"yellow": border = Color8(250, 208, 72); fill = Color(0.36, 0.27, 0.06, 0.94)
+			"white": border = Color8(245, 245, 250); fill = Color(0.32, 0.34, 0.38, 0.94)
+			"gray": border = Color8(168, 174, 184); fill = Color(0.18, 0.20, 0.24, 0.94)
+	UiTheme.rrect(self, r, 6.0 * k, fill, border, maxf(1.2, (1.8 if on else 1.2) * k))
+	var drew_icon: = false
+	if on and cstr in ["blue", "red", "yellow", "gray", "black"]:
+		var tp: = "res://assets/ui/pvp/frpvp_%s.png" % cstr
+		if not _pvp_btn_tex.has(tp):
+			_pvp_btn_tex[tp] = load(tp) if ResourceLoader.exists(tp) else null
+		if _pvp_btn_tex[tp] != null:
+			draw_texture_rect(_pvp_btn_tex[tp], r.grow(-6.0 * k), false)
+			drew_icon = true
+	if not drew_icon:
+		if _pvp_btn_swords == null:
+			var img: = Image.new()
+			var svg: = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><path d=\"M4 4l11 11M15 4L4 15M18 14l2 2-4 4-2-2M6 14l-2 2 4 4 2-2\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+			if img.load_svg_from_string(svg, 1.4) == OK:
+				_pvp_btn_swords = ImageTexture.create_from_image(img)
+		if _pvp_btn_swords != null:
+			draw_texture_rect(_pvp_btn_swords, Rect2(r.position.x + 8.0 * k, r.position.y + 4.0 * k, 20.0 * k, 18.0 * k), false)
+		UiTheme.text(self, Vector2(r.position.x, r.end.y - 4.0 * k), "PvP", 8.5 * k, Color.WHITE if on else Color8(245, 224, 175), 700, HORIZONTAL_ALIGNMENT_CENTER, r.size.x)
 
 
 

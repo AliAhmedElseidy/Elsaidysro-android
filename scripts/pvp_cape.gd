@@ -14,7 +14,8 @@ extends Node
 
 
 
-const COLOURS: = ["blue", "white", "red", "black", "yellow"]
+const COLOURS: = ["blue", "red", "white", "yellow", "gray"]
+const SWITCH_CD_MS: = 5000
 const MARK_Y: = 3.3
 const MARK_W: = 1.35
 
@@ -28,6 +29,8 @@ var channel_ok: = true
 var colours: Array = COLOURS.duplicate()
 var bar: = {}
 var last_reason: = ""
+var cooldown_until_ms: = 0
+var _pending_at_ms: = -100000
 var revive_options: Array = []
 var capes: = {}
 var _marks: = {}
@@ -110,6 +113,8 @@ func _on_frame(t: String, d) -> void :
 				if id == _self_id():
 					on = bool(d.get("on", false))
 					colour = norm(d.get("colour", "")) if on else ""
+					cooldown_until_ms = Time.get_ticks_msec() + SWITCH_CD_MS
+					last_reason = ""
 					changed.emit()
 		"pvp.cape.snapshot", "pvp.capes":
 			for x in d.get("capes", d.get("list", [])):
@@ -123,10 +128,26 @@ func _on_frame(t: String, d) -> void :
 				if st == "cancel":
 					last_reason = str(d.get("reason", ""))
 					print("JOBSRO pvp.cape.bar cancel %s" % last_reason)
+				elif st == "done":
+					last_reason = ""
+					cooldown_until_ms = Time.get_ticks_msec() + SWITCH_CD_MS
 				bar = {}
 				_bar_timer.stop()
 				_ov.queue_redraw()
 			changed.emit()
+		"err":
+			var key: = str(d.get("key", ""))
+			var code: = str(d.get("code", ""))
+			var recent_tap: = Time.get_ticks_msec() - _pending_at_ms < 4000
+			if key.begins_with("err.pvp.") or (recent_tap and (key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN")):
+				if TEXTS.has(key):
+					last_reason = str(TEXTS[key])
+				elif key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN":
+					var left_s: = cooldown_left_s()
+					last_reason = ("Cooldown active (%.1fs left)." % left_s) if left_s > 0.0 else "Please wait 5 seconds before switching PvP cape again."
+				else:
+					last_reason = key if key != "" else code
+				changed.emit()
 		"pvp.cape.revive":
 			revive_options = d.get("options", ["here", "town"]) if d.get("options") is Array else ["here", "town"]
 			changed.emit()
@@ -156,20 +177,28 @@ func _bar_tick() -> void :
 	changed.emit()
 
 
+func cooldown_left_s() -> float:
+	return maxf(0.0, float(cooldown_until_ms - Time.get_ticks_msec()) / 1000.0)
+
 func turn_on(c: String) -> void :
-	Net.send("pvp.cape.on", {"colour": c})
+	_pending_at_ms = Time.get_ticks_msec()
+	last_reason = ""
+	Net.send("pvp.cape.on", {"colour": art_key(c)})
 
 func turn_off() -> void :
+	_pending_at_ms = Time.get_ticks_msec()
+	last_reason = ""
 	Net.send("pvp.cape.off", {})
 
 func cancel_bar() -> void :
 
 	if bar.is_empty():
 		return
+	_pending_at_ms = Time.get_ticks_msec()
 	if str(bar.get("action", "")) == "on":
 		Net.send("pvp.cape.off", {})
 	else:
-		Net.send("pvp.cape.on", {"colour": colour})
+		Net.send("pvp.cape.on", {"colour": art_key(colour)})
 
 func revive(choice: String) -> void :
 	Net.send("pvp.cape.revive", {"choice": choice})
@@ -319,6 +348,7 @@ const TEXTS: = {
 	"err.pvp.cape_team": "Same colour - your team.", 
 	"err.pvp.cape_town": "No PvP in town.", 
 	"err.pvp.cape_switch": "Remove PvP mode first.", 
+	"err.ERR_COOLDOWN": "Please wait 5 seconds before switching PvP cape again.",
 	"sys.pvp.cape_removed_channel": "PvP mode removed - you changed channel.", 
 }
 
@@ -334,8 +364,8 @@ func hostile(id: int) -> bool:
 		return false
 	if p68_party(id):
 		return false
-	var c: = str(capes[id])
-	return colour == "white" or c == "white" or c != colour
+	var c: = art_key(str(capes[id]))
+	return c != art_key(colour)
 
 
 func _p22k_in_town(e) -> bool:
