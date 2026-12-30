@@ -4,3 +4,9 @@
 2. **`M3` — Incremental download upgrade (zero APK rebuild):** Server-side activation of `e.gz` `4 MiB` block-gzip already supported by `scripts/boot/content6.gd:267` + Cloudflare R2 CDN hosting.
 3. **`M4` — Optional `Shell 7` / `v10`:** Add `Verify / Repair Game Files` (full SHA-256 re-check of `user://packs/*.pck`) and on-demand downloads for optional provinces & arena zones (`ctf`, `survival_colosseum`, `sook_ctf`).
 4. **CI signing:** Owner adds `ANDROID_KEYSTORE_B64`, `ANDROID_KEY_ALIAS`, `ANDROID_KEYSTORE_PASS` secrets when ready for signed CI builds.
+
+## Master Sync (2026-12-30)
+- Live CDN now serves **`9` packs** (`717.09 MiB` `e.gz`, `manifest.json` SHA-256 `62fcc534...`), including `ctf`, `survival_colosseum`, and `sook_ctf` assets — **zero APK rebuild required** (`v0.9.0+9`).
+- Server-side **Hwan / Berserk `1.5×` speed + PvE damage + `hizTazele`** is now LIVE.
+- Staging-ready `Batch D` (`elsaidy_s6_p25_hd_icons.pck`, `1,430` `@2x` HD icons, `10.06 MiB` `e.gz`) passed Godot `4.7.2` `10/10` headless mount test.
+- Physical `SM-A165F` validation remains **`NOT TESTED`** (no ADB device attached).
