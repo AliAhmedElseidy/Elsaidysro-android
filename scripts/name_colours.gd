@@ -29,7 +29,7 @@ const GUILD_OTHER: = Color("#66B9FF")
 const COS_KINDS: = ["pet", "growth_pet", "cos", "horse", "transport", "mount"]
 
 const DIRTY: = ["zone.init", "party.update", "party.left", "pvp.cape", "pvp.cape.state", "pvp.cape.snapshot", 
-	"pvp.capes", "appearance.update", "guild.update", "guild.info", "guild.left"]
+	"pvp.capes", "pvp.pk.state", "pvp.pk.snapshot", "pvp.pk.update", "appearance.update", "guild.update", "guild.info", "guild.left"]
 
 var main: Node
 var party_ids: = {}
@@ -114,6 +114,12 @@ func name_colour(e) -> Color:
 			return WHITE
 	if not party and p_job_hostile(int(e.id)):
 		return ENEMY
+	var pc = _cape()
+	if not party and pc != null:
+		if pc.has_method("is_murderer") and pc.is_murderer(int(e.id)):
+			return PK_PURPLE
+		if pc.has_method("is_pk_mode") and pc.is_pk_mode(int(e.id)):
+			return PK_PURPLE
 	return PARTY if party else WHITE
 
 

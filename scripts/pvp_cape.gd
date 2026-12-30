@@ -33,6 +33,24 @@ var cooldown_until_ms: = 0
 var _pending_at_ms: = -100000
 var revive_options: Array = []
 var capes: = {}
+# Phase 32: Open-World PK & Karma state (synced strictly from server pvp.pk.* frames)
+var pk_mode: = false
+var pk_murderer: = false
+var pk_daily: = 0
+var pk_total: = 0
+var pk_penalty: = 0
+var pk_forfeit: = 0
+var pk_min_level: = 20
+var pk_switch_locked: = false
+var pk_channel_ok: = true
+var pk_reset_day: = ""
+var pk_cooldown_until_ms: = 0
+var pk_last_reason: = ""
+var _pk_pending_at_ms: = -100000
+var pk_states: = {}
+var ui_lang: = "en"
+var ui_tab: = "cape"
+const PREFS_PATH: = "user://pvp_ui_prefs.cfg"
 var _marks: = {}
 var _mats: = {}
 var _layer: CanvasLayer
@@ -46,6 +64,7 @@ func setup(m: Node) -> void :
 	main = m
 	name = "PvpCape"
 	instance = self
+	_load_prefs()
 	Net.frame.connect(_on_frame)
 	_layer = CanvasLayer.new()
 	_layer.layer = 4
@@ -79,15 +98,17 @@ func _self_id() -> int:
 func _on_frame(t: String, d) -> void :
 	if not (d is Dictionary):
 		return
-	if t.begins_with("pvp.") and not (t in ["pvp.cape.state", "pvp.cape", "pvp.cape.bar", "pvp.cape.revive"]):
+	if t.begins_with("pvp.") and not (t in ["pvp.cape.state", "pvp.cape", "pvp.cape.bar", "pvp.cape.revive", "pvp.pk.state", "pvp.pk.snapshot", "pvp.pk.update"]):
 		print("JOBSRO pvp frame %s %s" % [t, JSON.stringify(d).left(300)])
 	match t:
 		"zone.init":
 			_clear_marks()
 			capes.clear()
+			pk_states.clear()
 			bar = {}
 			revive_options = []
 			Net.send("pvp.cape.state", {})
+			Net.send("pvp.pk.state", {})
 		"pvp.cape.state":
 			on = bool(d.get("on", false))
 			colour = norm(d.get("colour", "")) if d.get("colour") != null else ""
@@ -120,6 +141,26 @@ func _on_frame(t: String, d) -> void :
 			for x in d.get("capes", d.get("list", [])):
 				if x is Dictionary and x.get("id") != null:
 					_set_cape(int(x.id), bool(x.get("on", true)), norm(x.get("colour", "")))
+		"pvp.pk.state":
+			_apply_self_pk(d)
+			changed.emit()
+		"pvp.pk.snapshot":
+			pk_states.clear()
+			for x in d.get("pk", []):
+				if x is Dictionary and x.get("id") != null:
+					_set_pk_entry(int(x.id), x)
+			changed.emit()
+		"pvp.pk.update":
+			var pkid: = int(d.get("id", -1))
+			if pkid >= 0:
+				_set_pk_entry(pkid, d)
+				if pkid == _self_id():
+					var prev_mode: = pk_mode
+					_apply_self_pk(d)
+					if pk_mode != prev_mode:
+						pk_cooldown_until_ms = Time.get_ticks_msec() + SWITCH_CD_MS
+					pk_last_reason = ""
+				changed.emit()
 		"pvp.cape.bar":
 			var st: = str(d.get("state", ""))
 			if st == "start":
@@ -138,15 +179,14 @@ func _on_frame(t: String, d) -> void :
 		"err":
 			var key: = str(d.get("key", ""))
 			var code: = str(d.get("code", ""))
-			var recent_tap: = Time.get_ticks_msec() - _pending_at_ms < 4000
-			if key.begins_with("err.pvp.") or (recent_tap and (key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN")):
-				if TEXTS.has(key):
-					last_reason = str(TEXTS[key])
-				elif key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN":
-					var left_s: = cooldown_left_s()
-					last_reason = ("Cooldown active (%.1fs left)." % left_s) if left_s > 0.0 else "Please wait 5 seconds before switching PvP cape again."
-				else:
-					last_reason = key if key != "" else code
+			var recent_cape: = Time.get_ticks_msec() - _pending_at_ms < 4000
+			var recent_pk: = Time.get_ticks_msec() - _pk_pending_at_ms < 4000
+			if key.begins_with("err.pvp.") or key == "err.autowalk.murderer" or ((recent_cape or recent_pk) and (key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN")):
+				var txt: = tr_key(key, code, d.get("params", {}))
+				if recent_pk or key in ["err.pvp.level", "err.pvp.target_protected", "err.pvp.town", "err.pvp.in_combat", "err.pvp.rearm_wait", "err.pvp.disabled", "err.pvp.murderer_portal", "err.pvp.murderer_stall", "err.pvp.murderer_transport", "err.autowalk.murderer"]:
+					pk_last_reason = txt
+				if recent_cape or key.begins_with("err.pvp.cape_") or key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN":
+					last_reason = txt
 				changed.emit()
 		"pvp.cape.revive":
 			revive_options = d.get("options", ["here", "town"]) if d.get("options") is Array else ["here", "town"]
@@ -204,6 +244,118 @@ func revive(choice: String) -> void :
 	Net.send("pvp.cape.revive", {"choice": choice})
 	revive_options = []
 	changed.emit()
+
+# --- Phase 32: Open-World PK & Karma client state helpers (no server rule duplication) ---
+
+func _set_pk_entry(id: int, d: Dictionary) -> void :
+	var m: = bool(d.get("pkMode", false))
+	var mur: = bool(d.get("murderer", int(d.get("penaltyPoint", 0)) > 0))
+	if m or mur:
+		pk_states[id] = {
+			"pkMode": m,
+			"murderer": mur,
+			"penaltyPoint": int(d.get("penaltyPoint", 0)),
+			"dailyPk": int(d.get("dailyPk", 0)),
+			"totalPk": int(d.get("totalPk", 0)),
+		}
+	else:
+		pk_states.erase(id)
+
+func _apply_self_pk(d: Dictionary) -> void :
+	if d.has("pkMode"):
+		pk_mode = bool(d.get("pkMode", false))
+	if d.has("penaltyPoint"):
+		pk_penalty = int(d.get("penaltyPoint", 0))
+	if d.has("murderer"):
+		pk_murderer = bool(d.get("murderer", pk_penalty > 0))
+	else:
+		pk_murderer = pk_penalty > 0
+	if d.has("dailyPk"):
+		pk_daily = int(d.get("dailyPk", 0))
+	if d.has("totalPk"):
+		pk_total = int(d.get("totalPk", 0))
+	if d.has("penaltyForfeit"):
+		pk_forfeit = int(d.get("penaltyForfeit", 0))
+	if d.has("minLevel"):
+		pk_min_level = int(d.get("minLevel", 20))
+	if d.has("switchLocked"):
+		pk_switch_locked = bool(d.get("switchLocked", false))
+	if d.has("channelOk"):
+		pk_channel_ok = bool(d.get("channelOk", true))
+	if d.has("dailyResetDay"):
+		pk_reset_day = str(d.get("dailyResetDay", ""))
+	var sid: = _self_id()
+	if sid >= 0:
+		_set_pk_entry(sid, {"pkMode": pk_mode, "murderer": pk_murderer, "penaltyPoint": pk_penalty, "dailyPk": pk_daily, "totalPk": pk_total})
+
+func is_murderer(id: int) -> bool:
+	if id == _self_id():
+		return pk_murderer
+	var rec = pk_states.get(id)
+	return rec is Dictionary and bool(rec.get("murderer", false))
+
+func is_pk_mode(id: int) -> bool:
+	if id == _self_id():
+		return pk_mode
+	var rec = pk_states.get(id)
+	return rec is Dictionary and bool(rec.get("pkMode", false))
+
+func pk_cooldown_left_s() -> float:
+	return maxf(0.0, float(pk_cooldown_until_ms - Time.get_ticks_msec()) / 1000.0)
+
+func pk_turn_on() -> void :
+	_pk_pending_at_ms = Time.get_ticks_msec()
+	pk_last_reason = ""
+	Net.send("pvp.pk.on", {})
+
+func pk_turn_off() -> void :
+	_pk_pending_at_ms = Time.get_ticks_msec()
+	pk_last_reason = ""
+	Net.send("pvp.pk.off", {})
+
+func pk_refresh() -> void :
+	Net.send("pvp.pk.state", {})
+
+func _load_prefs() -> void :
+	var cf: = ConfigFile.new()
+	if cf.load(PREFS_PATH) == OK:
+		var l: = str(cf.get_value("ui", "lang", "en"))
+		var tb: = str(cf.get_value("ui", "tab", "cape"))
+		ui_lang = "ar" if l == "ar" else "en"
+		ui_tab = "pk" if tb == "pk" else "cape"
+
+func _save_prefs() -> void :
+	var cf: = ConfigFile.new()
+	cf.set_value("ui", "lang", ui_lang)
+	cf.set_value("ui", "tab", ui_tab)
+	cf.save(PREFS_PATH)
+
+func set_ui_lang(lang: String) -> void :
+	var nl: = "ar" if lang == "ar" else "en"
+	if nl != ui_lang:
+		ui_lang = nl
+		_save_prefs()
+		changed.emit()
+
+func set_ui_tab(tab: String) -> void :
+	var nt: = "pk" if tab == "pk" else "cape"
+	if nt != ui_tab:
+		ui_tab = nt
+		_save_prefs()
+		changed.emit()
+
+func tr_key(key: String, code: String = "", _params = {}) -> String:
+	var table: Dictionary = TEXTS_AR if ui_lang == "ar" else TEXTS
+	if table.has(key):
+		return str(table[key])
+	if TEXTS.has(key):
+		return str(TEXTS[key])
+	if key == "err.ERR_COOLDOWN" or code == "ERR_COOLDOWN":
+		var ls: = maxf(cooldown_left_s(), pk_cooldown_left_s())
+		if ui_lang == "ar":
+			return ("انتظر %.1f ثانية قبل التبديل مرة أخرى." % ls) if ls > 0.0 else "انتظر 5 ثوانٍ قبل التبديل مرة أخرى."
+		return ("Cooldown active (%.1fs left)." % ls) if ls > 0.0 else "Please wait 5 seconds before switching again."
+	return key if key != "" else code
 
 
 
@@ -349,7 +501,48 @@ const TEXTS: = {
 	"err.pvp.cape_town": "No PvP in town.", 
 	"err.pvp.cape_switch": "Remove PvP mode first.", 
 	"err.ERR_COOLDOWN": "Please wait 5 seconds before switching PvP cape again.",
+	"err.pvp.disabled": "PK/PvP is disabled on this server.",
+	"err.pvp.in_combat": "Not while in combat.",
+	"err.pvp.level": "Level requirement not met.",
+	"err.pvp.target_protected": "Target is protected from PK.",
+	"err.pvp.town": "Not allowed in town safe zone.",
+	"err.pvp.rearm_wait": "Wait before changing PvP/PK mode again.",
+	"err.pvp.murderer_portal": "A murderer cannot use teleports.",
+	"err.pvp.murderer_stall": "A murderer cannot open a stall.",
+	"err.pvp.murderer_transport": "A murderer cannot use transport.",
+	"err.pvp.not_murderer": "That player is not a murderer.",
+	"err.autowalk.murderer": "Murderers cannot use auto walk.",
 	"sys.pvp.cape_removed_channel": "PvP mode removed - you changed channel.", 
+}
+
+const TEXTS_AR: = {
+	"err.pvp.cape_disabled": "وضع PvP معطّل على هذا السيرفر.",
+	"err.pvp.cape_channel": "يعمل وضع PvP/PK في القناة 1 فقط.",
+	"err.pvp.cape_colour": "اختر لونًا أولًا.",
+	"err.pvp.cape_already": "وضع PvP مفعّل بالفعل.",
+	"err.pvp.cape_none": "وضع PvP غير مفعّل.",
+	"err.pvp.cape_busy": "لا يمكن التبديل الآن — انتظر.",
+	"err.pvp.cape_dead": "لا يمكنك ذلك أثناء الموت.",
+	"err.pvp.cape_event": "لا يمكن التبديل أثناء فعالية أو مبارزة.",
+	"err.pvp.cape_no_revive": "لا يوجد إنعاش PvP متاح.",
+	"err.pvp.cape_required": "كلا اللاعبَين يحتاجان تفعيل PvP أو PK.",
+	"err.pvp.cape_target": "لا يمكن مهاجمة هذا الهدف.",
+	"err.pvp.cape_team": "نفس اللون — زميلك في الفريق.",
+	"err.pvp.cape_town": "ممنوع القتال داخل المدينة.",
+	"err.pvp.cape_switch": "أطفئ وضع PvP/Cape أولًا.",
+	"err.ERR_COOLDOWN": "انتظر 5 ثوانٍ قبل التبديل مرة أخرى.",
+	"err.pvp.disabled": "وضع PK/PvP معطّل على السيرفر.",
+	"err.pvp.in_combat": "لا يمكن التغيير أثناء القتال.",
+	"err.pvp.level": "لم تستوفِ الحد الأدنى للمستوى.",
+	"err.pvp.target_protected": "هذا اللاعب محمي من PK.",
+	"err.pvp.town": "ممنوع PK داخل منطقة الأمان.",
+	"err.pvp.rearm_wait": "انتظر قبل تغيير وضع PvP/PK مجددًا.",
+	"err.pvp.murderer_portal": "لا يمكن للقاتل استخدام البوابات أو النقل.",
+	"err.pvp.murderer_stall": "لا يمكن للقاتل فتح متجر.",
+	"err.pvp.murderer_transport": "لا يمكن للقاتل استخدام مركبة النقل.",
+	"err.pvp.not_murderer": "هذا اللاعب ليس قاتلًا (Murderer).",
+	"err.autowalk.murderer": "لا يمكن للقاتل استخدام المشي التلقائي.",
+	"sys.pvp.cape_removed_channel": "تم إيقاف وضع PvP لتغيير القناة.",
 }
 
 static func colour_name(c: String) -> String:
