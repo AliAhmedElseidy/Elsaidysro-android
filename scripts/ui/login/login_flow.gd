@@ -219,6 +219,12 @@ func _by_name(n: String) -> Dictionary:
 func hide_world_only_tests() -> bool:
 	return main == null or not main.has_method("_zone_begin")
 
+func _has_charsel_stage() -> bool:
+	return FileAccess.file_exists("res://zones/charsel_select/heights.bin")
+
+func _has_create_stage() -> bool:
+	return FileAccess.file_exists("res://zones/charsel_create_ch/heights.bin")
+
 func _show(s: Control) -> void :
 	_step("show %s" % ("login" if s == login else ("select" if s == select else "create")))
 	layer.visible = true
@@ -228,24 +234,56 @@ func _show(s: Control) -> void :
 	s.open()
 	if s != create and is_instance_valid(p213_create):
 		p213_create.stop()
-	if s == select and stage != null and not p394_switching():
-		p213_leave()
-		if main != null and main.has_method("p217_mem_step"):
-			main.p217_mem_step("free login done")
-		get_viewport().disable_3d = false
-		stage.start(main)
+	if s == select and not p394_switching():
+		if stage != null and _has_charsel_stage():
+			p213_leave()
+			if main != null and main.has_method("p217_mem_step"):
+				main.p217_mem_step("free login done")
+			select.set("p213_roc_bg", false)
+			get_viewport().disable_3d = false
+			stage.start(main)
+		else:
+			if stage != null:
+				stage.stop()
+			get_viewport().disable_3d = false
+			if p213_scene != null:
+				if not bool(p213_scene.active):
+					p213_scene.start(main)
+				login.set("p213_scene", false)
+				select.set("p213_roc_bg", bool(p213_scene.active))
+			else:
+				select.set("p213_roc_bg", false)
+			if preview != null:
+				preview.live = true
 	elif s == login and p213_scene != null:
 		if stage != null:
 			stage.stop()
+		if preview != null:
+			preview.live = false
 		get_viewport().disable_3d = false
 		p213_scene.start(main)
 		login.set("p213_scene", bool(p213_scene.active))
-	elif s == create and is_instance_valid(p213_create):
-		p213_leave()
-		if stage != null:
-			stage.stop()
-		get_viewport().disable_3d = false
-		p213_create.start(main, str(create.get("race")))
+	elif s == create:
+		if is_instance_valid(p213_create) and _has_create_stage():
+			p213_leave()
+			if stage != null:
+				stage.stop()
+			create.set("p213_roc_bg", false)
+			get_viewport().disable_3d = false
+			p213_create.start(main, str(create.get("race")))
+		else:
+			if stage != null:
+				stage.stop()
+			get_viewport().disable_3d = false
+			if p213_scene != null:
+				if not bool(p213_scene.active):
+					p213_scene.start(main)
+				login.set("p213_scene", false)
+				create.set("p213_roc_bg", bool(p213_scene.active))
+			else:
+				create.set("p213_roc_bg", false)
+			if preview != null:
+				preview.live = true
 	else:
 		p213_leave()
 		if stage != null:
@@ -468,6 +506,12 @@ func enter_world(c: Dictionary) -> void :
 		net.remove_meta("mm_logged_out")
 	_switch = {}
 	p213_leave(true)
+	if is_instance_valid(select):
+		select.set("p213_roc_bg", false)
+	if is_instance_valid(create):
+		create.set("p213_roc_bg", false)
+	if preview != null:
+		preview.live = false
 	if stage != null:
 		stage.stop()
 	p217_free_previews()

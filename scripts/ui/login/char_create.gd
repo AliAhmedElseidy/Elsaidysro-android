@@ -271,7 +271,7 @@ func _eu() -> bool:
 	return race == "european"
 
 func _draw_bg() -> void :
-	if p213_bg_node != null and is_instance_valid(p213_bg_node) and bool(p213_bg_node.ready_()):
+	if (p213_bg_node != null and is_instance_valid(p213_bg_node) and bool(p213_bg_node.ready_())) or p213_roc_bg:
 		return
 	draw_rect(Rect2(Vector2.ZERO, get_viewport_rect().size), Color.BLACK)
 	var art_name: = "loading_charactercustom_europe" if _eu() else "loading_charactercustom"
@@ -590,4 +590,5 @@ func _tap(id: String) -> void :
 
 
 var p213_bg_node: Node = null
+var p213_roc_bg: = false
 var p213_on_race: Callable = Callable()

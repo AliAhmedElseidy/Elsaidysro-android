@@ -210,6 +210,7 @@ const WINDOWS: = {
 	"mastery_confirm": "res://scripts/ui/mastery_confirm.gd", 
 	"devil_awaken": "res://scripts/ui/devil_awaken_confirm.gd", 
 	"buff_cancel": "res://scripts/ui/buff_cancel.gd", 
+	"return_confirm": "res://scripts/ui/return_confirm.gd", 
 	"solo_room_pick": "res://scripts/ui/solo_room_pick.gd", 
 	"solo_result": "res://scripts/ui/solo_result.gd", 
 	"arena": "res://scripts/ui/arena_window.gd", 
@@ -429,6 +430,13 @@ func _on_frame(t: String, d) -> void :
 	if t == "alchemy.rates" and d is Dictionary:
 		load("res://scripts/ui/alchemy_window.gd").p181_rates = d.duplicate(true)
 		load("res://scripts/ui/alchemy_rules.gd").psl_take(d)
+	if t == "return.confirm":
+		open_window("return_confirm", d)
+		return
+	if t == "return.begin" or t == "zone.init":
+		var rcw = windows.get("return_confirm")
+		if rcw != null and is_instance_valid(rcw) and rcw.visible and rcw.has_method("close"):
+			rcw.close()
 	if t == "ui.close":
 		p175_ui_close(d)
 	if t == "unique.damage":

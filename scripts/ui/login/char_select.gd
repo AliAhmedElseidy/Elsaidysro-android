@@ -38,6 +38,7 @@ var deleting: = false
 var delete_error: = ""
 var e_del: LineEdit
 var stage = null
+var p213_roc_bg: = false
 var _art: = {}
 var _rects: = {}
 var _top_h: = 52.0
@@ -152,7 +153,16 @@ func _sel_changed() -> void :
 	if preview != null and not c.is_empty() and not _stage_on():
 		preview.zoom = false
 		preview.body_scale = PresetBody.scale_of(c)
-		preview.set_look(str(c.get("style", "chinaman_bogy")), Txt.equip_dict(c.get("equip", [])))
+		var eq: = Txt.equip_dict(c.get("equip", []))
+		var pl: = {}
+		for it in (c.get("equip", []) if c.get("equip") is Array else []):
+			if it is Dictionary and it.get("plus") != null and int(it.get("slot", -1)) >= 0 and int(it.slot) < Txt.SLOT_ORDER.size():
+				pl[Txt.SLOT_ORDER[int(it.slot)]] = int(it.plus) + int(load("res://scripts/ui/item_db.gd").p_adv_active(it))
+		var dv = c.get("devil")
+		var dv_parts: Array = []
+		if dv is Dictionary and bool(dv.get("on", false)):
+			dv_parts = load("res://scripts/devil.gd").look_parts(str(c.get("style", "")).contains("woman"), str(dv.get("color", dv.get("colour", ""))), int(dv.get("stage", 1)))
+		preview.set_look(str(c.get("style", "chinaman_bogy")), eq, pl, dv_parts)
 	selection_changed.emit(c)
 	redraw()
 
@@ -307,6 +317,8 @@ func _layout_stage() -> void :
 func _draw_bg() -> void :
 	if _stage_on() and cover_text == "" and stage.ready_:
 		return
+	if p213_roc_bg and cover_text == "":
+		return
 	draw_rect(Rect2(Vector2.ZERO, get_viewport_rect().size), Color.BLACK)
 	if cover_text != "" or _stage_on():
 		return
@@ -345,7 +357,7 @@ func _draw_window() -> void :
 		stxt(Vector2(0, _bot_y + _bot_bar_h * 0.55), Txt.t("cs.loading"), 13.0, UiTheme.TEXT_DIM, 400, HORIZONTAL_ALIGNMENT_CENTER, _css.x)
 		return
 	var c: = selected()
-	if stage == null or stage.get("p56d_focus") == null or int(stage.p56d_focus) >= 0:
+	if not _stage_on() or stage.get("p56d_focus") == null or int(stage.p56d_focus) >= 0:
 		_draw_info(c)
 	var mr: Rect2 = _rects.msg
 	if error_text != "":

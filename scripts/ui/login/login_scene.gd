@@ -87,8 +87,9 @@ func stop() -> void :
 	if env != null:
 		env.override_time = float(_saved.get("time", -1.0))
 		env.force_next()
-	main.cam.fov = float(_saved.get("fov", main.cam.fov))
-	main.cam.target = _saved.get("target", main.get("self_ent"))
+	if main.get("cam") != null:
+		main.cam.fov = float(_saved.get("fov", main.cam.fov))
+		main.cam.target = _saved.get("target", main.get("self_ent"))
 	for l in _layers_hidden:
 		if is_instance_valid(l):
 			l.visible = true
@@ -154,6 +155,9 @@ func _process(_dt: float) -> void :
 	if not _zone_ok():
 		_pose(0.0)
 		return
+	var ll = main.get("load_layer")
+	if ll != null and bool(ll.visible):
+		ll.visible = false
 	if _t0 < 0.0:
 		_t0 = float(Time.get_ticks_msec())
 	var t: = (float(Time.get_ticks_msec()) - _t0) / 1000.0
