@@ -48,9 +48,12 @@ const AUTOLOADS: = {"Net": "res://scripts/net.gd", "Bench": "res://scripts/bench
 
 
 
-var channel: = "staging" if (OS.is_debug_build() or OS.has_feature("staging")) else "production"
+var channel: = "staging" if OS.has_feature("staging") else "production"
 var base_url: = BASE
 var _lbl: Label
+var _pack_lbl: Label
+var _detail_lbl: Label
+var _vbox: VBoxContainer
 var _bar: ProgressBar
 var _stop: = false
 
@@ -74,26 +77,70 @@ func _ready() -> void :
 		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		add_child(tr)
+	var panel: = PanelContainer.new()
+	var sb: = StyleBoxFlat.new()
+	sb.bg_color = Color(0.05, 0.06, 0.09, 0.86)
+	sb.border_color = Color(0.82, 0.68, 0.34, 0.85)
+	sb.set_border_width_all(2)
+	sb.set_corner_radius_all(12)
+	sb.content_margin_left = 24
+	sb.content_margin_right = 24
+	sb.content_margin_top = 14
+	sb.content_margin_bottom = 14
+	panel.add_theme_stylebox_override("panel", sb)
+	panel.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	panel.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	panel.offset_left = -420
+	panel.offset_right = 420
+	panel.offset_top = -170
+	panel.offset_bottom = -36
+	add_child(panel)
+	_vbox = VBoxContainer.new()
+	_vbox.add_theme_constant_override("separation", 6)
+	panel.add_child(_vbox)
 	_lbl = Label.new()
 	_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_lbl.add_theme_color_override("font_color", Color(0.93, 0.93, 0.94))
+	_lbl.add_theme_color_override("font_color", Color(0.96, 0.94, 0.88))
 	_lbl.add_theme_color_override("font_outline_color", Color.BLACK)
-	_lbl.add_theme_constant_override("outline_size", 6)
+	_lbl.add_theme_constant_override("outline_size", 4)
 	_lbl.add_theme_font_size_override("font_size", 22)
-	_lbl.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
-	_lbl.position = Vector2(-400, -90)
-	_lbl.size = Vector2(800, 30)
-	add_child(_lbl)
+	_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_vbox.add_child(_lbl)
+	_pack_lbl = Label.new()
+	_pack_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_pack_lbl.add_theme_color_override("font_color", Color(0.86, 0.78, 0.56))
+	_pack_lbl.add_theme_font_size_override("font_size", 16)
+	_pack_lbl.visible = false
+	_vbox.add_child(_pack_lbl)
 	_bar = ProgressBar.new()
 	_bar.show_percentage = false
-	_bar.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
-	_bar.position = Vector2(-300, -50)
-	_bar.size = Vector2(600, 10)
-	add_child(_bar)
+	_bar.custom_minimum_size = Vector2(760, 18)
+	var bar_bg: = StyleBoxFlat.new()
+	bar_bg.bg_color = Color(0.14, 0.16, 0.22, 1.0)
+	bar_bg.set_corner_radius_all(6)
+	var bar_fg: = StyleBoxFlat.new()
+	bar_fg.bg_color = Color(0.86, 0.68, 0.28, 1.0)
+	bar_fg.set_corner_radius_all(6)
+	_bar.add_theme_stylebox_override("background", bar_bg)
+	_bar.add_theme_stylebox_override("fill", bar_fg)
+	_vbox.add_child(_bar)
+	_detail_lbl = Label.new()
+	_detail_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_detail_lbl.add_theme_color_override("font_color", Color(0.76, 0.82, 0.90))
+	_detail_lbl.add_theme_font_size_override("font_size", 15)
+	_detail_lbl.visible = false
+	_vbox.add_child(_detail_lbl)
 	var cf: = ConfigFile.new()
 	if cf.load(CFG) == OK:
-		channel = str(cf.get_value("updater", "channel", channel))
+		var cfg_ch: = str(cf.get_value("updater", "channel", channel))
+		if cfg_ch == "staging" and not OS.has_feature("staging"):
+			print("JOBSRO boot ignoring stale updater.cfg channel=staging -> production")
+			channel = "production"
+		else:
+			channel = cfg_ch
 		base_url = str(cf.get_value("updater", "base", BASE))
+	print("JOBSRO boot channel=%s base=%s debug=%s" % [channel, base_url, str(OS.is_debug_build())])
 	DirAccess.make_dir_recursive_absolute(PACK_DIR)
 	_run.call_deferred()
 
@@ -110,12 +157,18 @@ func _apply_refresh() -> void :
 	dp.call("set_refresh", hz)
 	print("JOBSRO boot display refresh ", hz, " modes ", dp.call("get_modes"))
 
-func _say(t: String, frac: = -1.0) -> void :
+func _say(t: String, frac: = -1.0, pack_txt: = "", detail_txt: = "") -> void :
 	_lbl.text = t
+	if _pack_lbl != null:
+		_pack_lbl.text = pack_txt
+		_pack_lbl.visible = pack_txt != ""
+	if _detail_lbl != null:
+		_detail_lbl.text = detail_txt
+		_detail_lbl.visible = detail_txt != ""
 	_bar.visible = frac >= 0.0
 	if frac >= 0.0:
-		_bar.value = frac * 100.0
-	print("JOBSRO boot ", t)
+		_bar.value = clampf(frac, 0.0, 1.0) * 100.0
+	print("JOBSRO boot ", t, (" | " + pack_txt) if pack_txt != "" else "", (" | " + detail_txt) if detail_txt != "" else "")
 
 func _run() -> void :
 	if p67_shell() >= 6:
@@ -619,9 +672,11 @@ func p6_run() -> void :
 	var sha_fails: = 0
 	while true:
 		_say("Checking for updates…")
-		var man = await _fetch_manifest(2)
+		var man = await _fetch_manifest(4)
 		var online: bool = man != null
 		if man == null:
+			var code_hint0: = str(Engine.get_meta(&"jobsro_last_manifest_err", ""))
+			print("JOBSRO boot p6: offline fallback using cached current.json (err=%s)" % code_hint0)
 			man = _load_json(PACK_DIR + "current.json")
 		if man is Dictionary and int(man.get("minShell", 1)) > p67_shell():
 			_say("A new version of the app is required - please install the update.")
@@ -659,8 +714,9 @@ func p6_run() -> void :
 		var grand: = 0
 		for e in v.packs:
 			grand += int(C._dl_size(e))
-		print("JOBSRO boot p6: downloading %d MB (%d pack(s), total %d MB) from %s" % [need_mb, missing.size(), int(ceil(float(grand) / 1048576.0)), str(v.base)])
-		_say("Game data required: %d MB (%d pack(s))…" % [need_mb, missing.size()], 0.0)
+		var need_dec_mb: float = float(need_bytes) / 1000000.0
+		print("JOBSRO boot p6: downloading %d MiB (%.1f MB, %d missing pack(s) of %d total) from %s" % [need_mb, need_dec_mb, missing.size(), v.packs.size(), str(v.base)])
+		_say("Update required: %.1f MB (%d pack(s))" % [float(need_bytes) / 1048576.0, missing.size()], 0.0, "Preparing download…", "Existing packs are kept and will NOT be re-downloaded.")
 		await get_tree().process_frame
 		var r: String = await p6_fetch(C, missing, str(v.base), grand)
 		if r == "":
@@ -671,26 +727,32 @@ func p6_run() -> void :
 		elif r.begins_with("sha"):
 			sha_fails += 1
 			if sha_fails >= 3:
-				await p6_wait("The download was damaged several times - check your connection and tap Retry.", 0)
+				await p6_wait("The download failed SHA-256 verification 3 times - check your connection and tap Retry.", 0)
 				sha_fails = 0
+			else:
+				_say("Checksum mismatch — retrying (%d / 3)…" % sha_fails, 0.0, "", r)
+				await get_tree().create_timer(1.5).timeout
 		else:
 			await p6_wait("Download interrupted (%s).\nIt continues where it stopped." % r, 10)
 
-func p6_fetch(C, missing: Array, base: String, grand: = 0) -> String:
+func p6_fetch(C, missing: Array, base: String, _grand: = 0) -> String:
 	var total: int = C.bytes_left(missing)
-	var before: = maxi(0, grand - total)
-	if grand <= 0:
-		grand = total
+	var total_mb: float = float(maxi(1, total)) / 1048576.0
 	var done: = 0
 	var w = C.new()
 	var tls = load("res://scripts/net/tls_trust.gd").client_or_default()
 	var t_start: = Time.get_ticks_msec()
+	var idx: = 0
 	for e in missing:
+		idx += 1
+		var fname: = str(e.get("file", "?"))
 		var start_left: int = C.bytes_left([e])
 		var dl_size: int = C._dl_size(e)
+		var resumed_bytes: int = maxi(0, dl_size - start_left)
+		var resume_note: = ("Resuming from %.1f MB" % (float(resumed_bytes) / 1048576.0)) if resumed_bytes > 0 else "Downloading & verifying SHA-256"
 		var th: = Thread.new()
 		w._w_done = false
-		w._w_have = dl_size - start_left
+		w._w_have = resumed_bytes
 		w._w_total = maxi(1, dl_size)
 		th.start( func() -> void :
 			w._w_result = w.fetch_blocking(e, base, tls)
@@ -699,16 +761,21 @@ func p6_fetch(C, missing: Array, base: String, grand: = 0) -> String:
 		while not w._w_done:
 			await get_tree().process_frame
 			var now: = Time.get_ticks_msec()
-			if now - t_last < 250:
+			if now - t_last < 200:
 				continue
 			t_last = now
-			var cur: int = int(w._w_have) - (dl_size - start_left)
+			var cur: int = int(w._w_have) - resumed_bytes
 			var got: = clampi(done + maxi(0, cur), 0, total)
 			var secs: = (now - t_start) / 1000.0
 			var mbps: = float(got) / 1048576.0 / maxf(1.0, secs)
-			var all: = before + got
-			_say("Downloading game data: %d / %d MB (%d %%)%s" % [int(all / 1048576.0), int(grand / 1048576.0), int(100.0 * all / maxf(1.0, grand)), 
-				("  -  %.1f MB/s" % mbps) if secs > 3.0 else ""], float(all) / float(maxi(1, grand)))
+			var pct: = int(100.0 * float(got) / float(maxi(1, total)))
+			var spd: = ("  •  %.1f MB/s" % mbps) if secs > 2.0 else ""
+			_say(
+				"Downloading assets: %.1f / %.1f MB (%d%%)" % [float(got) / 1048576.0, total_mb, pct],
+				float(got) / float(maxi(1, total)),
+				"Pack %d / %d: %s" % [idx, missing.size(), fname],
+				resume_note + spd
+			)
 		th.wait_to_finish()
 		var r: String = w._w_result
 		if r != "":
@@ -716,8 +783,8 @@ func p6_fetch(C, missing: Array, base: String, grand: = 0) -> String:
 			return r
 		done += start_left
 	w.free()
-	print("JOBSRO boot p6 download complete: %d MB in %d s" % [int(total / 1048576.0), int((Time.get_ticks_msec() - t_start) / 1000.0)])
-	_say("Download complete", 1.0)
+	print("JOBSRO boot p6 download complete: %.1f MB in %d s" % [total_mb, int((Time.get_ticks_msec() - t_start) / 1000.0)])
+	_say("Download complete — verifying & mounting packs…", 1.0, "%d pack(s) verified" % missing.size(), "SHA-256 matched")
 	return ""
 
 func p6_wait(msg: String, auto_s: int) -> void :
@@ -725,14 +792,13 @@ func p6_wait(msg: String, auto_s: int) -> void :
 		p6_btn = Button.new()
 		p6_btn.text = "Retry"
 		p6_btn.add_theme_font_size_override("font_size", 24)
-		p6_btn.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
-		p6_btn.custom_minimum_size = Vector2(220, 56)
-		p6_btn.position = Vector2(-110, -270)
+		p6_btn.custom_minimum_size = Vector2(220, 52)
+		p6_btn.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 		p6_btn.pressed.connect( func() -> void : p6_go = true)
-		add_child(p6_btn)
+		_vbox.add_child(p6_btn)
 	p6_btn.visible = true
 	p6_go = false
-	_lbl.position = Vector2(-400, -90 - 34 * (msg.count("\n") + (1 if auto_s > 0 else 0)))
+	_bar.visible = false
 	var t0: = Time.get_ticks_msec()
 	while not p6_go:
 		var left: = auto_s - int((Time.get_ticks_msec() - t0) / 1000.0)
@@ -741,7 +807,7 @@ func p6_wait(msg: String, auto_s: int) -> void :
 		_say(msg + ("\n(retrying in %d s)" % left if auto_s > 0 else ""))
 		await get_tree().create_timer(0.25).timeout
 	p6_btn.visible = false
-	_lbl.position = Vector2(-400, -90)
+	pass
 
 
 func p6_cleanup(C, v: Dictionary) -> void :
