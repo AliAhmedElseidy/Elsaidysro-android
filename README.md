@@ -26,3 +26,7 @@ Editable Godot `4.7.2` ARM64 client source, GDScript, scenes, UI, protocol defin
 - Builds & verifies signed ARM64 APK (`org.elsaidy.sro.jobsro.test`, `PROTO=10`), uploads via SSH secrets to `/opt/jobsro-release/incoming/`, runs atomic `publish_apk.py`, and verifies live HTTPS SHA-256.
 - Required GitHub Secrets (names only): `ANDROID_KEYSTORE_B64`, `ANDROID_KEY_ALIAS`, `ANDROID_KEYSTORE_PASS`, `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_SSH_KEY` (optional: `DEPLOY_PORT`, `DEPLOY_HOST_KEY`).
 - Full guide: `Elsaidysro-releases/APK_AUTO_PUBLISH_GUIDE.md`.
+
+## Master Documentation
+- **Repository Responsibility:** Godot `4.7.2` ARM64 Android client source (`org.elsaidy.sro.jobsro.test`, `PROTO=10`), UI/shaders, and GitHub Actions build/auto-publish workflow.
+- **Central Master Index:** [PROJECT_MASTER_INDEX.md](https://github.com/AliAhmedElseidy/Elsaidysro-server/blob/main/docs/PROJECT_MASTER_INDEX.md)
